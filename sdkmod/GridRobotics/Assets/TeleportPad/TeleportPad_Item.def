@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2320",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2320"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c8854593-85ed-36bf-1e68-001802a72f89",
+    "DisplayName": "Teleport Pad",
+    "Description": "Teleports you to a Teleporter of yours",
+    "Icon": "{G}b819a246-1655-fe3d-21e7-a51f651dfeff",
+    "MassPerUnit": 1,
+    "Flags": 0,
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ShouldAutoEquip": true,
+    "ShowDiscoveryFanfare": true,
+    "ExplosiveRisk": 0
+  }
+}

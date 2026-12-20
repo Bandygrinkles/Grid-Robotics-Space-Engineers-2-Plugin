@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.953",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.953"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "e0e42b96-c54c-3933-b598-d4f12ef7a4ca",
+    "DisplayName": "Grid Warp Charge",
+    "Description": "One warp by the Grid Warp Remote",
+    "Icon": "{G}64810b00-6dac-3f0e-8abf-d27aabddce50",
+    "MassPerUnit": 1,
+    "Flags": "Stackable",
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ExplosiveRisk": 0
+  }
+}

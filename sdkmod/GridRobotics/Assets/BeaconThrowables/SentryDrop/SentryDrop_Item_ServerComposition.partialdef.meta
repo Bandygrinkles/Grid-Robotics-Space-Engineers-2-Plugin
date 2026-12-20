@@ -1,0 +1,36 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.90",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.90"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "e21fa462-c039-68e2-0795-e1ee05e8eed9",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "yPz5alBBYf3EG9C+UZzTmQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 1,
+          "Identifier": "P_PARTIAL_DEF"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "2OgtJsA15dd2eCF/8C/16A==",
+            "FileName": "SentryDrop_Item_ServerComposition.def"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [],
+        "AssetHash": "yPz5alBBYf3EG9C+UZzTmQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "$Bundles": { "System.Runtime": "1.0.0.0", "VRage": "4.0.0.3165" },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": { "AssetID": "7ed7ee63-1148-a8ee-b571-bb7563a7142a", "InternalItems": [] }
+}

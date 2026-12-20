@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "652b92ce-587b-de4d-5d61-90ad3fc6e847",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "fEJXZaMEFWoFO8S/L5iqOg=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "JKKpBMd+NKPuMz+dCVXXAg==",
+            "FileName": "EnergyShield_Field_Opacity.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "8c6ee907-df20-7a31-a2c9-c7ca00707598",
+            "Hash": "Sy60bhdjhYgjX+MKcCSCcQ=="
+          },
+          {
+            "Guid": "aec7f8f1-5e57-44e8-8e16-b372e8109cca",
+            "Hash": "3aoRtnG23/9Qlv5AjU8Hcw=="
+          }
+        ],
+        "AssetHash": "fEJXZaMEFWoFO8S/L5iqOg==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

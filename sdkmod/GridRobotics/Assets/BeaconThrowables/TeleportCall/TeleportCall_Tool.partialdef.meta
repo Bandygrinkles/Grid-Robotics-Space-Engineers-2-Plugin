@@ -1,0 +1,36 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.90",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.90"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "6a6a3ff1-2271-f9df-0a32-f09520f82ab2",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "EcfyyTVTWRl1Ki6P9zR9ww=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 1,
+          "Identifier": "P_PARTIAL_DEF"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "YiZYRC39jJ7aR3JMd3lkJA==",
+            "FileName": "TeleportCall_Tool.def"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [],
+        "AssetHash": "EcfyyTVTWRl1Ki6P9zR9ww==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

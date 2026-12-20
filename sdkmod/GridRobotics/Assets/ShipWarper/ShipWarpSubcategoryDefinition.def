@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.SubcategoryDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "8a4b0ff2-f672-fa74-0f05-4764940f988a",
+    "Name": "Grid Warp",
+    "Tooltip": "Grid Warpers",
+    "Order": 0,
+    "Categories": [
+      {
+        "Key": "dca623e8-237d-d7c1-6636-8f918202a720",
+        "Value": "300a06f0-7d80-469c-bd3e-b19152cb6b7b"
+      }
+    ]
+  }
+}

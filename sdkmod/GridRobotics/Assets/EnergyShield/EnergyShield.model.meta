@@ -1,0 +1,120 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "5e37e8e8-c376-d91e-ecb6-90bd87b1d5ac",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": false,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": true,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "RuJh0ZrSKtkSyzfHB4E8mA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "Zk8jX1D9/RDzsQKIioVkSw==",
+            "FileName": "EnergyShield.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model exceeded material limit(13>=12).",
+            "Description": "Model of size 2.5018325m has too many materials, lod 2 has 13 materials, but should not exceed 12.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(13>=12).",
+            "Description": "Model of size 2.5018325m has too many mesh parts, lod 2 has 13 mesh parts, but should not exceed 12. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded material limit(8>=7).",
+            "Description": "Model of size 2.5018325m has too many materials, lod 3 has 8 materials, but should not exceed 7.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(8>=7).",
+            "Description": "Model of size 2.5018325m has too many mesh parts, lod 3 has 8 mesh parts, but should not exceed 7. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded material limit(3>=1).",
+            "Description": "Model of size 2.5018325m has too many materials, lod 4 has 3 materials, but should not exceed 1.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(3>=1).",
+            "Description": "Model of size 2.5018325m has too many mesh parts, lod 4 has 3 mesh parts, but should not exceed 1. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "0014a38a-8a43-cff0-82b5-5761fa4fc05b",
+            "Hash": "+nvyD1Pca1ekFfmIg/aERQ=="
+          },
+          {
+            "Guid": "0d44aaa6-6126-c11f-8089-a48a03d6bd4f",
+            "Hash": "xdEmFF4/SRyivBMzbsVtEQ=="
+          },
+          {
+            "Guid": "50efca91-d088-da62-15ff-efbda40c8ee3",
+            "Hash": "hig/xkLjztRp10IwRupT9w=="
+          },
+          {
+            "Guid": "5fc10d60-eaaa-d5f3-2c5f-d61c23230513",
+            "Hash": "XA2g9PMyp+vgTcIPVxZyKg=="
+          },
+          {
+            "Guid": "83173a94-6bf4-9250-12e1-cf005e895ef9",
+            "Hash": "O0Oclbth68bq1zgQ4eUQQw=="
+          },
+          {
+            "Guid": "e10d2816-108f-7488-1a40-cf6046bbe55d",
+            "Hash": "lOPFH9Hj5QO+Vs4qw77tRw=="
+          }
+        ],
+        "AssetHash": "RuJh0ZrSKtkSyzfHB4E8mA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

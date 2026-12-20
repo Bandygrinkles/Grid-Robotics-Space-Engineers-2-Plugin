@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "2fa6c523-37b7-f56c-f843-07c00e214658",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "id10RPJSO8buewJqY90y9Q=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "sG2v5aH7lHrve4tKrwSASA==",
+            "FileName": "TractorTurret_S2Glow_Violet.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "2e8e08ea-bbec-f80d-1ee6-44393e81bb1e",
+            "Hash": "dfetSEpEkeO1TSnIT9uRFw=="
+          },
+          {
+            "Guid": "52702d49-d050-b31e-1c37-3dbbf48960e7",
+            "Hash": "32ZUqOoJymSGDmTvjgBVSg=="
+          }
+        ],
+        "AssetHash": "id10RPJSO8buewJqY90y9Q==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

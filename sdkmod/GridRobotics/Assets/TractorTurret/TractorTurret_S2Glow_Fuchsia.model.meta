@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "11784274-455a-84cb-3b76-f9ed9396da0f",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "erVKq7OYE8FwoBwO+ZHByQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "2C1k6bTMUUzs6PXyBe08hQ==",
+            "FileName": "TractorTurret_S2Glow_Fuchsia.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "2e8e08ea-bbec-f80d-1ee6-44393e81bb1e",
+            "Hash": "dfetSEpEkeO1TSnIT9uRFw=="
+          },
+          {
+            "Guid": "52702d49-d050-b31e-1c37-3dbbf48960e7",
+            "Hash": "32ZUqOoJymSGDmTvjgBVSg=="
+          }
+        ],
+        "AssetHash": "erVKq7OYE8FwoBwO+ZHByQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

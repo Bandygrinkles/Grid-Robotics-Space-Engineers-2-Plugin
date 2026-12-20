@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.953",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.953"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.ToolTileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "11201f38-b201-8269-5698-ee4d6b97cd39",
+    "Name": "Grid Remote",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "2682fcf3-7969-000f-d182-dce540e7b5cf",
+        "Value": "2728efb4-4fc8-47f3-bf90-d371184c6d02"
+      }
+    ],
+    "ToolPrefab": "783c6389-888c-8b38-8281-f3db29cc4a7d",
+    "Icon": "{G}18f1eec5-8d3c-4fab-d6b1-4b55cfccf269",
+    "Description": "Hold Alt: the cursor, for its screen's menu (your grids with a Remote Control, an antenna and a seat). Left click: pick the grid, left click again: take its controls (F lets go). Right click: the next grid. R: list them."
+  }
+}

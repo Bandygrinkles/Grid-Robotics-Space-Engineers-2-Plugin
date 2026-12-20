@@ -1,0 +1,51 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1612",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1612"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "2ab82331-2946-4c9d-b329-5de6cfc5c90e",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "4baadc3a-9b33-4e6d-687e-b12083321163",
+      "_entity": {
+        "Definition": "bdb7b183-2eed-6e36-a22d-44f766517b66",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "91e12dcf-837b-4bec-8269-cf48c52a1e1f",
+            "60e7c36a-2b7a-4a26-bf52-3bf6a5278d7e",
+            "6efd460b-fcaa-4b63-88ea-81c589123e29",
+            "516b2cbb-9e59-4d50-bb43-40138d01727f"
+          ],
+          "Changed": [
+            {
+              "Kind": "Update",
+              "Index": 4,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.FunctionalBlockObjectBuilder",
+                "Color": null,
+                "BuildProgress": 1,
+                "HealthIntegrity": 1,
+                "Generated": false,
+                "EphemeralFirstItem": false,
+                "DisplayName": {
+                  "RawText": ""
+                }
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

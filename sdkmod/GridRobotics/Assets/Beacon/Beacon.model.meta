@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "37cceb92-46ac-403e-81d6-16a1af370a4c",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "9fuKhSFzzJdgqr2kAqZNIQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "cXzQrmPElHUuHH+YiVDu9g==",
+            "FileName": "Beacon.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "0c8f8e87-7dd9-43f3-a215-024174f79782",
+            "Hash": "SkPx8qOZ9FkAtojkXtaY0g=="
+          },
+          {
+            "Guid": "109d3102-3ac7-477a-b3d7-d3db977ae034",
+            "Hash": "QnpS3/9PUl952jcsmMXhyQ=="
+          },
+          {
+            "Guid": "bdde3d5c-3af4-43a7-bc6e-2ca4f3f591f0",
+            "Hash": "XaCAanb3/asDYIP/tNHyQQ=="
+          }
+        ],
+        "AssetHash": "9fuKhSFzzJdgqr2kAqZNIQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

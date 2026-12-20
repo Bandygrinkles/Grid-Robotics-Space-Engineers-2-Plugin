@@ -1,0 +1,40 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.51",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.51"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Production.ItemConverters.ItemRecipeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "4467dd66-d852-a86d-497c-bea6505780f2",
+    "DisplayNameOverride": "Turret Warp Beacon",
+    "DescriptionOverride": "Throw it: 5 s later the Turret Warp arrives where it lies. Needs an Orbital Relay in range.",
+    "TimeToConvert": 100000000,
+    "IconOverride": "{G}ad0d8cac-570b-e9e9-0313-e22dcf01c85e",
+    "Inputs": [
+      {
+        "Key": "1243a90f-608b-72b7-88ac-80c0c7a8c56e",
+        "Value": {
+          "Item": "1441250f-0df3-43ff-9224-dd3a935866a0",
+          "Amount": 1
+        }
+      },
+      {
+        "Key": "dce9f584-4bbb-7a71-b846-d5218a72cc2e",
+        "Value": {
+          "Item": "824e331b-a798-479e-9276-5d35dc02df35",
+          "Amount": 1
+        }
+      }
+    ],
+    "Outputs": [
+      {
+        "Key": "8cfbe601-cc03-496a-b6c2-aab4d773e5e3",
+        "Value": {
+          "Item": "47035980-ce59-e9c1-4347-1b5461598557",
+          "Amount": 1
+        }
+      }
+    ]
+  }
+}

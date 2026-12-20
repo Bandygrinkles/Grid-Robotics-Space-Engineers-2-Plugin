@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "290e5015-4de1-ac03-16d7-11cc3fd665db",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "bY9aSg4lW6h2G2EPDv4xDw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "eqJ6LMcLp77kFDCm0lJ9iA==",
+            "FileName": "TankTrack100_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "56c9534c-8e5e-e7db-d7de-7f8ee11a0cb7",
+            "Hash": "JBC2h6FiENVlwCXtNa+jjw=="
+          },
+          {
+            "Guid": "c8b6b50c-2634-fa24-d018-ce1b5f7447bc",
+            "Hash": "BQ++LESOmXOrZK8yrYKuQg=="
+          },
+          {
+            "Guid": "cd0099a5-8aed-0976-0af9-fc45176c3999",
+            "Hash": "76XYZd5uj+TFQK4g7wNpwA=="
+          },
+          {
+            "Guid": "eb09ccd2-00d7-c6ed-7326-094fc02d55ad",
+            "Hash": "cmq2uqaD3BJJbHke2czmtA=="
+          }
+        ],
+        "AssetHash": "bY9aSg4lW6h2G2EPDv4xDw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

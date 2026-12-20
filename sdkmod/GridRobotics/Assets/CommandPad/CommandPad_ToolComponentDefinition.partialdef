@@ -1,0 +1,21 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.931",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.931"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "eda01aee-d53e-4de9-abdb-1cb2b96040aa",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "9ef4bdf0-3ff0-0ecc-3ca6-c279b9c3fba9",
+      "Name": "HandPistol",
+      "DisplayName": "Mech Command Pad",
+      "EquipTime": 2499993,
+      "DequipTime": 2499993
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.ToolComponentDefinition",
+    "PriorityOverride": false
+  }
+}

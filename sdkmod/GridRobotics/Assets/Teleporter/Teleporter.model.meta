@@ -1,0 +1,61 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "195767fb-6d11-ebaa-f8c9-530663ddee21",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "L+k+fO/1vgcLQUn5boAnxg=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "7ztHsO3mecGYCFGvLjxPqw==",
+            "FileName": "Teleporter.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "332d09d4-f743-e896-7ab0-7ba308a22911",
+            "Hash": "YOiWCttjov/sb29ss5eQ7g=="
+          },
+          {
+            "Guid": "39efbaa3-de44-41a2-4150-98937e7a71c0",
+            "Hash": "NRtSQtR3RHCYw8OJHl5wLw=="
+          },
+          {
+            "Guid": "4415ad8c-7265-36dd-e2dc-deb5c748de2f",
+            "Hash": "Ds+6bUSB73FkSpNKAf84Ow=="
+          },
+          {
+            "Guid": "564bb135-f36d-674a-2b4f-ad4a03452531",
+            "Hash": "GNC+2Z8NLlca3iwb5RLOAA=="
+          },
+          {
+            "Guid": "7e67bfd0-6bda-69f2-47bc-f36940ccdfaa",
+            "Hash": "qyvba9QGvnBCpHnU1GeBYg=="
+          },
+          {
+            "Guid": "eb8502ee-243a-1290-f847-f96b1465aab0",
+            "Hash": "MWCwVXmTvM3kYBWZOGNqNA=="
+          }
+        ],
+        "AssetHash": "L+k+fO/1vgcLQUn5boAnxg==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "aea523f7-4e46-5b86-b030-0c8fc7123a93",
+    "Name": "Ship Gravity Wave Gun",
+    "Order": 10,
+    "Subcategories": [
+      {
+        "Key": "c3dc75a4-3671-2c61-6b97-9cb09c68c889",
+        "Value": "57d383fb-b3f3-4ce9-bc56-35b1b1ccae92"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

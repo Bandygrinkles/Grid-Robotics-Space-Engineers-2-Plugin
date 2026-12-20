@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "62d9f438-eea6-9042-f6d6-01b00be8b9b0",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "O9xjrO4Sza8vdOcfccPOlw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "srNItC6+QUhkPRPl5i669A==",
+            "FileName": "GravityGlow_White_cm.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "b8c12ad6-a10b-4fdb-bbc0-8f2d655380f0",
+            "Hash": "Qrn7DEnq6Q574Z6kGLgZjA=="
+          },
+          {
+            "Guid": "ff4e0188-d7ce-a05e-274b-44bc7950dc26",
+            "Hash": "OCQeZVcDzuVC9Q2IbXVsKQ=="
+          }
+        ],
+        "AssetHash": "O9xjrO4Sza8vdOcfccPOlw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

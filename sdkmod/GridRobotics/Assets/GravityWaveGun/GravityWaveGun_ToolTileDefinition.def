@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.305",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.305"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.ToolTileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "bb4efc6b-d8aa-b9a7-4d3a-54a9350673d1",
+    "Name": "Gravity Wave Gun",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "04bcf1fe-b8ad-3e95-bdec-335d1eed2f64",
+        "Value": "2728efb4-4fc8-47f3-bf90-d371184c6d02"
+      }
+    ],
+    "ToolPrefab": "317ea3c8-a567-e3ad-cde1-d4eb7e80a7f2",
+    "Icon": "{G}3950d66a-135c-1c73-073b-641071833047",
+    "Description": "Left click: a gravity beam to the loose grid in your sights, 40 m away at most, with whatever is jointed to it (up to 70 t in 1 g, 2200 t in space; not stations, not piloted grids); it holds them as you aim. Click again to let go. Hold right click and W/S push or pull it, A/D turn it, Q/E roll it, Shift + W/S tip it."
+  }
+}

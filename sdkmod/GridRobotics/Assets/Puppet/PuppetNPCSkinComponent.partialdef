@@ -1,0 +1,11 @@
+{
+  "$Bundles": { "Game2": "4.0.0.3165", "System.Runtime": "1.0.0.0", "VRage": "4.0.0.3165" },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "bb227639-f917-407f-9988-2306a07bc4f7",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": { "Guid": "d7f53682-684a-7b4d-d328-cdb7d6849197", "DefaultSkin": "a4409016-ae3c-4eed-d997-ac7b0218c833" },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Characters.SkinComponentDefinition",
+    "PriorityOverride": false
+  }
+}

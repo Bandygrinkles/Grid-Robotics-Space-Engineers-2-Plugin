@@ -1,0 +1,15 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "72b29ad7-5914-10ba-17d1-da2026de16da",
+    "SubParts": {
+      "3554be8d-129a-1151-482d-33a62193b653": "c54a56b2-506e-21db-3943-bc7c05b0f16f"
+    },
+    "MeshPartsToHideWhenActive": []
+  }
+}

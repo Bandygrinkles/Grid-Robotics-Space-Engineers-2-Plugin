@@ -1,0 +1,52 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2306",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2306"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "8ed5e3e7-c1f9-4778-b66b-b202f163b781",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "e1601a6d-dad4-feed-de40-93d6ca812c3b",
+      "OnDamagedBlockParticleEffect": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "27d9b5c1-cdc7-4f9f-8028-d9db09d64575"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": {
+              "HealthIntegrityLowerThreshold": 0,
+              "HealthIntegrityUpperThreshold": 0.99,
+              "ParticleEffects": [
+                {
+                  "Key": "a055631f-e770-4253-b0e0-5f1099070784",
+                  "Value": {
+                    "ParticleEffect": "2113ece5-6d63-4753-b12a-83664c3b22e9",
+                    "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+                    "Scale": 0.5
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "Removed": []
+      },
+      "OnConstructionStateChangedParticleEffect": {
+        "Scale": 0.5
+      },
+      "OnBlockDeathParticleEffect": {
+        "Scale": 0.25
+      },
+      "OnUseAudio": "event:/SFX/Block/AtennaSM",
+      "OnDestroyedAudio": "event:/SFX/Explosions/ExplosionBlockTiny"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.BlockEffectsComponentDefinition",
+    "PriorityOverride": false
+  }
+}

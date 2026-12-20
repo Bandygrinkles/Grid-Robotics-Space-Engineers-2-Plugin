@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.45",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.45"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.ToolTileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "1441b8ed-72d2-7863-2020-bf47e0d6c4e2",
+    "Name": "Turret Warp Beacon",
+    "Order": 15,
+    "Subcategories": [
+      {
+        "Key": "29beb326-a0e5-b185-8545-49ba72d7adfb",
+        "Value": "2728efb4-4fc8-47f3-bf90-d371184c6d02"
+      }
+    ],
+    "Icon": "{G}63b3dce0-7c56-423e-1b8e-514dfb8b2892",
+    "Description": "Throw it: 5 s later the Turret Warp arrives where it lies. Needs an Orbital Relay in range.",
+    "ToolPrefab": "aa44887e-44f0-5966-43c8-5236b74874a9"
+  }
+}

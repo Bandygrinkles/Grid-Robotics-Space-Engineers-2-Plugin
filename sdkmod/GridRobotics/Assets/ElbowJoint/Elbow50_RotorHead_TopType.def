@@ -1,0 +1,11 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.MechanicalBlocks.MechanicalBlockTopTypeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "06667802-e5e8-1a3a-8094-142f3d7ba07f"
+  }
+}

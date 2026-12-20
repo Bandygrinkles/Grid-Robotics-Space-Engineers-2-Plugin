@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "0daec937-a1fd-f9eb-006a-c2a54a869c72",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "0mZHWJTnA3Ncg63mqAN33g=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "Dp1kRqY7U94CM6L43eG5og==",
+            "FileName": "Elbow50_Joint_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "00f1a804-7b22-0f0a-8fe5-6a702619db81",
+            "Hash": "7IHTIRJK5UkwyyvAicztOg=="
+          },
+          {
+            "Guid": "51a9f408-fcd4-99b5-3bd6-1cf4416bbdcd",
+            "Hash": "9cREbA5/KvItYCzu/vI+Qw=="
+          },
+          {
+            "Guid": "b84dec4d-20be-442f-0ee1-1d6454e15ae8",
+            "Hash": "Uk8l1ymraarhJF8WfI3x1w=="
+          },
+          {
+            "Guid": "f1eed971-357c-7083-87d5-c509fdb11efc",
+            "Hash": "krooEb5ADIjiHEMfGwS0FA=="
+          }
+        ],
+        "AssetHash": "0mZHWJTnA3Ncg63mqAN33g==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

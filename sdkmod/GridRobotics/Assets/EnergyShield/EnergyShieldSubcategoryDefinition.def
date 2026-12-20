@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.SubcategoryDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "f7eb88cb-003a-ddd9-28aa-c92cd73c7de7",
+    "Name": "Shields",
+    "Tooltip": "Shields",
+    "Order": 3,
+    "Categories": [
+      {
+        "Key": "bad267af-b813-8823-f96d-9a0206b637ce",
+        "Value": "b544c2c1-2a3b-41fb-85eb-ac95b38df8a2"
+      }
+    ]
+  }
+}

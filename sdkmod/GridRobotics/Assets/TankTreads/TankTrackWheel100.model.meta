@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "84759c8e-c542-1387-79e7-becdf1eca3d6",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "kq6jImwlBaQSzknixImhWw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "l49CC9V0z6D1Bd0Ra/gZIw==",
+            "FileName": "TankTrackWheel100.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "a3609bda-5e30-5a0c-e1dc-15c9578d59c8",
+            "Hash": "YuDbQzk7l0letB637C9u6A=="
+          },
+          {
+            "Guid": "bb141567-1e1d-dd14-d1dc-e4bad658c2b5",
+            "Hash": "QDONWRmKAfanpcORjJwghA=="
+          },
+          {
+            "Guid": "e75953e5-a5ad-36dc-421f-862acdceabc7",
+            "Hash": "WcxzHRUO+/yQwqjusa4TVg=="
+          },
+          {
+            "Guid": "eb12ad3e-eec8-2121-683c-be0f7ff0f7e7",
+            "Hash": "psg27OkAcpPorXL/0KivEw=="
+          },
+          {
+            "Guid": "f8c2dcfd-302f-3b67-1bcc-7486cb72c1c8",
+            "Hash": "nWVOSnbctWaicEpRpsMNMg=="
+          }
+        ],
+        "AssetHash": "kq6jImwlBaQSzknixImhWw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

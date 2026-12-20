@@ -1,0 +1,39 @@
+{
+  "id": "SE2GridRobotics",
+  "name": "Grid Robotics, Orbital API + Mech Creator API",
+  "description": "Build walking mechs out of blocks (name a grid \"NPC: <name>\"), bring NPCs and hostile ships from your own blueprints with NPC Spawner blocks, call salvos from your ship's turrets (block groups Salvo Group 1-3) by throwing beacons, and move grids with the Gravity Wave Gun and the Tractor Beam Turret, build tanks with moving Tank Treads, pilot your grids from afar with the Grid Remote. Each feature can be switched off in features.ini.",
+  "author": "",
+  "builtWith": "Harmony 2.4.2",
+  "version": "0.4.0",
+  "tags": [
+    "Combat",
+    "Character",
+    "Building",
+    "Fun"
+  ],
+  "keys": [
+    {
+      "input": "Mouse::Left",
+      "use": "Fire a mech you drive (its main gun)"
+    },
+    {
+      "input": "Keyboard::Shift",
+      "use": "Run while driving a mech; with the Gravity Wave Gun holding a grid, the mouse turns it"
+    },
+    {
+      "input": "Mouse::Right",
+      "use": "At a Tractor Beam Turret holding a grid: held, the mouse turns what it holds"
+    },
+    {
+      "input": "Keyboard::W",
+      "use": "At a Tractor Beam Turret, with Shift: what it holds farther"
+    },
+    {
+      "input": "Keyboard::S",
+      "use": "At a Tractor Beam Turret, with Shift: what it holds nearer"
+    }
+  ],
+  "ports": [],
+  "notes": "Single player. Needs the SdkMods folder beside the DLL (the grid NPCs' body, the orbital beacon, the NPC Spawner block).",
+  "entry": "SE2GridRobotics.dll"
+}

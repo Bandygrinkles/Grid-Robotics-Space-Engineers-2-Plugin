@@ -1,0 +1,267 @@
+{
+ "stem": "EnergyBladeSmall",
+ "size": "small",
+ "intact_group": "Fracture_04",
+ "pieces": [
+  "Fracture_01",
+  "Fracture_02",
+  "Fracture_03"
+ ],
+ "critical": [
+  "Fracture_01",
+  "Fracture_03"
+ ],
+ "parts": {
+  "base": [
+   "Fracture_04-AtlasDecal_Parts02",
+   "Fracture_04-AtlasDecal_Stickers01",
+   "Fracture_04-AtlasDecal_Stickers02",
+   "Fracture_04-BrushedMetal",
+   "Fracture_04-Chrome",
+   "Fracture_04-EmissiveWhite",
+   "Fracture_04-PaintedMetalColorable",
+   "Fracture_04-PaintedMetalDarker"
+  ],
+  "fractured": [
+   "Fracture_01-AtlasDecal_Parts02",
+   "Fracture_01-AtlasDecal_Stickers01",
+   "Fracture_01-AtlasDecal_Stickers02",
+   "Fracture_01-EmissiveWhite",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_02-Chrome",
+   "Fracture_02-EmissiveWhite",
+   "Fracture_02-PaintedMetalColorable",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_03-BrushedMetal",
+   "Fracture_03-Chrome",
+   "Fracture_03-EmissiveWhite",
+   "Fracture_03-PaintedMetalColorable",
+   "Fracture_03-PaintedMetalDarker"
+  ],
+  "deformed": [
+   "Fracture_01-AtlasDecal_Parts02",
+   "Fracture_01-AtlasDecal_Stickers01",
+   "Fracture_01-AtlasDecal_Stickers02",
+   "Fracture_01-EmissiveWhite",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_02-Chrome",
+   "Fracture_02-EmissiveWhite",
+   "Fracture_02-PaintedMetalColorable",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_03-BrushedMetal",
+   "Fracture_03-Chrome",
+   "Fracture_03-EmissiveWhite",
+   "Fracture_03-PaintedMetalColorable",
+   "Fracture_03-PaintedMetalDarker"
+  ]
+ },
+ "materials": {
+  "base": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ]
+  },
+  "fractured": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "3": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "deformed": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "3": [
+    "PaintedMetalColorable"
+   ]
+  }
+ },
+ "triangles": {
+  "base": [
+   4730,
+   1174,
+   232
+  ],
+  "fractured": [
+   4730,
+   2632,
+   232,
+   24
+  ],
+  "deformed": [
+   4730,
+   2632,
+   232,
+   24
+  ]
+ },
+ "sizes": {
+  "base": [
+   0.5,
+   1.3179,
+   0.5006
+  ],
+  "fractured": [
+   0.5,
+   1.3179,
+   0.5006
+  ],
+  "deformed": [
+   0.5,
+   1.3179,
+   0.5006
+  ]
+ },
+ "plans": {
+  "base": {
+   "limits": [
+    12546,
+    2227,
+    518,
+    32
+   ],
+   "levels": [
+    0,
+    2,
+    3
+   ],
+   "counts": [
+    4730,
+    2632,
+    1174,
+    232,
+    24
+   ]
+  },
+  "fractured": {
+   "limits": [
+    23012,
+    4084,
+    950,
+    58
+   ],
+   "levels": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "counts": [
+    4730,
+    2632,
+    1174,
+    232,
+    24
+   ]
+  },
+  "deformed": {
+   "limits": [
+    23012,
+    4084,
+    950,
+    58
+   ],
+   "levels": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "counts": [
+    4730,
+    2632,
+    1174,
+    232,
+    24
+   ]
+  }
+ },
+ "unlocked": [
+  "base"
+ ],
+ "cells": 24,
+ "front": 1.25,
+ "mouth": [
+  0.0,
+  1.0667,
+  0.0
+ ],
+ "light": [
+  0.0,
+  1.07,
+  0.0
+ ],
+ "particles": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "glow": "EmissiveWhite"
+}

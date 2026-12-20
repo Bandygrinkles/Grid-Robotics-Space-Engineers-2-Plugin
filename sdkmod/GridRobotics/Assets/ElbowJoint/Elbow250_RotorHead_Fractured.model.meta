@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "aac4fed2-70bf-b88b-1b52-47767947f58d",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "uJnzd2OPUpGfabD921/CHg=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "ntUiTcl7HyTz0sLiMi1WiA==",
+            "FileName": "Elbow250_RotorHead_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "09bfbab2-a43c-12dd-70bc-7fcdc4367f15",
+            "Hash": "xGUtoZMMSp3O+mCDx5Vv3w=="
+          },
+          {
+            "Guid": "1e2baa67-908b-56c6-9aa9-32507bd2e94e",
+            "Hash": "9mQVM5Dh9ctff+oUbktzcw=="
+          },
+          {
+            "Guid": "6d297d29-aa78-f6d1-59bf-d73013c64497",
+            "Hash": "VmVEAaNwavPx0qdJ1z64ww=="
+          },
+          {
+            "Guid": "9fca5151-5e76-ea0d-9181-e7417f527bc2",
+            "Hash": "OPF7B9A8sxuF7LqsqkN3fA=="
+          }
+        ],
+        "AssetHash": "uJnzd2OPUpGfabD921/CHg==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

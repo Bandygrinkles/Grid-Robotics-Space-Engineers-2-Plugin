@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "87557c7a-b7cb-de71-d16e-7e9e68e7a475",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "OawTTZ/8fzp+pHOuM1pKdQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "OUFqIZ3PSsBrK0TUfBBnDQ==",
+            "FileName": "GravityGlow_Amethyst_cm.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "b8c12ad6-a10b-4fdb-bbc0-8f2d655380f0",
+            "Hash": "Qrn7DEnq6Q574Z6kGLgZjA=="
+          },
+          {
+            "Guid": "f883b6b3-b24b-9c17-9679-37366009c62a",
+            "Hash": "wQKiI/QhBFQkAPrYKIUjqQ=="
+          }
+        ],
+        "AssetHash": "OawTTZ/8fzp+pHOuM1pKdQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

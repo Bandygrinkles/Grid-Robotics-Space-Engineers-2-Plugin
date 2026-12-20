@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "2e284287-2f05-40ee-8a2d-610c3fc9176a",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "d7df5136-5b8f-0f4f-a355-b041340697d6",
+      "MaxLightBrightness": 100
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.Point.PointLightDefinition",
+    "PriorityOverride": false
+  }
+}

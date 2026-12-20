@@ -1,0 +1,28 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1915",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1915"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e14e3f8b-652a-4831-a811-0f23751fd30d",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c524180d-b20f-4e0a-a0e9-f1268799264a",
+      "UIData": {
+        "Name": "Teleporter",
+        "Icon": "{G}f5a39c05-4520-ed04-0902-5b304cf4bb49"
+      },
+      "BlockKind": "e330e5a5-c4d9-c2da-c95e-9809678d6463",
+      "ConsumedResource": {
+        "Amount": 0
+      },
+      "Recipe": "5082788f-7ede-a62f-1258-b293f54ce362",
+      "Density": "4f0b5620-2f91-9921-c204-63a7edaba76c",
+      "DisplaySizeOverride": 2.5
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

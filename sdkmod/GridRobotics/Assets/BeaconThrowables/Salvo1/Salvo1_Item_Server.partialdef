@@ -1,0 +1,48 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.19",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.19"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "69c66197-d47e-4137-9c4a-c4e99295728c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "432194cd-fa44-2337-bc01-1bc6a7608f53",
+      "_entity": {
+        "Definition": "6d1b8e79-e031-92f1-cc8e-da406be1de13",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "7faa09a6-04a8-42ab-85f1-372e57f1bac8",
+            "91d8d732-7656-4862-9fdc-2a8f7988e922",
+            "d6e8eaa7-e500-495d-b507-9707dec46989",
+            "da3bc10e-f394-4cf7-b0b6-b45bb8526c61",
+            "8f75f9c3-b08e-40a8-8dc4-03c3d198f0dc",
+            "d234cd5c-8251-4465-8d8c-376657a838e2",
+            "408b535d-7d25-4cb7-a5cc-ea91d81c5704",
+            "591ed175-88ce-4668-a071-1c8ce8575880"
+          ],
+          "Changed": [
+            {
+              "Kind": "Insert",
+              "Index": 6,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Throwables.ThrowableFuseComponentObjectBuilder"
+              }
+            },
+            {
+              "Kind": "Insert",
+              "Index": 7,
+              "Value": null
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

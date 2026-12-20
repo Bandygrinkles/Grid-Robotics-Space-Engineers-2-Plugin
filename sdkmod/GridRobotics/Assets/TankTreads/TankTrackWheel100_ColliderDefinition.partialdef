@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2716",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2716"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b0fc3dbb-b18d-449c-b980-968987f58784",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "9e3150a1-c937-2d07-3efc-85116a818015",
+      "WheelMass": 300
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.MechanicalBlocks.Wheels.WheelColliderDefinition",
+    "PriorityOverride": false
+  }
+}

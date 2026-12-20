@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2320",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2320"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "a37f096b-4d6e-2909-ed50-3fb834175a18",
+    "DisplayName": "Grid Remote",
+    "Description": "Pilots your grids from afar",
+    "Icon": "{G}18f1eec5-8d3c-4fab-d6b1-4b55cfccf269",
+    "MassPerUnit": 1,
+    "Flags": 0,
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ShouldAutoEquip": true,
+    "ShowDiscoveryFanfare": true,
+    "ExplosiveRisk": 0
+  }
+}

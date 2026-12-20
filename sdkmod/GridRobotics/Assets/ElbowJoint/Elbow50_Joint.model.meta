@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "b6d903c9-b7af-430e-d26f-bad69df7c827",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "/2Ys7eExVUt0mhjBWALWqw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "zu6+FtEFgBcWAUjbdK9hjg==",
+            "FileName": "Elbow50_Joint.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "0ad53ef6-a2fa-aa28-0b99-980223adaaa5",
+            "Hash": "0cXPpA+B1Faaod1oP2Bl6w=="
+          },
+          {
+            "Guid": "0e7e3859-a97a-c76e-5fd0-ca10c23cd3b9",
+            "Hash": "C2w5hmwpdMJPMkH4sY2dzQ=="
+          },
+          {
+            "Guid": "31061e79-1138-d1d8-8ef3-3ebf63eef435",
+            "Hash": "BSs8xuvVkZKBkXiFDcZF2Q=="
+          },
+          {
+            "Guid": "f83376db-8cb1-8508-4b4e-36648448c32d",
+            "Hash": "rkmkukat78SINOEXT8N+tw=="
+          }
+        ],
+        "AssetHash": "/2Ys7eExVUt0mhjBWALWqw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

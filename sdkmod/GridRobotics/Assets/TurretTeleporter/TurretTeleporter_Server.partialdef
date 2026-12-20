@@ -1,0 +1,42 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e64b0dae-083c-4158-b727-31f1363e29ca",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "9fb80d10-b242-4540-34c2-fd26bd6619e5",
+      "_entity": {
+        "Definition": "248ecb15-9b52-d40b-b390-41a0a8782e93",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+            "569ce990-cb2b-47a0-abdd-19c462773bae"
+          ],
+          "Changed": [
+            {
+              "Kind": "Update",
+              "Index": 5,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.LightObjectBuilder",
+                "LightBrightness": 60
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

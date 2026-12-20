@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "b5684b22-b088-d222-efbb-0ef9e9384c7c",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "jqEQM56HxTg0qv4pYE+bnQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "W3ZsyRrR7K8MWfL9zuEFCw==",
+            "FileName": "GravityWaveGun_Orb_PaleRed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "310c8fb3-2fef-eaa8-9e2c-0effdf44cfc4",
+            "Hash": "UvQ/DiAEbZM0ejRF4JCdzQ=="
+          },
+          {
+            "Guid": "ce9e3180-1fae-100e-0f73-29b17b40f38e",
+            "Hash": "uIDcjklIu+ParatuE1CA6A=="
+          },
+          {
+            "Guid": "f36799fc-7dbd-debd-53a0-bd7c107aac5a",
+            "Hash": "JNJXKMDtvk2qJGLDgIdNRg=="
+          }
+        ],
+        "AssetHash": "jqEQM56HxTg0qv4pYE+bnQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

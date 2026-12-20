@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "3c68e06c-9f9b-73c2-ebf3-26c6c6dbd183",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "eaoMttV/dbRt87NeAIn2AQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "VaHOagFE411TaSyQnZM/zQ==",
+            "FileName": "GravityGlow_PastelRose_cm.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "2e27ed77-3944-4d56-9f36-e1fd7692a577",
+            "Hash": "pToeydzCZnCN7/l4/oR/Pw=="
+          },
+          {
+            "Guid": "b8c12ad6-a10b-4fdb-bbc0-8f2d655380f0",
+            "Hash": "Qrn7DEnq6Q574Z6kGLgZjA=="
+          }
+        ],
+        "AssetHash": "eaoMttV/dbRt87NeAIn2AQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

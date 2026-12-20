@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "50938447-2719-a48c-f61e-91a80c12aa3e",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "Y14UyAaCZSLBfrOt7YomzQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "TUMB6qDt6Weg+/+j0Le6gw==",
+            "FileName": "TractorTurret_S2Glow_PastelChartreuse.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "2e8e08ea-bbec-f80d-1ee6-44393e81bb1e",
+            "Hash": "dfetSEpEkeO1TSnIT9uRFw=="
+          },
+          {
+            "Guid": "52702d49-d050-b31e-1c37-3dbbf48960e7",
+            "Hash": "32ZUqOoJymSGDmTvjgBVSg=="
+          }
+        ],
+        "AssetHash": "Y14UyAaCZSLBfrOt7YomzQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "05bda5aa-740a-47d0-ae20-65c1b1e3cf27",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "526d5837-ea65-0db5-8d06-f7c21cbaa5c4",
+      "UIData": {
+        "Name": "Mine Layer",
+        "Icon": "{G}6e77da0e-29c8-7519-cb26-ea170b4da5de"
+      },
+      "Fragility": "bddfcba6-9f25-4b6f-8cd8-d5329d13a3c0",
+      "Recipe": "68540399-5720-4e64-a62a-7b6803812667",
+      "BlockKind": "11f9baf6-4111-bbac-e094-e686d53288d8"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.346",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.346"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "a74c6fd1-fa39-4f24-89cb-17a46e65cfd7",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "25980d0f-dcb7-d83c-2c4e-c70d8e2f5816"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.BreakableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

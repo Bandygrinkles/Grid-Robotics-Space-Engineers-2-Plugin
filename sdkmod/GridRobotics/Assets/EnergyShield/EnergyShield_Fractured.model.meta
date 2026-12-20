@@ -1,0 +1,85 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "85ec4f2d-dacd-3069-4e05-3983c7707061",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": false,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": true,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "jQ0J+vUKt4gmy6mNjeX2nQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "fOL30EbeFgpvGJRvu8bedw==",
+            "FileName": "EnergyShield_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model exceeded material limit(4>=1).",
+            "Description": "Model of size 2.5018325m has too many materials, lod 4 has 4 materials, but should not exceed 1. Fractures can lead to increasing material count because each fracture must have individual materials. Try decreasing the number of fractures or simplifying the materials on each fracture.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "256816a0-ed6d-2283-d73a-726243e47fb5",
+            "Hash": "5hIAiZQeYky9t78A4PtVoQ=="
+          },
+          {
+            "Guid": "2c4178ab-198e-283d-0a2b-05907bf1bff6",
+            "Hash": "Ng9Y6/NA8tulomAzxUerZQ=="
+          },
+          {
+            "Guid": "710cc497-6dd1-4a87-b29b-375f69cfba94",
+            "Hash": "ZWwWp/QGWEINldTGOfOUzg=="
+          },
+          {
+            "Guid": "b88131bd-5f8f-f458-d883-8250eb30c89d",
+            "Hash": "N+I10r7eO8V8WuwO7gLhYA=="
+          },
+          {
+            "Guid": "f3759622-72f2-b70f-b17c-88dbb19c165c",
+            "Hash": "frOcSteCwHuZPs9+cL/RoQ=="
+          },
+          {
+            "Guid": "f3a9100b-43b9-2e57-8d40-d4519988ebbf",
+            "Hash": "DDOWpvqTstgWKnV7EDAxYg=="
+          }
+        ],
+        "AssetHash": "jQ0J+vUKt4gmy6mNjeX2nQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

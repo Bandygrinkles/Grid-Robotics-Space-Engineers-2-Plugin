@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "37168598-0e13-11d3-1bb7-06883ad1edf5",
+    "Name": "Grid Warper",
+    "Description": "Lets an Orbital Relay call its grid. Each one placed is numbered (Grid Warper 1 to 20) and the Gearforge makes its Grid Warp Beacon; throw it and the ship warps in above the beacon, this block's top facing up. On a powered-on grid mech, the mech stands up where the beacon lies.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "071016b3-ce51-8552-2d6e-212303becac1",
+        "Value": "7376c78e-5ec2-384f-6e29-422156c4978e"
+      }
+    ]
+  }
+}

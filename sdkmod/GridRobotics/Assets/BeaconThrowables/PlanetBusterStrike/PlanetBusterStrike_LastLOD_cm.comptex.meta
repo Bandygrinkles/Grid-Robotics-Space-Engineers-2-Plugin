@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.90",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.90"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "a81587e3-ad9d-9356-3815-dd6ac1a58566",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "q5Uos06Bk6jvrHj1VjqFKA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "kDI9M0ozYfvfdM+lKe4fWQ==",
+            "FileName": "PlanetBusterStrike_LastLOD_cm.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "170f14fc-dad6-4db0-bda9-61c799a7f989",
+            "Hash": "Z4jfFnCXMOY6/SspyPJtRw=="
+          },
+          {
+            "Guid": "374881b7-1631-b7e0-51c9-b056a472b839",
+            "Hash": "866uxdmS3CXDH+ZFc6wdoA=="
+          },
+          {
+            "Guid": "b8c12ad6-a10b-4fdb-bbc0-8f2d655380f0",
+            "Hash": "Qrn7DEnq6Q574Z6kGLgZjA=="
+          }
+        ],
+        "AssetHash": "q5Uos06Bk6jvrHj1VjqFKA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

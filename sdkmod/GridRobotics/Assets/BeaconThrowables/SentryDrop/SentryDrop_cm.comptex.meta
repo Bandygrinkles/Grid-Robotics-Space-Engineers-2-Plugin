@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.90",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.90"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "79281d7d-1944-23fe-333d-66f5970d174b",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "Wf6p1VQMo11vTdb5+5pnHw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "VoabrbSai1fN63M/MDfGJA==",
+            "FileName": "SentryDrop_cm.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "2d9afe23-2a1f-4792-b6e8-68a2e4616d60",
+            "Hash": "yUEswsjlnck+WHHBVgxVPg=="
+          },
+          {
+            "Guid": "59148a43-8a1f-5c91-4e88-29bda5070b16",
+            "Hash": "/zv0l86skSdvgzEl+6Ctgg=="
+          },
+          {
+            "Guid": "b8c12ad6-a10b-4fdb-bbc0-8f2d655380f0",
+            "Hash": "Qrn7DEnq6Q574Z6kGLgZjA=="
+          }
+        ],
+        "AssetHash": "Wf6p1VQMo11vTdb5+5pnHw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

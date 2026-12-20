@@ -1,0 +1,21 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.931",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.931"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "eda01aee-d53e-4de9-abdb-1cb2b96040aa",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c0093533-9df7-2d85-40c7-8b7d7c7613e3",
+      "Name": "HandPistol",
+      "DisplayName": "Grid Remote",
+      "EquipTime": 2499993,
+      "DequipTime": 2499993
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.ToolComponentDefinition",
+    "PriorityOverride": false
+  }
+}

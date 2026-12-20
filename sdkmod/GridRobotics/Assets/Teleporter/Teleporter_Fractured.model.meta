@@ -1,0 +1,61 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "4f4cd901-2805-2515-b712-32c452bea0d7",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "k908BCT6sSgVIT5v/zABBQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "sQjsvRYqh73CGWN0HudT2Q==",
+            "FileName": "Teleporter_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "39585007-e92c-224b-b35d-fd3c29067caa",
+            "Hash": "ZyU4DPCLtjQ6bmR76sKl6w=="
+          },
+          {
+            "Guid": "5d7f66e4-9dc0-1dc5-b03b-80fc03a9a32e",
+            "Hash": "gZh694tSnJ2jH+Q1M6ZTow=="
+          },
+          {
+            "Guid": "7cb2778b-d904-b21c-34db-46f5c2934174",
+            "Hash": "zZLSvh14PoQTJqOLIAJVYg=="
+          },
+          {
+            "Guid": "9e4f55d4-76f8-a376-9473-d687a32ad070",
+            "Hash": "UFb8ivCzMq+Yr2XMeOuXgQ=="
+          },
+          {
+            "Guid": "c7faabb1-6829-4067-5a18-9a9c90655b50",
+            "Hash": "GIyE5f6LWihwRJy4I7sJZA=="
+          },
+          {
+            "Guid": "ea566ae1-b1e9-6e90-9f6a-e5eb2b1ecc8c",
+            "Hash": "REGBQRJEeRvkRs90GYEE3Q=="
+          }
+        ],
+        "AssetHash": "k908BCT6sSgVIT5v/zABBQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

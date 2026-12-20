@@ -1,0 +1,30 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Render.BlockMaterialSwapperDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "18e2d8d0-7e73-ebcf-e963-7463faf2da70",
+    "WorkingReplacementModels": [
+      "{G}5e37e8e8-c376-d91e-ecb6-90bd87b1d5ac",
+      "{G}d253a035-81c9-e255-af7e-f1a6e7ae6404",
+      "{G}85ec4f2d-dacd-3069-4e05-3983c7707061"
+    ],
+    "WorkingReplacementsMeshParts": [
+      {
+        "$Key": "EmissiveOff",
+        "$Value": "78f2cbaa-112e-4068-99e7-c146d4da58f2"
+      },
+      {
+        "$Key": "Fracture_01-EmissiveOff",
+        "$Value": "78f2cbaa-112e-4068-99e7-c146d4da58f2"
+      },
+      {
+        "$Key": "Fracture_03-EmissiveOff",
+        "$Value": "78f2cbaa-112e-4068-99e7-c146d4da58f2"
+      }
+    ]
+  }
+}

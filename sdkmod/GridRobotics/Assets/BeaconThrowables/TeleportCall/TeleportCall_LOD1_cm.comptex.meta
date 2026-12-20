@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.90",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.90"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "224bdc5f-be90-bd3d-1c81-7f02990c0b63",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "Q6sNbHkveyOAE7dmYkcIPQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "cvZnF08t7hL4Es4OBnbIyQ==",
+            "FileName": "TeleportCall_LOD1_cm.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "b4eeb42d-deab-5dfe-3ac6-ca1b85f0efdb",
+            "Hash": "DaF8OF7mNVGLw+2WQch/zQ=="
+          },
+          {
+            "Guid": "b7e47c29-7cee-4e15-9dc5-0ea0e3a7b309",
+            "Hash": "40q+9P1EhMKfXSccUFH1dw=="
+          },
+          {
+            "Guid": "b8c12ad6-a10b-4fdb-bbc0-8f2d655380f0",
+            "Hash": "Qrn7DEnq6Q574Z6kGLgZjA=="
+          }
+        ],
+        "AssetHash": "Q6sNbHkveyOAE7dmYkcIPQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1579"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "8974009e-aa8b-4358-be4e-85a46c4337e1",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "995e27cc-ac4a-6bb6-43ff-cb7177c9bb76",
+      "Model": "{G}21682b41-6ecf-4d67-b2bd-d4ceb6e18feb",
+      "Dummies": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "7c6dc3c4-17ea-4eea-813e-19f5d03ad7fa",
+          "4b89e844-17ab-48de-b385-0bd7d365ba9b",
+          "b5f54ecc-c855-4c26-ab49-86463d1d853c"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": {
+              "Name": "Barrel",
+              "Transform": {
+                "Transform": {
+                  "Position": {
+                    "X": 0.7,
+                    "Y": 0,
+                    "Z": -0.225
+                  },
+                  "Orientation": {
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0,
+                    "W": 1
+                  }
+                },
+                "EulerHint": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                }
+              },
+              "Scale": {
+                "X": 1,
+                "Y": 1,
+                "Z": 1
+              },
+              "Type": "6fc9829d-3ee4-4735-b229-e00157f67a42",
+              "SupportingFracture": null,
+              "HighlightSection": null
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": {
+              "Name": "Projecticle Spawn",
+              "Transform": {
+                "Transform": {
+                  "Position": {
+                    "X": 0.5,
+                    "Y": -0.3,
+                    "Z": 5
+                  },
+                  "Orientation": {
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0,
+                    "W": 1
+                  }
+                },
+                "EulerHint": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                }
+              },
+              "Scale": {
+                "X": 1,
+                "Y": 1,
+                "Z": 1
+              },
+              "Type": "821d416d-a77f-420c-bb48-4269056fa46f",
+              "SupportingFracture": null,
+              "HighlightSection": null
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 2,
+            "Value": {
+              "Name": "Magazine",
+              "Transform": {
+                "Transform": {
+                  "Position": {
+                    "X": -0.10746413,
+                    "Y": 0,
+                    "Z": -0.24877574
+                  },
+                  "Orientation": {
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0,
+                    "W": 1
+                  }
+                },
+                "EulerHint": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                }
+              },
+              "Scale": {
+                "X": 1,
+                "Y": 1,
+                "Z": 1
+              },
+              "Type": "ff0fbd63-71f7-4c26-9d0e-163f8c7f3897",
+              "SupportingFracture": null,
+              "HighlightSection": null
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Game.Components.Models.ModelComponentDefinition",
+    "PriorityOverride": false
+  }
+}

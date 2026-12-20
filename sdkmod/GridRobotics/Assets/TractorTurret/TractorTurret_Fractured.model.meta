@@ -1,0 +1,61 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "4d5b37fb-cbad-c3a8-ce13-d69d303a0f6c",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "EYm2mnXxhE0xOzHsKcXoXg=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "MO00lxH2u4FjKCgKV0PyGw==",
+            "FileName": "TractorTurret_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "155ef0e6-aa82-1e2a-9961-0079026c4ded",
+            "Hash": "RbY3oO7+OHp0rpJQUuX8Xg=="
+          },
+          {
+            "Guid": "5c34d6f1-5e88-44ab-0ec9-dda27a3d75be",
+            "Hash": "Kw05KIaza6/Bv+4Q2xM8YA=="
+          },
+          {
+            "Guid": "5f02d78d-4b5f-2999-f44b-1743e0e88138",
+            "Hash": "IpqIGsM9loSfAkSsc2sXdg=="
+          },
+          {
+            "Guid": "8fad429b-cd2c-c272-f268-b2de5d3f93d4",
+            "Hash": "/DRoNP8aPDbvDRXpTo6q2A=="
+          },
+          {
+            "Guid": "c3828388-7c03-e368-7ac6-0d5f917c56c6",
+            "Hash": "JgrC3EK0Sin7ZbBzCvPbIw=="
+          },
+          {
+            "Guid": "ee8889f3-ebf7-cddb-b533-92dba0ba7f78",
+            "Hash": "2j+rZbgdfNqIOOi/FhihNg=="
+          }
+        ],
+        "AssetHash": "EYm2mnXxhE0xOzHsKcXoXg==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

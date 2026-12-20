@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "11f9baf6-4111-bbac-e094-e686d53288d8",
+    "Name": "Mine Layer",
+    "Description": "A fixed weapon that drops clusters of frag grenades as mines, fired like the ship's other guns. Loads frag grenades through its conveyor port. Needs Grid Robotics to lay them.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "f37c404d-d3d5-48ee-b07b-6eef93a7a687",
+        "Value": "51062312-0b0d-d5d8-014d-c4592774b1e2"
+      }
+    ]
+  }
+}

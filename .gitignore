@@ -1,0 +1,68 @@
+# Build output
+bin/
+obj/
+dist/
+
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+
+# Local tools and scratch (portable Blender, decompiled game code, test captures) never belong in the repo
+tools/blender-dl/
+decompiled/
+shots/
+*.log
+__pycache__/
+*.pyc
+
+# Written by build.py from design/sheets
+src/GridRobotics/Generated/
+
+# Made from the game's own assets by tools/ (README: Not in this repository): never committed
+tools/gravitywaves/sdkmod/GravityWaves/Assets/
+tools/gravitywaves/sdkmod/GravityWaves/Scripts/
+tools/gravitywaves/tools/shipgun/unused_layout.json
+sdkmod/GridRobotics/Assets/BeaconThrowables/**/*.fbx*
+sdkmod/GridRobotics/Assets/BeaconThrowables/**/*.png*
+sdkmod/GridRobotics/Assets/BeaconThrowables/**/*.gltf*
+sdkmod/GridRobotics/Assets/BeaconThrowables/**/*.bin*
+sdkmod/GridRobotics/Assets/CommandPad/**/*.fbx*
+sdkmod/GridRobotics/Assets/CommandPad/**/*.png*
+sdkmod/GridRobotics/Assets/CommandPad/**/*.gltf*
+sdkmod/GridRobotics/Assets/CommandPad/**/*.bin*
+sdkmod/GridRobotics/Assets/WarpRemote/**/*.fbx*
+sdkmod/GridRobotics/Assets/WarpRemote/**/*.png*
+sdkmod/GridRobotics/Assets/WarpRemote/**/*.gltf*
+sdkmod/GridRobotics/Assets/WarpRemote/**/*.bin*
+sdkmod/GridRobotics/Assets/ElbowJoint/**/*.fbx*
+sdkmod/GridRobotics/Assets/ElbowJoint/**/*.png*
+sdkmod/GridRobotics/Assets/ElbowJoint/**/*.gltf*
+sdkmod/GridRobotics/Assets/ElbowJoint/**/*.bin*
+sdkmod/GridRobotics/Assets/MechaBrain/**/*.fbx*
+sdkmod/GridRobotics/Assets/MechaBrain/**/*.png*
+sdkmod/GridRobotics/Assets/MechaBrain/**/*.gltf*
+sdkmod/GridRobotics/Assets/MechaBrain/**/*.bin*
+sdkmod/GridRobotics/Assets/GravityWaveGun/**/*.fbx*
+sdkmod/GridRobotics/Assets/GravityWaveGun/**/*.png*
+sdkmod/GridRobotics/Assets/GravityWaveGun/**/*.gltf*
+sdkmod/GridRobotics/Assets/GravityWaveGun/**/*.bin*
+sdkmod/GridRobotics/Assets/TractorTurret/**/*.fbx*
+sdkmod/GridRobotics/Assets/TractorTurret/**/*.png*
+sdkmod/GridRobotics/Assets/TractorTurret/**/*.gltf*
+sdkmod/GridRobotics/Assets/TractorTurret/**/*.bin*
+sdkmod/GridRobotics/Assets/ShipGravityGun/**/*.fbx*
+sdkmod/GridRobotics/Assets/ShipGravityGun/**/*.png*
+sdkmod/GridRobotics/Assets/ShipGravityGun/**/*.gltf*
+sdkmod/GridRobotics/Assets/ShipGravityGun/**/*.bin*
+sdkmod/GridRobotics/Assets/Puppet/**/*.fbx*
+sdkmod/GridRobotics/Assets/Puppet/**/*.png*
+sdkmod/GridRobotics/Assets/Puppet/**/*.gltf*
+sdkmod/GridRobotics/Assets/Puppet/**/*.bin*
+
+# The players' release zip, staged by tools/github_copy.py for the Releases page (never committed)
+release/

@@ -1,0 +1,13 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.931",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.931"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.GameSystems.ProjectileSystems.AmmoDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "ce498e78-d400-e0a8-61c0-d6ccd0a0404d",
+    "Capacity": 2,
+    "ProjectileDefinition": "f55c4409-623c-623f-1c5f-5ead3d748f62"
+  }
+}

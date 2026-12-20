@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.800",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.800"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "3076c648-bb9b-4d84-b0a9-b3ea27e91127",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "292cd911-2701-d01a-74c0-0dfb8bcb223e",
+      "TriggerSettings": "0d3438e0-7421-4b58-bb5e-4af28ed58c8b",
+      "MaxAffectDistance": 150,
+      "MaxGravitationalAcceleration": 98.0665,
+      "MinGravitationalAcceleration": 9.80665,
+      "GeneratedGravityTypes": "fcb55059-1d5d-ded3-cab6-e7da9c2eb681"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.GameSystems.RangedAffectGenerators.Gravity.GravityGeneratorDefinition",
+    "PriorityOverride": false
+  }
+}

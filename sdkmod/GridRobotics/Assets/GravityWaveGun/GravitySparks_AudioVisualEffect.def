@@ -1,0 +1,12 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.Game.Client.Effects.Definitions.AudioVisualEffectDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+    "ParticleEffectDefinition": "a332cf71-0d89-7ea8-8f89-800b2f7fcd06",
+    "ProjectileHitOrientation": "HitNormal"
+  }
+}

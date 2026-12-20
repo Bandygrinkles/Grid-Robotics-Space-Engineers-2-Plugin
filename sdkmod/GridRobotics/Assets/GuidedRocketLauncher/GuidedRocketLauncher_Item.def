@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2320",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2320"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "52574ca4-d16e-7998-1dad-fe432f7abf5d",
+    "DisplayName": "Guided Rocket Launcher",
+    "Description": "A rocket launcher whose rockets can be steered",
+    "Icon": "{G}f39fd393-059f-90e8-1e0e-0fc0faada8fd",
+    "MassPerUnit": 13,
+    "Flags": 0,
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ShouldAutoEquip": true,
+    "ShowDiscoveryFanfare": true,
+    "ExplosiveRisk": 0
+  }
+}

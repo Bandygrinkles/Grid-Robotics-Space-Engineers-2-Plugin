@@ -1,0 +1,40 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.51",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.51"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Production.ItemConverters.ItemRecipeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "b2d0dca5-7483-5d51-e161-2eea0b146daa",
+    "DisplayNameOverride": "Salvo Beacon 3",
+    "DescriptionOverride": "Throw it: 5 s later the Salvo 3 arrives where it lies. Needs an Orbital Relay in range.",
+    "TimeToConvert": 100000000,
+    "IconOverride": "{G}49b655c5-f873-1e4e-644b-e267db6092de",
+    "Inputs": [
+      {
+        "Key": "9db0ddaa-6aba-a973-29ef-1230d4243f66",
+        "Value": {
+          "Item": "1441250f-0df3-43ff-9224-dd3a935866a0",
+          "Amount": 1
+        }
+      },
+      {
+        "Key": "c14b947d-6820-4528-72f8-106afd63b598",
+        "Value": {
+          "Item": "824e331b-a798-479e-9276-5d35dc02df35",
+          "Amount": 1
+        }
+      }
+    ],
+    "Outputs": [
+      {
+        "Key": "142aeacd-9af9-6e07-7bec-575fd33ef47d",
+        "Value": {
+          "Item": "e27628f4-a3f9-d0a6-a6a2-5dc5cd6e304a",
+          "Amount": 1
+        }
+      }
+    ]
+  }
+}

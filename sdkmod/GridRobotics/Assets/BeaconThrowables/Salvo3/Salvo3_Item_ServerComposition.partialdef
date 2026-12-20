@@ -1,0 +1,77 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.19",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.19"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "40452abc-538b-45fd-a75b-012f564932e7",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "b87bb518-4e1b-044d-7af7-c8cff676154e",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "ThrowableFuseComponent",
+            "$Value": "408b535d-7d25-4cb7-a5cc-ea91d81c5704"
+          },
+          {
+            "$Key": "ContactCollectorComponent",
+            "$Value": "591ed175-88ce-4668-a071-1c8ce8575880"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "7faa09a6-04a8-42ab-85f1-372e57f1bac8",
+          "91d8d732-7656-4862-9fdc-2a8f7988e922",
+          "d6e8eaa7-e500-495d-b507-9707dec46989",
+          "da3bc10e-f394-4cf7-b0b6-b45bb8526c61",
+          "8f75f9c3-b08e-40a8-8dc4-03c3d198f0dc",
+          "d234cd5c-8251-4465-8d8c-376657a838e2",
+          "408b535d-7d25-4cb7-a5cc-ea91d81c5704",
+          "591ed175-88ce-4668-a071-1c8ce8575880"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 0,
+            "Value": {
+              "Definition": "5a7272a4-750b-d9b9-ba90-4d232d12f8ec"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "72374e9d-fa09-4c1c-ae6d-31b6928822ff"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 6,
+            "Value": {
+              "Definition": "50c147f0-2587-27e0-a782-8a64ce411751",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Throwables.ThrowableFuseComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 7,
+            "Value": {
+              "Definition": "38b81a09-7578-40cb-8c65-23e10f4815cb",
+              "Type": "VRage:Keen.VRage.Game.Systems.ContactCollectorComponent"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "dec7f53d-b592-ce56-761a-f28875c88859",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "yax6/Tt91fX/y3EYhnvt4g=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "fCwuVCcyHm3HBAKH3J8Mmg==",
+            "FileName": "AssemblyBoltShort.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "0328588f-f676-75e4-f697-eece5365b6a0",
+            "Hash": "Yr0hixmj8V7r7FvdxtRiPg=="
+          },
+          {
+            "Guid": "bf054461-2aae-4306-8618-30c709effe2f",
+            "Hash": "sdPz2n9kXzkNGvWYlwRb+g=="
+          }
+        ],
+        "AssetHash": "yax6/Tt91fX/y3EYhnvt4g==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

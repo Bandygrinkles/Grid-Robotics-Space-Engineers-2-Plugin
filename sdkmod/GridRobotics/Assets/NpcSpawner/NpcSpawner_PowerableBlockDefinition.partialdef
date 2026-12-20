@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.253",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.253"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "69922aae-da6c-4e03-bc02-d8370f529ebc",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c51f46ae-e689-9918-d283-35578739b27a",
+      "UIData": {
+        "Name": "NPC Spawner",
+        "Icon": "{G}d7b04087-e064-48c3-999f-7ff49562d4af"
+      },
+      "BlockKind": "574a3f4d-eef0-7126-c0a3-23c4727ebdc9"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

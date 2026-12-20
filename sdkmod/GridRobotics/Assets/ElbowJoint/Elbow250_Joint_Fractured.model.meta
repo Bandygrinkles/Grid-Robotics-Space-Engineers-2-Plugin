@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "c6cf9011-fcd0-4689-9445-3cf517fd8f5e",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "ipu1wkpjqamKvNZ682SFxw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "dOTWEtnDJoeYwOzg7Hu5UA==",
+            "FileName": "Elbow250_Joint_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "48daa092-da96-1fdd-6200-01d5e7e644f8",
+            "Hash": "/VDkCwvOXwsekpy9f5CZHg=="
+          },
+          {
+            "Guid": "b7debef9-6311-4add-7e2b-26594c0a0e84",
+            "Hash": "AlgS6IgRRoFrniiQuUOAeA=="
+          },
+          {
+            "Guid": "bc9ed6bb-792d-4eb6-7449-b6949f279b5e",
+            "Hash": "h3jBNTnjVqZ5TuPL49E3pw=="
+          },
+          {
+            "Guid": "bd500d16-6f3b-5334-fac4-50ba640e2a5e",
+            "Hash": "rgCYvfjMTfhmypH66HjKDg=="
+          },
+          {
+            "Guid": "d438bce6-31d9-0abe-4688-9612f90e35f8",
+            "Hash": "rAHqGPyLk84lsiVEZShSUw=="
+          }
+        ],
+        "AssetHash": "ipu1wkpjqamKvNZ682SFxw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

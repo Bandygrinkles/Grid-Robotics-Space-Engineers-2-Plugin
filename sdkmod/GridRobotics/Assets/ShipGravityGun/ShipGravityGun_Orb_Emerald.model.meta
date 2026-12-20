@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "6f136946-4cf5-a5ee-fdba-d672b2533745",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "NVPuuTxRphDS0L/vy5AQ2Q=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "PwG21ouQCwjusNZJyb359g==",
+            "FileName": "ShipGravityGun_Orb_Emerald.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "5b26b79a-83eb-d31a-b1a7-8ae936cbf987",
+            "Hash": "T9Q9sowf1FaCnB6hsrKKBg=="
+          },
+          {
+            "Guid": "9589ff29-72ff-c298-505c-034ba475f085",
+            "Hash": "NlS9a0frQKTkXuem90j9/A=="
+          },
+          {
+            "Guid": "b57f4bbd-cf31-8b71-d0d3-e535b1f4a871",
+            "Hash": "99nxNz8vFbKnlk1l7Hxw3A=="
+          }
+        ],
+        "AssetHash": "NVPuuTxRphDS0L/vy5AQ2Q==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

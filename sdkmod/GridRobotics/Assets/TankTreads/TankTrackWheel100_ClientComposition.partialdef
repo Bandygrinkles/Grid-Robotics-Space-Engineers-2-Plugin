@@ -1,0 +1,63 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2090",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2090"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "ca720a3d-a3fb-4b6b-8ba7-443ca11a9bd8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "e5199d10-a674-3f74-5d75-be16d8cdc83e",
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "1afc026f-8012-4dec-9304-d8c3a4f68831",
+          "e04a0bf5-5d94-4d3b-bbaa-de15acec4b97",
+          "f187949e-f943-405d-a055-ae10170c078c",
+          "a8e5b84c-db63-4361-bf65-ad5810d28416",
+          "072ac9da-303a-48fc-bb5b-d5fdf4b2c374",
+          "bb23b3f1-5af5-48de-a2ab-3ef4dac6514d",
+          "08724a85-e8db-4f50-8fbe-9cd8db839436",
+          "3e6742bc-2e1f-400c-b63b-ddadd68a5278",
+          "5f5bcbaa-007f-4607-8d7d-6c08ca8be1b2",
+          "6a3d2168-8216-47c0-98b6-cbba4c0fabc2"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "c452c149-10a8-cd46-9ca6-834481b9f806"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "9e3150a1-c937-2d07-3efc-85116a818015"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 7,
+            "Value": {
+              "Definition": "425465a3-00e7-4d8d-98b0-17f925c64c5a"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 9,
+            "Value": {
+              "Definition": "4ad5965f-e74f-49e8-ae0a-049c66911e7d"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

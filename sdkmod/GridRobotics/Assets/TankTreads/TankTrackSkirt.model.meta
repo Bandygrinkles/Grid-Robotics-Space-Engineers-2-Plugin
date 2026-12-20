@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "6bfd0969-cf02-b1c9-7300-7ae4fec6df9d",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "hbV0ESSJAK/08ajRkPiRAw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "cXiw0t6XYbSpJEXP1gAHeA==",
+            "FileName": "TankTrackSkirt.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "0a32f11c-3ca0-0972-1d8d-038b9cdd41b1",
+            "Hash": "sTotwEmFeiS7dI8oq9/XVA=="
+          },
+          {
+            "Guid": "0b50b61d-47bf-ed4d-61c5-e6357a903e72",
+            "Hash": "KFEi0loUTD81L5ufPMSYcg=="
+          },
+          {
+            "Guid": "3a69a1e1-354d-313d-d537-48292e86ef5d",
+            "Hash": "CQWiN1Q/V5sEer8N9Hq3yg=="
+          },
+          {
+            "Guid": "ed48766d-16a1-13b5-d863-a6dc0ea41232",
+            "Hash": "9qjxH0bmcLYw6L2JjjPupQ=="
+          }
+        ],
+        "AssetHash": "hbV0ESSJAK/08ajRkPiRAw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "8989b0cd-0446-e596-5543-498e970e3f21",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "CIdH8Q3Prf91mDg7O2sItw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "kCTNJdH89w2E2CffTwqlXw==",
+            "FileName": "EnergyBlade_Jet.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "270ebf1b-8600-62ea-cc6e-28bce0db73da",
+            "Hash": "dB931jAI09kwS4MU2yKU8g=="
+          },
+          {
+            "Guid": "bf054461-2aae-4306-8618-30c709effe2f",
+            "Hash": "sdPz2n9kXzkNGvWYlwRb+g=="
+          }
+        ],
+        "AssetHash": "CIdH8Q3Prf91mDg7O2sItw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

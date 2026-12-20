@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "8a5f729e-451c-e9ce-7930-ac3c54ac8eca",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "PItYGO8hRt+Kt8LI6/kZPw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "7cQqpWb1hYorBlN+GpQe7Q==",
+            "FileName": "TractorTurret_S2Glow_Magenta.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "2e8e08ea-bbec-f80d-1ee6-44393e81bb1e",
+            "Hash": "dfetSEpEkeO1TSnIT9uRFw=="
+          },
+          {
+            "Guid": "52702d49-d050-b31e-1c37-3dbbf48960e7",
+            "Hash": "32ZUqOoJymSGDmTvjgBVSg=="
+          }
+        ],
+        "AssetHash": "PItYGO8hRt+Kt8LI6/kZPw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

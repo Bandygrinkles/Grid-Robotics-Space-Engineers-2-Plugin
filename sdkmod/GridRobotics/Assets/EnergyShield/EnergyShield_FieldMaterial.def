@@ -1,0 +1,41 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.6101"
+  },
+  "$Type": "VRage:Keen.VRage.Core.Render.Materials.Templates.SafeZoneFieldMaterialDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "57eb736d-6cb7-8e06-dc9c-3aa6a3e3d2f9",
+    "DefaultState": "6566e25c-7571-4f2b-b74b-3298226a80e6",
+    "PinTextures": false,
+    "CustomTexelDensity": null,
+    "OpacityTexture": "{G}652b92ce-587b-de4d-5d61-90ad3fc6e847",
+    "NormalRoughnessTexture": "{G}2db4f00a-c2ab-44bc-ba74-69d98286925b",
+    "OpacityTextureFar": null,
+    "NormalRoughnessTextureFar": null,
+    "RefractiveIndex": 1.02,
+    "EmissivityStrength": 0.35,
+    "CollisionHighlightDistance": 0.099609375,
+    "HighlightStrength": 10,
+    "HighlightFalloffPower": 8.286655,
+    "AnimationSpeed": {
+      "X": 0.025,
+      "Y": 0.00025
+    },
+    "AnimationSpeedFar": {
+      "X": 0.08,
+      "Y": 0.0008
+    },
+    "UVScale": {
+      "X": 4,
+      "Y": 4
+    },
+    "UVScaleFar": {
+      "X": 1.25,
+      "Y": 1.25
+    },
+    "EdgeSmoothness": 0.05,
+    "TransitionCloseDistance": 250,
+    "TransitionFarDistance": 400
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1447"
+  },
+  "$Type": "VRage:Keen.VRage.Physics.Definitions.PhysicsMaterialDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "33b70544-eee6-e979-9e0c-550cf9744cb3",
+    "StaticFriction": 0.5,
+    "DynamicFriction": 0.5,
+    "Restitution": 0
+  }
+}

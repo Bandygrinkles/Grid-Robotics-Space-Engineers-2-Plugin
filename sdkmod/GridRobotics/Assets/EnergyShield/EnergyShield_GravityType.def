@@ -1,0 +1,10 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.2903"
+  },
+  "$Type": "VRage:Keen.VRage.Core.Game.GameSystems.Gravity.GravityTypeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "48065e88-6f12-466a-66b7-91b32b685b2d"
+  }
+}

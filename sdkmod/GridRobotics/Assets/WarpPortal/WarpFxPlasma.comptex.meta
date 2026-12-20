@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "beb00bff-d079-5816-60d3-949a1170bb3b",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "tIulx5v0x+Av/3SLEZnG/w=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "vposPikbcS1hEbGyD00MlQ==",
+            "FileName": "WarpFxPlasma.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "56aa0a2d-8932-4723-29d1-c5a75b613ba8",
+            "Hash": "2bgGzYo43eVQxM252DmBuQ=="
+          },
+          {
+            "Guid": "bf054461-2aae-4306-8618-30c709effe2f",
+            "Hash": "sdPz2n9kXzkNGvWYlwRb+g=="
+          }
+        ],
+        "AssetHash": "tIulx5v0x+Av/3SLEZnG/w==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

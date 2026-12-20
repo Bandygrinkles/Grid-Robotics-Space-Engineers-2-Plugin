@@ -1,0 +1,99 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2610"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "BlackScreen",
+        "MaterialReference": "36eb5589-bf85-4f4f-afc6-4a26ac3e1389"
+      },
+      {
+        "MaterialName": "EmissiveRed",
+        "MaterialReference": "a68b9acc-bcaa-4023-9a26-10df67be55ca"
+      },
+      {
+        "MaterialName": "PaintedMetalDarker",
+        "MaterialReference": "cb933a73-bce4-4224-a7d8-c5083935dac8"
+      },
+      {
+        "MaterialName": "Pistol",
+        "MaterialReference": "a14fc2fe-5b48-48bd-b85f-736ca668e176"
+      }
+    ],
+    "MaterialStateOverrides": [],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}a1009b57-8865-552f-0cb0-ec0aae47354b",
+        "UsedMaterials": [
+          "BlackScreen",
+          "EmissiveRed",
+          "PaintedMetalDarker",
+          "Pistol"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}6283e6b1-7a7b-0ee0-7e2c-1addb75cea37",
+        "UsedMaterials": [
+          "EmissiveRed",
+          "PaintedMetalDarker",
+          "Pistol"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}e9bed14e-636c-0c6b-2d9d-7b71172c220b",
+        "UsedMaterials": [
+          "PaintedMetalDarker"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}e46cb368-5b7d-7eb7-5d5d-fb3cd812fe4e",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": true
+    }
+  }
+}

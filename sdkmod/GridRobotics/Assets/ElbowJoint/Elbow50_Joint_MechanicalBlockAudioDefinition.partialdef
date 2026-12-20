@@ -1,0 +1,21 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2201",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2201"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "f9900ddf-7af4-4704-94ef-f1402e0d5258",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "eee7d722-d983-4916-232b-e61f08f51c67",
+      "PositiveMoveAudio": "event:/SFX/Block/Rotor/RotorSmallPossitiveAction",
+      "NegativeMoveAudio": "event:/SFX/Block/Rotor/RotorSmallNegativeAction",
+      "MaxDistanceAudio": "event:/SFX/Block/Rotor/RotorSmallMaxAngle",
+      "StartAudio": "event:/SFX/Block/Rotor/RotorSmallStart"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.MechanicalBlocks.MechanicalBlockAudioDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.931",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.931"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.Tools.GunToolControllableDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "5b62a9e4-e60b-417c-3963-5a9d813f2fd2",
+    "BarrelDummyType": "6fc9829d-3ee4-4735-b229-e00157f67a42"
+  }
+}

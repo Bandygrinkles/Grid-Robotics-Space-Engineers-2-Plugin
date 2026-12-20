@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2330",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2330"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "9a1c42ac-8254-4cdb-b676-8fbca7b931f3",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "ee387090-cc63-b63e-128b-3be1d9789c11",
+      "PropulsionSpeedLimit": 65
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.MechanicalBlocks.Wheels.WheelCornerModulePropulsionControllerDefinition",
+    "PriorityOverride": false
+  }
+}

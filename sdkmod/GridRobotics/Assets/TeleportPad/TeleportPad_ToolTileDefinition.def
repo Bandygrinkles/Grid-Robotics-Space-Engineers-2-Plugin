@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.953",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.953"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.ToolTileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "aee6ee94-6bde-2f47-ba91-2c8fc32e4c27",
+    "Name": "Teleport Pad",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "442be2e0-4cd9-1cc6-f90e-3e58f54fd664",
+        "Value": "2728efb4-4fc8-47f3-bf90-d371184c6d02"
+      }
+    ],
+    "ToolPrefab": "f09732cc-1e6a-9054-509f-54d1f2041c57",
+    "Icon": "{G}b819a246-1655-fe3d-21e7-a51f651dfeff",
+    "Description": "Hold Alt: the cursor, for its screen's menu (your Teleporters in the relay network, by their names). Left click: pick the Teleporter, left click again: teleport there (stand still). Right click: the next one. R: list them."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "2d4c552d-f134-4c74-448b-cb8f0c14d580",
+    "Name": "Mecha Relay",
+    "Description": "A sensor that gives its grid a saved program and a custom state of yours (picked in its control panel) while it detects something in its area. It works on mechs, robots and regular grids; a mech or robot still needs a working Mecha Brain to act by itself.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "690a7344-6dfc-7336-b36b-37574d50029c",
+        "Value": "0949af72-07fd-f5b6-955c-e89a677e0500"
+      }
+    ]
+  }
+}

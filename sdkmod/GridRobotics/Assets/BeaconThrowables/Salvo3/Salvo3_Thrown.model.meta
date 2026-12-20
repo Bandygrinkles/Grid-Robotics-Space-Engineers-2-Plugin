@@ -1,0 +1,69 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.90",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.90"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "16e6538b-1f6c-bbc0-f20e-6156c8d1c53b",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": false,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": false,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "J/+B4a770wGGRI3PITbdJQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "SydlLUwD7ACMBCwz7XWQ8Q==",
+            "FileName": "Salvo3_Thrown.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "1431d791-c9aa-7bd5-d49a-6a1aaa757fe9",
+            "Hash": "fMrqjEvnE/dtBSVnUtSP5g=="
+          },
+          {
+            "Guid": "6f62911e-2993-f5cd-6f5c-e8b2d15dd9a0",
+            "Hash": "zHoKhIy6TGGfEsnDET9+mQ=="
+          },
+          {
+            "Guid": "c4348185-a6ac-86e5-0042-0e2ae5de3fd5",
+            "Hash": "gjVYE0Cg2aYcqrjgixeaCA=="
+          },
+          {
+            "Guid": "c8bbb148-9484-575a-6441-1031103766f8",
+            "Hash": "jbE4SFGvgh6Lk06Xl8XeCA=="
+          }
+        ],
+        "AssetHash": "J/+B4a770wGGRI3PITbdJQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

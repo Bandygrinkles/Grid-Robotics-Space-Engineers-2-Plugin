@@ -1,0 +1,46 @@
+{
+ "materials": {
+  "0": [
+   "Chrome",
+   "PaintedMetalColorable",
+   "PaintedMetalDarker"
+  ],
+  "1": [
+   "Chrome",
+   "PaintedMetalColorable",
+   "PaintedMetalDarker"
+  ],
+  "2": [
+   "Chrome",
+   "PaintedMetalColorable",
+   "PaintedMetalDarker"
+  ],
+  "3": [
+   "PaintedMetalColorable"
+  ]
+ },
+ "triangles": [
+  3616,
+  1624,
+  560,
+  32
+ ],
+ "levels": [
+  0,
+  1,
+  2,
+  4
+ ],
+ "muzzle": [
+  0.0,
+  0.8200000000000001,
+  0.348
+ ],
+ "min_elevation": -45,
+ "max_elevation": 90,
+ "size": [
+  0.984,
+  1.2,
+  0.675
+ ]
+}

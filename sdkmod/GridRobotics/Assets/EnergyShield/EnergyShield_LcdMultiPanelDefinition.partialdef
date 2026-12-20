@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1631",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1631"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "57977bda-206b-4eb7-942b-6f4006ce8d81",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c3fee2e2-a202-8f67-f24d-c44c3c08c7c1",
+      "Surfaces": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "09e1e8d1-b4ed-42ee-81f9-994c32227c35",
+          "e1cfb21e-eb3e-4983-8094-51bc3fd56bac"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": {
+              "MeshPartName": "CustomDisplay01",
+              "Resolution": {
+                "X": 1024,
+                "Y": 512
+              },
+              "DefaultScreenMaterial": "8a35c12c-0fb9-45fa-be7b-6d97cb624c75",
+              "AspectRatio": 2.25,
+              "UseOnlineTexture": false,
+              "DefaultDisplayName": "Main Display"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": {
+              "MeshPartName": "CustomDisplay02",
+              "Resolution": {
+                "X": 1024,
+                "Y": 256
+              },
+              "DefaultScreenMaterial": "8a35c12c-0fb9-45fa-be7b-6d97cb624c75",
+              "AspectRatio": 4,
+              "UseOnlineTexture": false,
+              "DefaultDisplayName": "Side Display"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Lcd.LcdMultiPanelDefinition",
+    "PriorityOverride": false
+  }
+}

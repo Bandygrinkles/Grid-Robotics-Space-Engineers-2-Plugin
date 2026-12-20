@@ -1,0 +1,19 @@
+{
+  "$Bundles": { "Game2": "4.0.0.3165", "System.Runtime": "1.0.0.0", "VRage": "4.0.0.3165" },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "31b7a208-eaeb-47ee-beef-1e31cace5ed2",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c020cc4c-2a82-e455-eb8d-fcc86b6762b8",
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [ "9ea4cc40-cc37-fae3-a091-12439b572c9e", "58166b07-9c8a-ddaf-193e-fc49f0bf67b3" ],
+        "Changed": [ { "Kind": "Update", "Index": 1, "Value": { "Definition": "24d09333-12f3-d0c4-e3d3-5ce6699c3fa2" } } ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

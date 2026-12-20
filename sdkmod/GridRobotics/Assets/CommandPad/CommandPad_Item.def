@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2320",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2320"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "82e3cfe3-47e9-22b3-fd8e-7e07708c1486",
+    "DisplayName": "Mech Command Pad",
+    "Description": "Orders for your mechs",
+    "Icon": "{G}076f56be-c9ea-4b9b-3f49-fd7c67e8aedf",
+    "MassPerUnit": 1,
+    "Flags": 0,
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ShouldAutoEquip": true,
+    "ShowDiscoveryFanfare": true,
+    "ExplosiveRisk": 0
+  }
+}

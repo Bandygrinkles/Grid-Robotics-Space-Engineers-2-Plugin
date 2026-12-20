@@ -1,0 +1,40 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.51",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.51"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Production.ItemConverters.ItemRecipeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "a43bd012-ccae-82ae-f497-8710d220b41c",
+    "DisplayNameOverride": "Planet Buster Beacon",
+    "DescriptionOverride": "Throw it: 5 s later the Planet Buster arrives where it lies. Needs an Orbital Relay in range.",
+    "TimeToConvert": 100000000,
+    "IconOverride": "{G}878ab675-f3e0-d982-2828-ab2f034bcdb7",
+    "Inputs": [
+      {
+        "Key": "db1bfe06-0176-293d-7011-6d16602cb8ed",
+        "Value": {
+          "Item": "1441250f-0df3-43ff-9224-dd3a935866a0",
+          "Amount": 1
+        }
+      },
+      {
+        "Key": "d86a3391-a00c-976b-5322-4cb1333f1e9f",
+        "Value": {
+          "Item": "824e331b-a798-479e-9276-5d35dc02df35",
+          "Amount": 1
+        }
+      }
+    ],
+    "Outputs": [
+      {
+        "Key": "e7adf86c-c6c6-2a96-44d6-08448a23599a",
+        "Value": {
+          "Item": "f4461c8d-4615-452c-f9db-6a60cfe47ada",
+          "Amount": 1
+        }
+      }
+    ]
+  }
+}

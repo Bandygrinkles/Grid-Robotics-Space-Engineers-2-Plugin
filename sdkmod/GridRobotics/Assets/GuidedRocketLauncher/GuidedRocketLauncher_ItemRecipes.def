@@ -1,0 +1,17 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.26",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.26"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Production.ItemConverters.ItemRecipesDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "89e86182-c35e-48bd-4dcd-eea2290612f7",
+    "Recipes": [
+      {
+        "Key": "abb9d9db-5066-6f3f-fdb7-6d6f365a76b3",
+        "Value": "115bf3b3-06d8-c0db-9f03-7fc1d076875b"
+      }
+    ]
+  }
+}

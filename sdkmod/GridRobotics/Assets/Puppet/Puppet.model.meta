@@ -1,0 +1,78 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "28233dbe-d92d-f1cc-5b32-52175cda9984",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "Y45nPK0vqdKgWb3eP6KKXQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "/L1b1BM/n5tJj8NcjysLCA==",
+            "FileName": "Puppet.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Character LOD1 has too many triangles",
+            "Description": "Skinned geometry for LOD1 exceeded recommended number of triangles, should be less than 1000, has: {validationData.ModelInfo.TrianglesCount}.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": false
+          },
+          {
+            "Summary": "Model exceeded material limit(6>=1).",
+            "Description": "Model of size 0.67597616m has too many materials, lod 2 has 6 materials, but should not exceed 1.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(6>=1).",
+            "Description": "Model of size 0.67597616m has too many mesh parts, lod 2 has 6 mesh parts, but should not exceed 1. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Character LOD2 has too many triangles",
+            "Description": "Skinned geometry for LOD2 exceeded recommended number of triangles, should be less than 32, has: {validationData.ModelInfo.TrianglesCount}.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": false
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "47624169-fe86-83ba-00ab-b382cb102c8e",
+            "Hash": "hbKKjtd+y88WuFW8MEjyWw=="
+          },
+          {
+            "Guid": "c430b584-eb70-a6eb-20da-3ed97e82e5fa",
+            "Hash": "KuiDGShgbatuyKoaEqyYoQ=="
+          },
+          {
+            "Guid": "e821928a-70e5-231a-fbd7-215390f2b329",
+            "Hash": "ljXR2Fwtd8AUtxyuKNkpJg=="
+          }
+        ],
+        "AssetHash": "Y45nPK0vqdKgWb3eP6KKXQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

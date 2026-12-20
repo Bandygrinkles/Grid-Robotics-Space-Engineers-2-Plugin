@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.19",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.19"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "fb42cb9d-ffb9-49d8-ad28-079f05707828",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "dcc9877e-bd1f-3f70-ff9d-1ff30954ed18",
+      "DisplayName": "Salvo Beacon 1"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.ToolComponentDefinition",
+    "PriorityOverride": false
+  }
+}

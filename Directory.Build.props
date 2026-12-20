@@ -1,0 +1,16 @@
+<Project>
+  <!--
+    Where Space Engineers 2's Game2 folder is, for every project in this repository. The mod compiles against the
+    game's own DLLs; nothing from the game is ever copied into the build.
+    This is for IDE builds (with the .NET SDK): set the SE2_GAME2 environment variable, or the default Steam location
+    below is used. build.py itself needs no SDK: it compiles with the game's own C# compiler (tools/Compiler), reading
+    the references, version and warnings from GridRobotics.csproj.
+  -->
+  <PropertyGroup>
+    <Game2 Condition="'$(Game2)' == ''">$(SE2_GAME2)</Game2>
+    <Game2 Condition="'$(Game2)' == ''">C:\Program Files (x86)\Steam\steamapps\common\SpaceEngineers2\Game2</Game2>
+    <!-- Reproducible builds that don't record the builder's folders (user names) inside the DLL. -->
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)=/GridRobotics/</PathMap>
+  </PropertyGroup>
+</Project>

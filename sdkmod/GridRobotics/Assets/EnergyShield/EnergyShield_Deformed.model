@@ -1,0 +1,267 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3009",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3009"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "AtlasDecal_Parts01",
+        "MaterialReference": "0d1f9867-1aee-4388-b5bb-4a7ce0cdc5e2"
+      },
+      {
+        "MaterialName": "AtlasDecal_Parts01_subpart",
+        "MaterialReference": "0d1f9867-1aee-4388-b5bb-4a7ce0cdc5e2"
+      },
+      {
+        "MaterialName": "AtlasDecal_Stickers01",
+        "MaterialReference": "2a953884-e538-4bec-a334-1fef9d3712ce"
+      },
+      {
+        "MaterialName": "AtlasDecal_Stickers01_subpart",
+        "MaterialReference": "2a953884-e538-4bec-a334-1fef9d3712ce"
+      },
+      {
+        "MaterialName": "AtlasDecal_Stickers02",
+        "MaterialReference": "c3e749ff-35ff-469c-b7ae-84a5a5d829b3"
+      },
+      {
+        "MaterialName": "AtlasDecal_Stickers02_subpart",
+        "MaterialReference": "c3e749ff-35ff-469c-b7ae-84a5a5d829b3"
+      },
+      {
+        "MaterialName": "AtlasDecal_Trims01",
+        "MaterialReference": "35d26308-2dc4-4b01-af36-0c713d10e571"
+      },
+      {
+        "MaterialName": "AtlasDecal_Trims01_subpart",
+        "MaterialReference": "35d26308-2dc4-4b01-af36-0c713d10e571"
+      },
+      {
+        "MaterialName": "AtlasDecal_Trims02",
+        "MaterialReference": "aa49b17e-58dc-4da8-8ba2-3bd643325681"
+      },
+      {
+        "MaterialName": "AtlasDecal_Trims02_subpart",
+        "MaterialReference": "aa49b17e-58dc-4da8-8ba2-3bd643325681"
+      },
+      {
+        "MaterialName": "CustomDisplay01",
+        "MaterialReference": "36eb5589-bf85-4f4f-afc6-4a26ac3e1389"
+      },
+      {
+        "MaterialName": "CustomDisplay02",
+        "MaterialReference": "36eb5589-bf85-4f4f-afc6-4a26ac3e1389"
+      },
+      {
+        "MaterialName": "Display01",
+        "MaterialReference": "d6dd4bf9-a685-425f-96c1-d90f0a33f280"
+      },
+      {
+        "MaterialName": "EmissiveOff",
+        "MaterialReference": "a68b9acc-bcaa-4023-9a26-10df67be55ca"
+      },
+      {
+        "MaterialName": "LargeGravityGenerator_LastLOD",
+        "MaterialReference": "aac801d1-5dae-4142-a9e9-a22d0b742e50"
+      },
+      {
+        "MaterialName": "PaintedMetalColorable",
+        "MaterialReference": "be89c5c3-25ce-42e9-93f9-72ba32c3d8a7"
+      },
+      {
+        "MaterialName": "PaintedMetalColorable_subpart",
+        "MaterialReference": "be89c5c3-25ce-42e9-93f9-72ba32c3d8a7"
+      },
+      {
+        "MaterialName": "PaintedMetalDarker",
+        "MaterialReference": "cb933a73-bce4-4224-a7d8-c5083935dac8"
+      },
+      {
+        "MaterialName": "PaintedMetalDarker_subpart",
+        "MaterialReference": "cb933a73-bce4-4224-a7d8-c5083935dac8"
+      },
+      {
+        "MaterialName": "Plastic",
+        "MaterialReference": "ccf57c6c-f07d-430e-a67b-fcecc29b2d71"
+      },
+      {
+        "MaterialName": "WindowGlass",
+        "MaterialReference": "83c075f5-f177-460d-94a7-8aca19fd4d6f"
+      }
+    ],
+    "MaterialStateOverrides": [],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}d4355a81-3aed-ba07-c0a1-da69deb933a8",
+        "UsedMaterials": [
+          "AtlasDecal_Parts01",
+          "AtlasDecal_Parts01_subpart",
+          "AtlasDecal_Stickers01",
+          "AtlasDecal_Stickers01_subpart",
+          "AtlasDecal_Stickers02",
+          "AtlasDecal_Stickers02_subpart",
+          "AtlasDecal_Trims01",
+          "AtlasDecal_Trims01_subpart",
+          "AtlasDecal_Trims02",
+          "AtlasDecal_Trims02_subpart",
+          "CustomDisplay01",
+          "CustomDisplay02",
+          "Display01",
+          "EmissiveOff",
+          "PaintedMetalColorable",
+          "PaintedMetalColorable_subpart",
+          "PaintedMetalDarker",
+          "PaintedMetalDarker_subpart",
+          "Plastic",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0.125,
+            "Y": 0.125,
+            "Z": 0.125
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}0343dd68-a945-173b-b333-214ac1a8f5aa",
+        "UsedMaterials": [
+          "AtlasDecal_Parts01",
+          "AtlasDecal_Parts01_subpart",
+          "AtlasDecal_Stickers01",
+          "AtlasDecal_Stickers01_subpart",
+          "AtlasDecal_Stickers02",
+          "AtlasDecal_Stickers02_subpart",
+          "AtlasDecal_Trims01",
+          "AtlasDecal_Trims01_subpart",
+          "AtlasDecal_Trims02",
+          "AtlasDecal_Trims02_subpart",
+          "CustomDisplay01",
+          "CustomDisplay02",
+          "Display01",
+          "EmissiveOff",
+          "PaintedMetalColorable",
+          "PaintedMetalColorable_subpart",
+          "PaintedMetalDarker",
+          "PaintedMetalDarker_subpart",
+          "Plastic",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}ec30de15-782a-5b7e-10cf-e8477ed7e8a6",
+        "UsedMaterials": [
+          "AtlasDecal_Parts01",
+          "AtlasDecal_Stickers01",
+          "AtlasDecal_Stickers01_subpart",
+          "AtlasDecal_Stickers02",
+          "AtlasDecal_Stickers02_subpart",
+          "AtlasDecal_Trims01",
+          "AtlasDecal_Trims02",
+          "AtlasDecal_Trims02_subpart",
+          "CustomDisplay01",
+          "CustomDisplay02",
+          "Display01",
+          "EmissiveOff",
+          "PaintedMetalColorable",
+          "PaintedMetalColorable_subpart",
+          "PaintedMetalDarker",
+          "PaintedMetalDarker_subpart",
+          "Plastic",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}066c6b5c-3d43-4738-bb5a-d8bc1c783b37",
+        "UsedMaterials": [
+          "AtlasDecal_Stickers02",
+          "CustomDisplay01",
+          "CustomDisplay02",
+          "Display01",
+          "EmissiveOff",
+          "PaintedMetalColorable",
+          "PaintedMetalColorable_subpart",
+          "PaintedMetalDarker",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}53eed558-da4c-ae7f-b401-d59c42f16eb1",
+        "UsedMaterials": [
+          "CustomDisplay01",
+          "CustomDisplay02",
+          "LargeGravityGenerator_LastLOD",
+          "PaintedMetalColorable_subpart"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}abc12010-82c1-6b16-9baa-200740765871",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": true
+    }
+  }
+}

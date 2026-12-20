@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "efb66b4d-055b-922b-f745-921f7e7effce",
+    "Name": "Grenade Launcher Turret",
+    "Order": 1,
+    "Subcategories": [
+      {
+        "Key": "62603a68-bd3f-3d3a-6f3b-398f8c1ff78b",
+        "Value": "9b709de8-b870-4dce-bf42-a360b125453d"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

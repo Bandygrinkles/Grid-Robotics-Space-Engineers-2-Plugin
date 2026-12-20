@@ -1,0 +1,12 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.645",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.645"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Production.ItemConverters.ItemConverterRecipeCategoryDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c6943f9b-f6ed-f7f0-376e-2e2ea3b6afc3",
+    "DisplayName": "Gravity Waves"
+  }
+}

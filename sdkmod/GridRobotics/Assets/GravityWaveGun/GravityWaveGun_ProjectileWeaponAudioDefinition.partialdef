@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.772",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.772"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b3769b73-1829-4dcf-8749-3c6e91319d3a",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "57d10e3a-18cc-c33b-62ca-33800fe84a75",
+      "OnFireAudio": "event:/SFX/Tool/DebugGunShot",
+      "OnReloadAudio": "event:/SFX/Weapons/Rifle/RifleOutReload",
+      "OnOutOfAmmoAudio": "event:/SFX/Weapons/Rifle/RifleOutOfAmmo"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponAudioDefinition",
+    "PriorityOverride": false
+  }
+}

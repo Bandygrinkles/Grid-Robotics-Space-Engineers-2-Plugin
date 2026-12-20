@@ -1,0 +1,69 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.931",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.931"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "4be7bc4b-f13e-49d7-a54b-38ae8737ba07",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "f09732cc-1e6a-9054-509f-54d1f2041c57",
+      "_entity": {
+        "Definition": "20153d0f-791c-11af-ca36-e08c303deb92",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "be2b328c-0a5a-4484-bf0d-49412e9bd6f7",
+            "5151e5fe-b622-40c5-b803-a4da31dea311",
+            "85191662-140a-42e5-9730-897bc808b284",
+            "81b27ff9-97c2-4b66-be51-6970992ac056",
+            "8d8e6b69-205c-4612-a0c6-1b0a38d74fca",
+            "36154ff9-3035-4b09-ac96-e8afc126edb5",
+            "3fc64898-92b5-43d5-afd1-e869728869ba"
+          ],
+          "Changed": [
+            {
+              "Kind": "Update",
+              "Index": 0,
+              "Value": {
+                "$Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponentObjectBuilder",
+                "TransformWithEulerHint": {
+                  "Transform": {
+                    "Position": {
+                      "X": 0,
+                      "Y": 0,
+                      "Z": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "Kind": "Update",
+              "Index": 7,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Weapons.ProjectileWeaponBaseComponentObjectBuilder",
+                "Ammo": 2,
+                "Projectile": "f55c4409-623c-623f-1c5f-5ead3d748f62",
+                "LoadedAmmoType": "ce498e78-d400-e0a8-61c0-d6ccd0a0404d",
+                "LoadedAmmoItem": "f3e99ef1-f2e8-a7ef-12fc-7b06a1f6b443"
+              }
+            },
+            {
+              "Kind": "Insert",
+              "Index": 8,
+              "Value": null
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

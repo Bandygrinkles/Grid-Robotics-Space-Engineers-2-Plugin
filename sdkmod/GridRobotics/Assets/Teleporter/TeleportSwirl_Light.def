@@ -1,0 +1,209 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.414"
+  },
+  "$Type": "VRage:Keen.VRage.Render.Data.ParticleLightDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c7ee3a11-8bc4-d1a9-7e05-40a81a2585e6",
+    "TimeLines": {
+      "Position": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "09eecc2d-6ef3-1990-61ac-0f13be880088",
+              "Value": {
+                "Value": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "Key": 0
+              }
+            }
+          ]
+        }
+      },
+      "PositionVariance": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "8e0ea83b-5df4-43f4-a564-8c236639ec37",
+              "Value": {
+                "Value": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "Key": 0
+              }
+            }
+          ]
+        }
+      },
+      "Color": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "dc813506-4b13-4852-a7b3-bd139d6e145e",
+              "Value": {
+                "Value": {
+                  "X": 0,
+                  "Y": 0.5529412,
+                  "Z": 1,
+                  "W": 1
+                },
+                "Key": 0
+              }
+            }
+          ]
+        }
+      },
+      "HueVariance": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "529929d4-7a79-4cd5-96a0-59fff06a81fa",
+              "Value": {
+                "Value": 0,
+                "Key": 0
+              }
+            }
+          ]
+        }
+      },
+      "SaturationVariance": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "b31f4d4a-3df3-45c9-bf56-62d6a3ae75d2",
+              "Value": {
+                "Value": 0,
+                "Key": 0
+              }
+            }
+          ]
+        }
+      },
+      "ValueVariance": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "4d32b1ad-7402-4c59-afcc-cd7d2d1ded9a",
+              "Value": {
+                "Value": 0,
+                "Key": 0
+              }
+            }
+          ]
+        }
+      },
+      "Range": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "4df28b20-41a2-ef67-9657-deeae67ecf00",
+              "Value": {
+                "Value": 1.2,
+                "Key": 0
+              }
+            },
+            {
+              "Key": "64d534f8-5ccd-2eee-1b0f-586f95003abd",
+              "Value": {
+                "Value": 2.0,
+                "Key": 1
+              }
+            }
+          ]
+        }
+      },
+      "RangeVariance": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "b612b2ae-eddf-4c13-a10f-321af954b094",
+              "Value": {
+                "Value": 0,
+                "Key": 0
+              }
+            }
+          ]
+        }
+      },
+      "Intensity": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "43eade8c-5d7d-9338-8aea-28bd4034c202",
+              "Value": {
+                "Value": 1.0,
+                "Key": 0
+              }
+            },
+            {
+              "Key": "9971460a-5a29-01cf-4807-588526482d4e",
+              "Value": {
+                "Value": 8.0,
+                "Key": 1
+              }
+            }
+          ]
+        }
+      },
+      "IntensityVariance": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "285536d4-b2ce-4648-b3ee-947223ed072e",
+              "Value": {
+                "Value": 0,
+                "Key": 0
+              }
+            }
+          ]
+        }
+      },
+      "FalloffMultiplier": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "117aa13a-87fd-42b8-883f-59ec69279adb",
+              "Value": {
+                "Value": 0.5,
+                "Key": 0
+              }
+            }
+          ]
+        }
+      },
+      "FalloffMultiplierVariance": {
+        "KeyFrames": {
+          "_data": [
+            {
+              "Key": "ddde601b-ccf0-44c8-9016-85a8a24a5f48",
+              "Value": {
+                "Value": 0,
+                "Key": 0
+              }
+            }
+          ]
+        }
+      }
+    },
+    "FlareDefinition": null,
+    "GravityDisplacement": 0,
+    "LifeTime": 2,
+    "LifeTimeVariance": 0,
+    "StartTime": 0,
+    "StartTimeVariance": 0,
+    "FlickeringParams": {
+      "EnableFlickering": true,
+      "Frequency1": 3,
+      "Frequency2": 6,
+      "Amplitude1": 0.25,
+      "Amplitude2": 0.5,
+      "PhaseShift": 0
+    }
+  }
+}

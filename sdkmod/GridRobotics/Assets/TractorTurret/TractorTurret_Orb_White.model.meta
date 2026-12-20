@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "8d1d1332-e1dd-19b8-d828-1a6d9cb3e251",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "P00JT1I4KxknaoH7PgMG8g=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "o5oo99bWGxfD/yiSMsvd3g==",
+            "FileName": "TractorTurret_Orb_White.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "61ad39bd-5c74-4da0-e836-f6fe354a64ea",
+            "Hash": "YuZmqZpNAuwzfwNCzTSvNQ=="
+          },
+          {
+            "Guid": "871413d9-651c-39ab-a9a8-c58f4839a5cb",
+            "Hash": "8Q/2aqeQhHDvJueDEJmPTw=="
+          },
+          {
+            "Guid": "d3043923-e51e-e173-2150-a72308e6d229",
+            "Hash": "HgNtlIVoOb/+0ElKVBPypg=="
+          },
+          {
+            "Guid": "f39e104d-162f-dd61-0c2b-bdca196355a5",
+            "Hash": "C4PnJTczyRici2qbQQvQOA=="
+          }
+        ],
+        "AssetHash": "P00JT1I4KxknaoH7PgMG8g==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "AtlasDecal_Parts02",
+        "MaterialReference": "8affab53-a343-4c9d-b513-2f82180c0326"
+      },
+      {
+        "MaterialName": "AtlasDecal_Trims03",
+        "MaterialReference": "6166bee4-12a2-4d4f-82c8-0b481aa5823f"
+      },
+      {
+        "MaterialName": "BrushedMetal",
+        "MaterialReference": "d2d76bf2-2c7c-4798-8eec-c515c07b84cc"
+      },
+      {
+        "MaterialName": "EmissiveColorable",
+        "MaterialReference": "bcefad69-a79d-498b-97c8-5f2c024cfc52"
+      },
+      {
+        "MaterialName": "PaintedMetalColorable",
+        "MaterialReference": "d8847d2a-cbb3-4982-9036-ee7785cce3c1"
+      },
+      {
+        "MaterialName": "PaintedMetalDarker",
+        "MaterialReference": "ea15e749-58ce-4ca8-95e2-307af0bd273d"
+      },
+      {
+        "MaterialName": "Terminal",
+        "MaterialReference": "0f138e31-e25c-415e-94a8-137b9c3f5f7f"
+      },
+      {
+        "MaterialName": "WindowGlass",
+        "MaterialReference": "8badb36c-3551-4f48-b1c1-b86c34bed900"
+      }
+    ],
+    "MaterialStateOverrides": [
+      {
+        "StateFrom": "28b46a4e-18ee-459f-a3b1-f268e7a20801",
+        "StateTo": "cdfbb474-8da5-479b-b3a6-4d81adf4de4f"
+      },
+      {
+        "StateFrom": "f97448f5-2971-4147-985d-2e9cfccfde98",
+        "StateTo": "be357bc7-a106-42b6-98e2-e52942c971bd"
+      },
+      {
+        "StateFrom": "7436e9f2-f45d-4dac-9360-da3a5e87698b",
+        "StateTo": "f5039572-700d-4aa4-9330-a50fe5edf1a6"
+      },
+      {
+        "StateFrom": "c5d29980-6370-47e9-ab08-e621395292b9",
+        "StateTo": "da213fdf-5073-4e15-9b0d-8ba4a2e0dc95"
+      }
+    ],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}cd711661-7d65-f5bc-4116-dac975e716be",
+        "UsedMaterials": [
+          "AtlasDecal_Parts02",
+          "AtlasDecal_Trims03",
+          "BrushedMetal",
+          "EmissiveColorable",
+          "PaintedMetalColorable",
+          "PaintedMetalDarker",
+          "Terminal",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0.125,
+            "Y": 0.125,
+            "Z": 0.125
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}f7486ba8-8dcd-0311-79f3-28d49200b5c8",
+        "UsedMaterials": [
+          "AtlasDecal_Parts02",
+          "BrushedMetal",
+          "EmissiveColorable",
+          "PaintedMetalColorable",
+          "PaintedMetalDarker",
+          "Terminal",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}9a71a7d1-7ddc-add5-b8fa-07c9cec01812",
+        "UsedMaterials": [
+          "EmissiveColorable",
+          "PaintedMetalColorable",
+          "PaintedMetalDarker",
+          "Terminal",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}68a2411a-006f-e82e-4289-3abc0f074f23",
+        "UsedMaterials": [
+          "PaintedMetalColorable"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}25ea506a-b127-a914-b1fe-853473bd7509",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": true
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2528",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2528"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "f386b9e5-37c7-42ac-97f3-61fbc1cb1aaa",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "9bb5ffe5-bdc9-5503-a678-352fcaff02d3",
+      "OnDamagedBlockParticleEffect": [
+        {
+          "Key": "40b23ae2-0016-452a-814f-aed9ee760686",
+          "Value": {
+            "HealthIntegrityLowerThreshold": 0,
+            "HealthIntegrityUpperThreshold": 0.95,
+            "ParticleEffects": [
+              {
+                "Key": "a4db9a8e-2014-417d-800d-34466659b3d0",
+                "Value": {
+                  "ParticleEffect": "617b0925-68b8-4683-acfe-2a71111a5d49",
+                  "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+                  "Scale": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "Key": "d7ab5878-e3ac-4e00-a12a-af8667eadc89",
+          "Value": {
+            "HealthIntegrityLowerThreshold": 0,
+            "HealthIntegrityUpperThreshold": 0.95,
+            "ParticleEffects": [
+              {
+                "Key": "029bcdbd-95c6-410e-b0a5-8440ed93e8b1",
+                "Value": {
+                  "ParticleEffect": "2113ece5-6d63-4753-b12a-83664c3b22e9",
+                  "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+                  "Scale": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "Key": "3ce2745e-0989-4256-86e6-76d5fa6100b7",
+          "Value": {
+            "HealthIntegrityLowerThreshold": 0,
+            "HealthIntegrityUpperThreshold": 0.65,
+            "ParticleEffects": [
+              {
+                "Key": "92d61473-88b0-416b-a1f0-272b0e1c4c8f",
+                "Value": {
+                  "ParticleEffect": "9056509a-00d5-4abd-a2ea-3a9707e2ef45",
+                  "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+                  "Scale": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.BlockEffectsComponentDefinition",
+    "PriorityOverride": false
+  }
+}

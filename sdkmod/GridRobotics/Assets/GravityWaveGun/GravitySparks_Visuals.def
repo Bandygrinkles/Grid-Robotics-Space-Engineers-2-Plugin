@@ -1,0 +1,33 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "Game2:Keen.Game2.Client.GameSystems.ProjectileSystems.ProjectileVisualsDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "442dfc0e-e5ce-9b30-72b4-92424aaa575d",
+    "TracerEffect": null,
+    "TracerVelocityMultiplier": 1,
+    "ImpactMaterialEffectList": {
+      "a6ec4448-db7e-4446-8a28-7ace385919bd": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "44ac27b1-7c39-4a2b-bc71-6a31b80db2c1": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "cb39081f-c52d-4a0e-ae5f-106e218f76eb": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "39c1cfce-31fa-4503-b99a-50511d73ab64": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "d7459919-32b7-4bb1-bcc0-9ba1a94d7bca": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "d14e99db-54fc-411a-91f9-3d3db7212c76": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "2a32e418-fe92-43bd-9379-15e346f2d49d": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "e2431cdd-c4d1-4455-a303-06fde11a922c": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "56dd2b0b-15d2-479f-a33e-f49129afe00a": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "b0daa08e-c571-4d3f-bdc6-7b25dcc5baea": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "a052bbc9-5465-4e12-8781-7d4105dec352": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "77b8800a-2b36-4dd5-b821-578fb4dde07d": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "bdcb6026-d19e-49ba-a98c-9a51c2cb5d21": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "ef4babe2-f6c6-4446-8318-f818528b065b": "e0b70b3e-0198-fea7-9452-313c0b5e45df",
+      "79499795-d863-4b42-8ba4-535848247fd8": "e0b70b3e-0198-fea7-9452-313c0b5e45df"
+    },
+    "CriticalImpactMaterialEffectList": {},
+    "ImpactScale": 0,
+    "RespectProjectileAreaEffectsRadius": false
+  }
+}

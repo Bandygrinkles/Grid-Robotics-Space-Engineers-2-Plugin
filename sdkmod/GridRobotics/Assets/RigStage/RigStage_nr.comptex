@@ -1,0 +1,33 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.53",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.53"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Textures.Composite.CompositeTextureModel",
+  "$Value": {
+    "PresetReference": "{G}91156de7-286c-4574-8b47-7ef12981f5a6",
+    "Rotation": "None",
+    "Flip": "None",
+    "PresetModel": {
+      "TextureSourceModels": [
+        {
+          "$Type": "VRage:Keen.VRage.ContentPipeline.Textures.Composite.CompositeTexturePresetModel+SourceTexture",
+          "Texture": "{G}430a6df3-ab3a-00e3-3511-795817f8f781"
+        },
+        {
+          "$Type": "VRage:Keen.VRage.ContentPipeline.Textures.Composite.CompositeTexturePresetModel+SourceTexture",
+          "Texture": "{G}430a6df3-ab3a-00e3-3511-795817f8f781"
+        },
+        {
+          "$Type": "VRage:Keen.VRage.ContentPipeline.Textures.Composite.CompositeTexturePresetModel+SourceTexture",
+          "Texture": "{G}430a6df3-ab3a-00e3-3511-795817f8f781"
+        },
+        {
+          "$Type": "VRage:Keen.VRage.ContentPipeline.Textures.Composite.CompositeTexturePresetModel+SourceTexture",
+          "Texture": "{G}acc28ae1-97b7-d503-d6f6-3659f0157cd2"
+        }
+      ]
+    }
+  }
+}

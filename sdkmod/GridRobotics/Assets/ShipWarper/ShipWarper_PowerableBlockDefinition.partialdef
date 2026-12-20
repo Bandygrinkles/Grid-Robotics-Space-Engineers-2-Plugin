@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1915",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1915"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e14e3f8b-652a-4831-a811-0f23751fd30d",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "f2911cc5-c659-2917-76da-0d2ad6351868",
+      "UIData": {
+        "Name": "Grid Warper",
+        "Icon": "{G}cb47b7ac-b46e-e25c-cfcf-84349b64a52e"
+      },
+      "BlockKind": "37168598-0e13-11d3-1bb7-06883ad1edf5",
+      "ConsumedResource": {
+        "Amount": 0
+      },
+      "Recipe": "fd38c88b-75fe-f0ab-5ea7-dca079517019"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

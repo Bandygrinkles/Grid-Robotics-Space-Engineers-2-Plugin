@@ -1,0 +1,29 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.11",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.11"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "f7c22650-8fea-4f3f-973e-5ec3379be3a7",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "31b3c3e1-d92d-2206-ffe7-a83496b34306",
+      "UIData": {
+        "Name": "Energy Blade",
+        "Icon": "{G}3a627f89-63f3-239d-6ecd-00009a93be35"
+      },
+      "MountPointGeneratorSettings": {
+        "Directions": "Backward, Left, Right, Up, Down"
+      },
+      "ConsumedResource": {
+        "Amount": 500
+      },
+      "BlockKind": "34be714c-ec02-1cf5-ae9c-bc39ca1a585a",
+      "Recipe": "1baa5bea-f34e-4fd1-bd9a-f497b14c72a1"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

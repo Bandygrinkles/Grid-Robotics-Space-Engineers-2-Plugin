@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.976",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.976"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "5cfbf86e-88c8-404e-855a-84169e475cf5",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "2765da70-64a0-746b-5e40-943c997482c3",
+      "UIData": {
+        "Name": "Elbow Hinge Head",
+        "Icon": "{G}069863ff-fba2-6193-2fb4-1f09b60b672d"
+      },
+      "Recipe": "b3561c2c-372f-4197-83df-9a6d726bc741",
+      "BlockKind": "c3b63ba6-517e-fd7a-214d-9e5700994cfe",
+      "MountPointGeneratorSettings": {
+        "Directions": "Up"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.FunctionalBlockDefinition",
+    "PriorityOverride": false
+  }
+}

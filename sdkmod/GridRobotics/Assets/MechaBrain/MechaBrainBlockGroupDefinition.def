@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "fac8735d-3384-05d5-fb6a-756feac91405",
+    "Name": "Mecha Brain",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "880f888c-4f15-b79b-b0ba-405002d48851",
+        "Value": "9c3e7a92-60fc-d125-dd23-d182cdee0f13"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

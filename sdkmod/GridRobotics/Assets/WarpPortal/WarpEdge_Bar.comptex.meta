@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "20296810-b082-2def-99a5-4f3a66f204f3",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "qSf789wMJaX8AqMv2kgg8w=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "o69atCxExFVWtlwXaFdeYA==",
+            "FileName": "WarpEdge_Bar.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "23fe6f73-409a-1aa6-56ff-41419534dd55",
+            "Hash": "o/V04VnEFK62spGF0lq/xA=="
+          },
+          {
+            "Guid": "bf054461-2aae-4306-8618-30c709effe2f",
+            "Hash": "sdPz2n9kXzkNGvWYlwRb+g=="
+          }
+        ],
+        "AssetHash": "qSf789wMJaX8AqMv2kgg8w==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

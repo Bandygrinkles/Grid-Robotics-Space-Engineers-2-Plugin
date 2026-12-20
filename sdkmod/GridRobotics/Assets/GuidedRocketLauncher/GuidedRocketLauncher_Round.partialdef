@@ -1,0 +1,42 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.51",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.51"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e080664d-8ad4-4c2a-ace0-6ce53dc503c1",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "5e630b5a-8c49-dba1-0a49-ecdedf10f4a0",
+      "DamageTypeToDamage": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "a28e367b-9919-4601-99f6-d333fcbdb0ba",
+            "$Value": 100
+          },
+          {
+            "$Key": "086749bf-91d2-4089-b62e-71764eb54fc2",
+            "$Value": 100
+          },
+          {
+            "$Key": "798fe06a-94c8-4b50-9732-c7e957941646",
+            "$Value": 500
+          },
+          {
+            "$Key": "b10eb750-79e5-4393-84d7-55a535184fa2",
+            "$Value": 500
+          }
+        ]
+      },
+      "Velocity": 80,
+      "Acceleration": 15,
+      "MaxVelocity": 250
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.GameSystems.ProjectileSystems.SimulatedProjectileDefinition",
+    "PriorityOverride": false
+  }
+}

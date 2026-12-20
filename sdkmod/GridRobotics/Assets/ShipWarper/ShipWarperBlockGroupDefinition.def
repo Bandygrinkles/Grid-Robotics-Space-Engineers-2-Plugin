@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7376c78e-5ec2-384f-6e29-422156c4978e",
+    "Name": "Grid Warper",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "4578d774-3403-753b-5423-6004a9701d13",
+        "Value": "8a4b0ff2-f672-fa74-0f05-4764940f988a"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

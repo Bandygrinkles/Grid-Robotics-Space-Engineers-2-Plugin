@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1447"
+  },
+  "$Type": "VRage:Keen.VRage.Game.Client.Effects.Definitions.MaterialEffectGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972",
+    "Name": "TeleportBacklashMaterialGroup",
+    "Category": "Projectile",
+    "PhysicsMaterials": [
+      {
+        "Key": "72da85b1-08bf-993c-07fd-9f5a3b016aa6",
+        "Value": "33b70544-eee6-e979-9e0c-550cf9744cb3"
+      }
+    ]
+  }
+}

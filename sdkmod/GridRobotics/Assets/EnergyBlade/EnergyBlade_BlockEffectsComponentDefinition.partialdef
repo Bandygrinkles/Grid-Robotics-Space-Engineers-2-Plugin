@@ -1,0 +1,21 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.6209",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.6209"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "cc068813-5fa3-4248-b551-a5aba79146a8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "31f1056d-8471-9714-8a37-343aa2ed3ff9",
+      "OnBlockDeathParticleEffect": {
+        "ParticleEffect": "7ae4cdbb-4646-4aee-9882-d85a0b960f64"
+      },
+      "OnUseAudio": "event:/SFX/Block/LightSpotLarge"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.BlockEffectsComponentDefinition",
+    "PriorityOverride": false
+  }
+}

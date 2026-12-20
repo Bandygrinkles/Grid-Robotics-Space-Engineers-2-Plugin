@@ -1,0 +1,82 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2711",
+    "Game2": "2.3.0.2711"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "a8d07f4b-8ee8-4bbc-a5a3-cb42fb2f4812",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "9bcd1a91-cabb-2bca-0d89-4546dacfc256",
+      "_entity": {
+        "Definition": "ebc16eb1-b627-09c6-cfdb-7dd5ccefe279",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+            "06faeade-6746-40e4-9f9e-540a5b2789ff",
+            "edb42a54-db53-489e-9308-0c03b1e97f1b",
+            "ed6673d0-e620-4a23-8b9b-84e3c4f049cc",
+            "4dc9b39a-9c48-47b6-aaf1-9bc7f725b30b",
+            "80ab877a-aa17-4825-abd2-e5cfaff04473",
+            "bac92e12-5b47-43d9-9280-ee26b3e40bbc",
+            "569ce990-cb2b-47a0-abdd-19c462773bae",
+            "00daada0-495a-46d5-8e4a-8156e4d63db6"
+          ],
+          "Changed": [
+            {
+              "Kind": "Insert",
+              "Index": 10,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 11,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.LightObjectBuilder",
+                "LightBrightness": 20,
+                "LightColor": {
+                  "X": 0.156,
+                  "Y": 0.352,
+                  "Z": 1.0,
+                  "W": 1
+                }
+              }
+            },
+            {
+              "Kind": "Insert",
+              "Index": 12,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Lights.ToggleWithLightsServerComponentObjectBuilder",
+                "CockpitControl": false
+              }
+            },
+            {
+              "Kind": "Update",
+              "Index": 5,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Weapons.ProjectileWeaponObjectBuilder",
+                "Ammo": 0,
+                "Projectile": "acbb8ddb-57b9-1b8a-648e-3f6a9bb5f3d0",
+                "LoadedAmmoType": null,
+                "LoadedAmmoItem": null,
+                "ReloadTime": 0,
+                "CooldownTime": 0,
+                "ConstantShooting": false
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2320",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2320"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "05ce81c3-a0be-b654-89f2-6cb19bbef0f4",
+    "DisplayName": "Grid Warp Remote",
+    "Description": "Warps your grids in where you look",
+    "Icon": "{G}0f8a1537-23f4-9d13-fae8-49c6107d9925",
+    "MassPerUnit": 1,
+    "Flags": 0,
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ShouldAutoEquip": true,
+    "ShowDiscoveryFanfare": true,
+    "ExplosiveRisk": 0
+  }
+}

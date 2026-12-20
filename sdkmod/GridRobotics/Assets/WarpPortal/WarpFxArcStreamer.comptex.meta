@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "1f403693-cc27-1a66-f3a2-711dc55f8e2d",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "4NYV18/ajRPmLCR3MVm9AA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "9cRYXw/S/4HcX6MnE7j5gw==",
+            "FileName": "WarpFxArcStreamer.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "8f5ec92e-fe3a-adea-fd0a-694934832401",
+            "Hash": "HylFc3LCFeE1lf5AMvs/iQ=="
+          },
+          {
+            "Guid": "bf054461-2aae-4306-8618-30c709effe2f",
+            "Hash": "sdPz2n9kXzkNGvWYlwRb+g=="
+          }
+        ],
+        "AssetHash": "4NYV18/ajRPmLCR3MVm9AA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

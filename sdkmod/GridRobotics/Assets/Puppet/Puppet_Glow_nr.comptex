@@ -1,0 +1,5 @@
+{
+  "$Bundles": { "System.Runtime": "1.0.0.0", "VRage": "4.0.0.3165" },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Textures.Composite.CompositeTextureModel",
+  "$Value": { "PresetReference": "{G}91156de7-286c-4574-8b47-7ef12981f5a6", "Rotation": "None", "Flip": "None", "PresetModel": { "TextureSourceModels": [ { "$Type": "VRage:Keen.VRage.ContentPipeline.Textures.Composite.CompositeTexturePresetModel+SourceConstantValue", "ConstantValue": 0.5 }, { "$Type": "VRage:Keen.VRage.ContentPipeline.Textures.Composite.CompositeTexturePresetModel+SourceConstantValue", "ConstantValue": 0.5 }, { "$Type": "VRage:Keen.VRage.ContentPipeline.Textures.Composite.CompositeTexturePresetModel+SourceConstantValue", "ConstantValue": 1 }, { "$Type": "VRage:Keen.VRage.ContentPipeline.Textures.Composite.CompositeTexturePresetModel+SourceConstantValue", "ConstantValue": 0.85 } ] } }
+}

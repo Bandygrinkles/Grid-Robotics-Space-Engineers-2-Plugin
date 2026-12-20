@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c55a13c4-4a1e-9c9e-2761-e2483da05ea0",
+    "Name": "Energy Shield",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "9cb99e8b-e890-ac13-d63f-ef6e32a640c2",
+        "Value": "f7eb88cb-003a-ddd9-28aa-c92cd73c7de7"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

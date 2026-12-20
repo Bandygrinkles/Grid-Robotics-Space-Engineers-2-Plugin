@@ -1,0 +1,133 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2606",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2606"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "718ffd06-1eba-4b29-80c2-4d092a4c34c5",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "879d94e9-e400-a937-47c9-8c8a0bcb4acf",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [
+          "ProjectileWeaponEffectsAdapterComponent"
+        ],
+        "ModifiedKeys": [
+          {
+            "$Key": "AutoTargetingAudioComponent",
+            "$Value": "0b1fcef1-167b-4430-a3d7-9be9fb638ccf"
+          },
+          {
+            "$Key": "ToolEffectsComponent",
+            "$Value": "1143dc46-8cf0-4c04-a0a4-e4216c9dc01b"
+          },
+          {
+            "$Key": "IRenderParent",
+            "$Value": "38eadea3-c415-41b4-9f2f-8512c151b18a"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "72e2ef60-d699-48a2-9959-4e246eecdacc",
+          "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "ae5714eb-db56-4577-890b-7a12d7866dac",
+          "9b634a7c-aa2b-47b8-bdc6-daa1ef437f72",
+          "bd1e15f4-f4fe-4570-917d-1a726a20c6d0",
+          "fcfdac74-3e73-4a46-96cd-055e9eac00b2",
+          "3d9fbf41-16b2-48a7-83cf-5ab65ea7bc7b",
+          "30a7eb7b-1873-479a-b7d8-fe5db6a0567e",
+          "1d40b83e-9920-4860-a600-7220f532d47d",
+          "0b1fcef1-167b-4430-a3d7-9be9fb638ccf",
+          "1143dc46-8cf0-4c04-a0a4-e4216c9dc01b",
+          "38eadea3-c415-41b4-9f2f-8512c151b18a"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "91a462d0-d790-9ab6-1f31-e788b33280c7"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "f1832f06-b493-4014-f31b-9fe1693dfa2f"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "f77d3447-153d-40e4-be91-ad5089e48008"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 7,
+            "Value": {
+              "Definition": "34826bed-bdb7-b779-0cd4-61b5ff38170f"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 12,
+            "Value": {
+              "Definition": "dfb81917-5255-58a5-214f-b0740afadfa2"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": {
+              "Definition": "712586fa-ea11-4dec-a5f2-c99e2a36ee95",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponAudioComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": {
+              "Definition": "7339fd8e-963a-47d9-8b6a-7566c41afa42",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.AutoTargetingAudioComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 16,
+            "Value": {
+              "Definition": "655730d9-b7f7-c333-b58d-8dba34c622db",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponEffectsComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 17,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ParentRenderAdapterComponent"
+            }
+          }
+        ],
+        "Removed": [
+          "1d40b83e-9920-4860-a600-7220f532d47d",
+          "4c0d2170-9ba6-402b-8c56-9b7f1b6f7ce6"
+        ]
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

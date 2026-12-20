@@ -1,0 +1,12 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.645",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.645"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Production.ItemConverters.ItemConverterRecipeCategoryDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "348899b6-3d60-c93f-756f-445851260d7a",
+    "DisplayName": "Grid Robotics"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "ff3419f6-b718-6f89-098d-6d304aeb87ae",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "b5AKOW007RECUg7C5oxatQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "lWJKK98ECiSzDX4jCfUORg==",
+            "FileName": "RemoteControl_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "592fd0e9-a0d9-8c7c-9476-a784858343bd",
+            "Hash": "+Y93V75yrTeko6rql6FE9A=="
+          },
+          {
+            "Guid": "6cb1cf0b-1675-c548-d502-df131f3d8d6c",
+            "Hash": "X0K9cXwhwNYNs9j6aq8xdA=="
+          },
+          {
+            "Guid": "ccb69f94-18ad-65e8-add9-d977045ebf2c",
+            "Hash": "TEzfgDXvdosVb6OPQqYFXg=="
+          },
+          {
+            "Guid": "d284250a-12b1-782f-8f7b-6c8cb0813e64",
+            "Hash": "bvKWdSRQIkP65+ULIRqB8A=="
+          },
+          {
+            "Guid": "e3a7aa75-d643-76de-1d11-3dd47c22127a",
+            "Hash": "TzfJCfXzaKiHdxl2sMzUqg=="
+          }
+        ],
+        "AssetHash": "b5AKOW007RECUg7C5oxatQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.931",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.931"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "a395df00-508d-4471-9d9d-d9bca7973ec0",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "df37c383-dfde-e60c-6d32-5c7166a55030",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "IInventoryAdapter",
+            "$Value": "3fc64898-92b5-43d5-afd1-e869728869ba"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "be2b328c-0a5a-4484-bf0d-49412e9bd6f7",
+          "5151e5fe-b622-40c5-b803-a4da31dea311",
+          "85191662-140a-42e5-9730-897bc808b284",
+          "81b27ff9-97c2-4b66-be51-6970992ac056",
+          "8d8e6b69-205c-4612-a0c6-1b0a38d74fca",
+          "36154ff9-3035-4b09-ac96-e8afc126edb5",
+          "3fc64898-92b5-43d5-afd1-e869728869ba"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "2dc5f177-7679-59f9-47df-28a97db79ad0"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "bb5144f1-1dbf-32eb-38c5-8cd3c1bbe692"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 7,
+            "Value": {
+              "Definition": "e30bc152-a8e1-346b-e18e-a6419ebe951d"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 8,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.FirstInventoryAdapterComponent"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

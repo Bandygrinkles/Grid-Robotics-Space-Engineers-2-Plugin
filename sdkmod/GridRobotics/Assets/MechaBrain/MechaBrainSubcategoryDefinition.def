@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.SubcategoryDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "9c3e7a92-60fc-d125-dd23-d182cdee0f13",
+    "Name": "Mecha Brain",
+    "Tooltip": "Mecha Brains: a grid mech's own mind",
+    "Order": 0,
+    "Categories": [
+      {
+        "Key": "56745fbe-ef5b-b3b3-84b1-61cae140659c",
+        "Value": "300a06f0-7d80-469c-bd3e-b19152cb6b7b"
+      }
+    ]
+  }
+}

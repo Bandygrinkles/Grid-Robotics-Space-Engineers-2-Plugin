@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c3049f25-0c36-d08a-b4b6-54ddbc96dd4f",
+    "Name": "Signal Jammer",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "4958df34-421f-b5f4-79ee-a4b80e860d38",
+        "Value": "f85f4450-616c-e454-242e-0d60f7d19515"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

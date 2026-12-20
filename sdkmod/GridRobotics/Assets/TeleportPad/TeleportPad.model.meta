@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "147284a7-cf52-d981-fc84-af2c937f5bbe",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "Zff2Q6Y4cDmEnr6E/Er8PA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "o4w21BIyvlFTC+UbxvE30A==",
+            "FileName": "TeleportPad.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "3ce4a14b-88a7-7c15-5f5b-cdb90d7182f6",
+            "Hash": "5XZ43p+Jn4VsP5T7wmbUsw=="
+          },
+          {
+            "Guid": "3f7e5782-4860-ff7b-ebbc-0f035ecbf953",
+            "Hash": "xzOINUM4A8lQN9CoDH5t6A=="
+          },
+          {
+            "Guid": "60ea7025-d36b-1835-d953-a08a07cf30c4",
+            "Hash": "2qmZKHRJM+oqkNNE75O14A=="
+          },
+          {
+            "Guid": "e2afeafb-d32d-37af-69ec-b9adc652fd1d",
+            "Hash": "T3I1d4wlcPu3F6bNUro4gw=="
+          }
+        ],
+        "AssetHash": "Zff2Q6Y4cDmEnr6E/Er8PA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

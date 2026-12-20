@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "0f50df72-fc88-c0c5-fbb3-7a3f0c080cb7",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "tM9VaO6jrss+3KdnzlXf+g=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "g5wTsvymSGwQ5Hf8+fPrwQ==",
+            "FileName": "EnergyBladeSmall_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "023c613a-a3d5-1981-ec91-c87f529e1c91",
+            "Hash": "JcMmhnT81/+HlPr0UkzWlg=="
+          },
+          {
+            "Guid": "21d75bda-6042-013c-8137-0a8a54d358b6",
+            "Hash": "flrTlhG4Q3MHEOp5H0ttGQ=="
+          },
+          {
+            "Guid": "399851b0-a733-fc82-eb02-17b3a622af84",
+            "Hash": "aZPLJQG81FHN9SPUWX0XXQ=="
+          },
+          {
+            "Guid": "48af9a74-43e3-20f3-d533-d7e8836bcbc7",
+            "Hash": "nIdfC2abwk8BSyOAsGktvA=="
+          },
+          {
+            "Guid": "d72f9705-da4e-ccfe-798c-c20355d2eb3d",
+            "Hash": "K9IUUOaRgvciXR5f32oz6w=="
+          }
+        ],
+        "AssetHash": "tM9VaO6jrss+3KdnzlXf+g==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

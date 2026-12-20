@@ -1,0 +1,19 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "2a0baaa7-1166-499b-a019-1fee6d2611e2",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "48b330ad-6276-182d-20b8-1ddf2bfa8d65",
+      "CookieTexture": "{G}2dc55efd-ea62-4a7e-b9e0-650cd55dc271",
+      "LensFlare": null
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.Shared.Render.Lights.SpotLightRenderDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.296",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.296"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "69df1f29-a848-4edc-869a-e232e316e105",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "fc462dba-cdca-f3bc-739e-d9d048a1e4f7",
+      "_entity": {
+        "Definition": "f6553833-9718-df24-ee77-42cbc5d3af49",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+            "72e2ef60-d699-48a2-9959-4e246eecdacc",
+            "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+            "6572b132-d2cf-474b-a169-fa5c6b88f427",
+            "48c52753-ca07-4a6c-9b90-545021361b01",
+            "7d834388-42d9-40dd-8dbc-7e63c93a184d"
+          ],
+          "Changed": [
+            {
+              "Kind": "Insert",
+              "Index": 10,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.MechanicalBlocks.HingeObjectBuilder",
+                "ConnectedEntity": null,
+                "Velocity": 0,
+                "Force": 0
+              }
+            }
+          ],
+          "Removed": [
+            "7d834388-42d9-40dd-8dbc-7e63c93a184d"
+          ]
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

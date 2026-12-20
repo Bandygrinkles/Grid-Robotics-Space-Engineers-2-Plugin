@@ -1,0 +1,12 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.Game.Components.Models.ModelComponentDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "f29b985b-cad7-e9e0-7e8f-77358287ac01",
+    "Model": "{G}45eb847d-88c0-b6d5-0577-c5f38bc0d3fe",
+    "Dummies": []
+  }
+}

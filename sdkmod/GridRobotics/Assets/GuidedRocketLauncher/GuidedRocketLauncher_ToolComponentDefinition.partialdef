@@ -1,0 +1,21 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1735",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1735"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "eda01aee-d53e-4de9-abdb-1cb2b96040aa",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "1646d61e-445f-e268-ea2c-39ac62c6882e",
+      "Name": "HandRocketLauncher",
+      "DisplayName": "Guided Rocket Launcher",
+      "EquipTime": 4999997,
+      "DequipTime": 4999997
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.ToolComponentDefinition",
+    "PriorityOverride": false
+  }
+}

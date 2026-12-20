@@ -1,0 +1,275 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c41a8291-61a8-4bc5-b1a5-21afa0203df8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "dfb81917-5255-58a5-214f-b0740afadfa2",
+      "SubParts": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "45eadb72-cfcf-4d74-9f2f-214383b4ea6c",
+            "$Value": "9d574acb-92f9-472e-ff5d-0e0fd740e1f3"
+          }
+        ]
+      },
+      "MeshPartsToHideWhenActive": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "9fadd186-6893-4bdf-bfc7-fd654cceedd8",
+          "5b762aa9-0e19-4cd0-9062-ffaf7aab0dc4",
+          "51871462-0f3c-46f9-aff7-143b2d890086",
+          "0c290ea4-c779-4482-b3b9-a8ed3de79897",
+          "5c3ad63f-6e11-48e4-807a-6b9b36fee8d9",
+          "917d7b07-788b-4a9d-a682-24af57e6d4cb",
+          "41b041e1-4461-4dbb-822c-48c2bbc5c139",
+          "8346b3d3-d17b-4ab6-8a08-548d311fd167",
+          "c4241cb6-c6c1-4a65-9915-a92d5b1af3a1",
+          "366ed536-c446-4e39-938d-453b8f062666",
+          "3639b494-fbac-43cb-a934-389002588f50",
+          "b0703d4e-d555-4e56-8dd2-419563a6b609",
+          "5f9cf345-2a73-4afc-9db0-675f262f97e4",
+          "40d0dfde-6aad-412a-a732-9d93eddc822c",
+          "f2c0380c-da21-4ed5-9981-46f5a914a34e",
+          "0a929308-d335-474d-8935-2f36c8c4e06a",
+          "3358b931-f2a9-428a-9c7a-0e80f7f5a1d4",
+          "822d65e4-de2d-465f-aa54-ce9ef319bba8",
+          "b7258243-1046-4c0c-b64c-59209e26dff7",
+          "9db76855-1287-4a64-8ec5-8bdaced4cd6a",
+          "7f67ad15-d23a-4aae-a405-c9ac4d1a81bf",
+          "8b1997c7-7bac-4782-9e4d-bdea4cd49212",
+          "3a4d27a7-783b-4863-a7ec-0e738b76a028",
+          "c70850b3-5ae8-4927-9001-1d7f8a4b3fd0",
+          "39f714c3-c9fb-451c-befc-4fe5da85c400",
+          "107d6a79-b9e3-4c0e-8db7-3b2882b5eaf0",
+          "2c241f16-7747-4980-8c17-5a2382ac2947",
+          "b82af087-3744-410a-9298-2beb6ac4cf3b",
+          "c55c4ca0-230a-4349-8b34-d46ca1a31a4b",
+          "a622c4d8-6414-4753-847f-2db67845fb91",
+          "2b0348d8-0de6-442f-881e-fd2cc209d9ff",
+          "a1d8c85b-49ef-475c-925a-7cf9f1af9a0c",
+          "883e54ac-3a4f-43a4-a6cb-be8985e0004c",
+          "0f4ddebc-4218-4717-af9b-fe5cd503d771",
+          "1783dc91-8a4f-4c65-9b5f-12ddbaba31b2",
+          "8e6fdc85-313c-4c2c-bfb1-c393adf2257c",
+          "6313f0f3-9868-4da7-8cdf-1953bf8a5465",
+          "18854afd-d801-4f50-beae-8116106a4a12",
+          "f56c7c81-4cc8-4bd5-952b-dcf1c5a23a10",
+          "e48d34a4-a050-4ce6-a5bd-b8d0c6a5e678"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": "Fracture_01-FracturedMaterial01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": "Fracture_01_Frame-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 2,
+            "Value": "Fracture_02-FracturedMaterial01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 3,
+            "Value": "Fracture_02_Frame-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 4,
+            "Value": "Fracture_03-FracturedMaterial01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 5,
+            "Value": "Fracture_03_Frame-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 6,
+            "Value": "Fracture_05-FracturedMaterial01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 7,
+            "Value": "Fracture_05_Frame-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 8,
+            "Value": "Fracture_02_Hide-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 9,
+            "Value": "Fracture_02_Hide-AtlasDecal_Trims03_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 10,
+            "Value": "Fracture_02_Hide-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 11,
+            "Value": "Fracture_02_Hide-CameraLens_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 12,
+            "Value": "Fracture_04_Hide-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 13,
+            "Value": "Fracture_04_Hide-AtlasDecal_Trims03_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": "Fracture_04_Hide-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": "Fracture_04_Hide-CameraLens_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 16,
+            "Value": "Fracture_05_Hide-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 17,
+            "Value": "Fracture_05_Hide-AtlasDecal_Trims03_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 18,
+            "Value": "Fracture_05_Hide-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 19,
+            "Value": "Fracture_01_Hide-AtlasDecal_Trims03_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 20,
+            "Value": "Fracture_01_Hide-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 21,
+            "Value": "Fracture_01_Hide-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 22,
+            "Value": "Fracture_03_Hide-AtlasDecal_Trims03_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 23,
+            "Value": "Fracture_03_Hide-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 24,
+            "Value": "Fracture_03_Hide-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 25,
+            "Value": "Fracture_04-FracturedMaterial01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 26,
+            "Value": "Fracture_04_Frame-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 27,
+            "Value": "Fracture_01-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 28,
+            "Value": "Fracture_01-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 29,
+            "Value": "Fracture_02-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 30,
+            "Value": "Fracture_02-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 31,
+            "Value": "Fracture_03-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 32,
+            "Value": "Fracture_03-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 33,
+            "Value": "Fracture_04-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 34,
+            "Value": "Fracture_04-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 35,
+            "Value": "Fracture_05-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 36,
+            "Value": "Fracture_05-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 37,
+            "Value": "Fracture_02_Support-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 38,
+            "Value": "Fracture_04_Support-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 39,
+            "Value": "Fracture_05_Support-Chrome_Subpart"
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1675",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1675"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponAnimationDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "555c6d91-1858-233c-512a-acd6fdfb940a",
+    "MagazineDummy": "ff0fbd63-71f7-4c26-9d0e-163f8c7f3897",
+    "Magazine": "203b065e-49ed-4637-9efe-741b4163801a",
+    "ReloadStartEvent": "ReloadStart",
+    "ReloadEndEvent": "ReloadEnd",
+    "MagazineBoneName": "SE_RigL_Weapon_pin",
+    "MagazineBoneOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    }
+  }
+}

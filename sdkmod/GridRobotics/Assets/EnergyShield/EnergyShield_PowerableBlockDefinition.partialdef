@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1915",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1915"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b1ecb96e-c20a-4e56-b750-de89377cedd7",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "2eee875e-c2fe-e452-10af-d7f8397867a0",
+      "UIData": {
+        "Name": "Energy Shield",
+        "Icon": "{G}ddb6e663-86bc-ea47-aa50-44801ae8b089"
+      },
+      "PlacerDefinition": "b0fc310a-454b-4881-a0ee-55e0bc78d7e9",
+      "ConsumedResource": {
+        "Amount": 85000
+      },
+      "BlockKind": "82adcc83-2bfd-c45a-051d-4e85606e6327"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

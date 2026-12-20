@@ -1,0 +1,25 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.473",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.473"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c8b0468e-6999-4a6e-9fe4-de28f639573a",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c7d60df1-7987-3cc8-29b2-61e9ddef3042",
+      "UIData": {
+        "Name": "Elbow Joint (Bend)",
+        "Icon": "{G}612d7620-f143-d8e8-fa09-ead43721e7c6"
+      },
+      "BlockKind": "83da2685-94be-34f8-c44e-9c76094dfebc",
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

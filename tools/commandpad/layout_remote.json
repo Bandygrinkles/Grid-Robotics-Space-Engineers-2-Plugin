@@ -1,0 +1,37 @@
+{
+ "materials": {
+  "0": [
+   "BlackScreen",
+   "EmissiveWhite",
+   "PaintedMetalDarker",
+   "Pistol"
+  ],
+  "1": [
+   "EmissiveWhite",
+   "PaintedMetalDarker",
+   "Pistol"
+  ],
+  "2": [
+   "PaintedMetalDarker"
+  ]
+ },
+ "triangles": [
+  1687,
+  441,
+  28
+ ],
+ "plans": {
+  "count": 3,
+  "limits": [
+   4000,
+   700,
+   32
+  ],
+  "surface": 0.1959,
+  "size": [
+   0.1272,
+   0.1861,
+   0.2371
+  ]
+ }
+}

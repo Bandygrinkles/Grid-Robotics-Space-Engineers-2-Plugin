@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "cd69be85-8c62-3186-7338-0d24e8d54237",
+    "Name": "Remote Control",
+    "Description": "Lets the Grid Remote pilot this grid from anywhere your Orbital Relays reach. The grid needs an antenna and a cockpit or seat too. With the remote in hand, right click picks the grid, left click takes its controls (W/S/A/D, Space, C, Q, E, X; it turns to face where you look), and left click again lets go.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "033f1662-6f3f-b591-02a9-e451a2a480cd",
+        "Value": "d4ff6bbf-2696-9060-a0df-1aa35f7b7f4d"
+      }
+    ]
+  }
+}

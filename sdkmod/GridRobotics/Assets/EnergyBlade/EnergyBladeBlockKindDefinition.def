@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "34be714c-ec02-1cf5-ae9c-bc39ca1a585a",
+    "Name": "Energy Blade",
+    "Description": "A 10 m blade of ion fire (small: 2.2 m) out of its emitter while it is switched on, drawing 2000 power (small: 500) from its grid. Swing it (on a rotor, a hinge or a mech's arm) and it cuts through the blocks of other grids it passes through; never its own ship. Switch it like a light. Needs Grid Robotics.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "5e5c92fa-d8b9-a1ed-9254-f9f5bec0034c",
+        "Value": "e90eb8c7-e9bd-fb79-7f1d-3612d04efa54"
+      }
+    ]
+  }
+}

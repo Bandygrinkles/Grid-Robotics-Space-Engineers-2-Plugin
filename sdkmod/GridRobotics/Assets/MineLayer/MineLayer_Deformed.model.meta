@@ -1,0 +1,61 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "18d02409-ce09-942a-54ae-b68eb2ac7218",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "bZ979R9YxQ2+TVr8QWVDTQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "H6sSR2Ndq4aRcAHKjuPQVw==",
+            "FileName": "MineLayer_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "4299055b-ec3e-33f5-6647-231237a2d0df",
+            "Hash": "Dmt9ZhtQAKAOLCvMsoQ8XA=="
+          },
+          {
+            "Guid": "7e9c5911-deec-22e5-5887-3280b4498994",
+            "Hash": "cqKhGF7Up8M0BqSSijoX/A=="
+          },
+          {
+            "Guid": "8232aebb-f4dd-7e18-3c93-57485ae8e7a2",
+            "Hash": "Gi7X1gJv+OISonZeZCdKGQ=="
+          },
+          {
+            "Guid": "b98af49d-d9a1-d203-7ff6-cd9ddc389567",
+            "Hash": "VsOEscV2fi4pjBfwSMNCLg=="
+          },
+          {
+            "Guid": "cd8ea4c1-039b-fd65-87b5-587ab8b8d37d",
+            "Hash": "49VH1FivjbVlRXbtoVPBFw=="
+          },
+          {
+            "Guid": "d758c1d5-1f40-e48b-d70b-3ee26b5248e7",
+            "Hash": "A9HoNmOcYv4XetoRLBVFVw=="
+          }
+        ],
+        "AssetHash": "bZ979R9YxQ2+TVr8QWVDTQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

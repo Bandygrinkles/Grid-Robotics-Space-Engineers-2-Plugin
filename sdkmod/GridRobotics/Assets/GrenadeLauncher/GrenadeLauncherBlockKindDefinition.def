@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "ad8e9b1b-b264-4639-ada6-c234a2453f53",
+    "Name": "Grenade Launcher Turret",
+    "Description": "A six-barrel rotary launcher that lobs frag grenades at hostiles within 180 m. Loads frag grenades from its inventory, 6 a load. Needs Grid Robotics to fire them.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "34d8d779-8dd7-66ae-d65f-734b6155fbe8",
+        "Value": "efb66b4d-055b-922b-f745-921f7e7effce"
+      }
+    ]
+  }
+}

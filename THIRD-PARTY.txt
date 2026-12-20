@@ -1,0 +1,11 @@
+Grid Robotics, Orbital API + Mech Creator API: a plugin for Space Engineers 2.
+
+No files from Space Engineers 2 are included. Every sound it plays is one of the game's own audio events, played from
+your installed game. Its game content (SdkMods) is built with the Space Engineers 2 Mod SDK from this project's own
+generator scripts.
+
+Bundled third-party software (unmodified):
+
+- Harmony 2.4.2 by Andreas Pardeike (https://github.com/pardeike/Harmony), MIT. Licence: 0Harmony-LICENSE.txt
+
+Space Engineers is a trademark of Keen Software House. This plugin is not affiliated with or endorsed by it.

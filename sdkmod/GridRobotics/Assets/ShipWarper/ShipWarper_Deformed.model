@@ -1,0 +1,147 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "Chrome",
+        "MaterialReference": "4418666d-ba5b-481c-b9a3-e7233fc001a8"
+      },
+      {
+        "MaterialName": "EmissiveColorable",
+        "MaterialReference": "bcefad69-a79d-498b-97c8-5f2c024cfc52"
+      },
+      {
+        "MaterialName": "PaintedMetalColorable",
+        "MaterialReference": "d8847d2a-cbb3-4982-9036-ee7785cce3c1"
+      },
+      {
+        "MaterialName": "PaintedMetalDarker",
+        "MaterialReference": "ea15e749-58ce-4ca8-95e2-307af0bd273d"
+      },
+      {
+        "MaterialName": "WindowGlass",
+        "MaterialReference": "8badb36c-3551-4f48-b1c1-b86c34bed900"
+      }
+    ],
+    "MaterialStateOverrides": [
+      {
+        "StateFrom": "28b46a4e-18ee-459f-a3b1-f268e7a20801",
+        "StateTo": "cdfbb474-8da5-479b-b3a6-4d81adf4de4f"
+      },
+      {
+        "StateFrom": "f97448f5-2971-4147-985d-2e9cfccfde98",
+        "StateTo": "be357bc7-a106-42b6-98e2-e52942c971bd"
+      },
+      {
+        "StateFrom": "7436e9f2-f45d-4dac-9360-da3a5e87698b",
+        "StateTo": "f5039572-700d-4aa4-9330-a50fe5edf1a6"
+      },
+      {
+        "StateFrom": "c5d29980-6370-47e9-ab08-e621395292b9",
+        "StateTo": "da213fdf-5073-4e15-9b0d-8ba4a2e0dc95"
+      }
+    ],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}e84dfc72-1974-90a2-8114-d2f3499b1925",
+        "UsedMaterials": [
+          "Chrome",
+          "EmissiveColorable",
+          "PaintedMetalColorable",
+          "PaintedMetalDarker",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0.125,
+            "Y": 0.125,
+            "Z": 0.125
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}0ff439fd-5107-812d-5578-dc626816544c",
+        "UsedMaterials": [
+          "Chrome",
+          "EmissiveColorable",
+          "PaintedMetalColorable",
+          "PaintedMetalDarker",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}070c01c6-fc2d-5afa-842d-5824b071dabc",
+        "UsedMaterials": [
+          "Chrome",
+          "EmissiveColorable",
+          "PaintedMetalColorable",
+          "PaintedMetalDarker",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}2742f00d-890f-eed8-eba5-cda4c10aefb0",
+        "UsedMaterials": [
+          "PaintedMetalColorable"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}e54a357f-455c-70a7-af77-b61a286aa7a9",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.19",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.19"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "299f0473-21f3-4614-beb6-6a757c148167",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "d6ca4c6e-a8b3-5d2c-56c7-2e2876a5d127",
+      "Model": "{G}32c03def-5313-66f8-8b6b-f6ddb3fe940d"
+    },
+    "DefinitionType": "VRage:Keen.VRage.Game.Components.Models.ModelComponentDefinition",
+    "PriorityOverride": false
+  }
+}

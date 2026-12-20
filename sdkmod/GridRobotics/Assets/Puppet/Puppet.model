@@ -1,0 +1,35 @@
+{
+  "$Bundles": { "System.Runtime": "1.0.0.0", "VRage": "4.0.0.3165" },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      { "MaterialName": "Robot1_Plate", "MaterialReference": "8e0b328b-7570-9e53-6f20-8bc585e31cbf" },
+      { "MaterialName": "Robot1_Frame", "MaterialReference": "e20c71a9-eb7c-daf0-5b33-221dc269c5e8" },
+      { "MaterialName": "Robot1_Joint", "MaterialReference": "f35a0004-05ae-b8e9-4888-3d1218844bb4" },
+      { "MaterialName": "Robot1_Accent", "MaterialReference": "85255907-639d-a95b-d4d2-a2123c3fc601" },
+      { "MaterialName": "Robot1_Glow", "MaterialReference": "845e4b44-3364-e657-3413-7ccd18c70af7" },
+      { "MaterialName": "Robot1_Glass", "MaterialReference": "6aa2366c-c7a2-c17a-5c41-4b45ec23a767" }
+    ],
+    "MaterialStateOverrides": [],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}c430b584-eb70-a6eb-20da-3ed97e82e5fa",
+        "UsedMaterials": [ "Robot1_Plate", "Robot1_Frame", "Robot1_Joint", "Robot1_Accent", "Robot1_Glow", "Robot1_Glass" ],
+        "Transformations": { "Translation": { "X": 0, "Y": 0, "Z": 0 }, "Rotation": { "X": 0, "Y": 0, "Z": 0 }, "Scale": 1 }
+      },
+      {
+        "AssetReference": "{G}e821928a-70e5-231a-fbd7-215390f2b329",
+        "UsedMaterials": [ "Robot1_Plate", "Robot1_Frame", "Robot1_Joint", "Robot1_Accent", "Robot1_Glow", "Robot1_Glass" ],
+        "Transformations": { "Translation": { "X": 0, "Y": 0, "Z": 0 }, "Rotation": { "X": 0, "Y": 0, "Z": 0 }, "Scale": 1 }
+      },
+      {
+        "AssetReference": "{G}47624169-fe86-83ba-00ab-b382cb102c8e",
+        "UsedMaterials": [ "Robot1_Plate", "Robot1_Frame", "Robot1_Joint", "Robot1_Accent", "Robot1_Glow", "Robot1_Glass" ],
+        "Transformations": { "Translation": { "X": 0, "Y": 0, "Z": 0 }, "Rotation": { "X": 0, "Y": 0, "Z": 0 }, "Scale": 1 }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": { "AssetReference": null, "GroupsByFracture": [], "GeneratePreciseCollider": false }
+  }
+}

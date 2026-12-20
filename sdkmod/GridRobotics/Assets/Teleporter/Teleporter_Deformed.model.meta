@@ -1,0 +1,61 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "0782c94f-f614-cbe4-4b94-bec66bcee97b",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "AQgpVt7fspSa3nEp7uF5OA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "DIjU4geS8CA9c6lh3MMCaA==",
+            "FileName": "Teleporter_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "099ba9fd-48b8-67b5-d878-97e6771b1a94",
+            "Hash": "ZfoIhmdDKZVfAe/+Mkwq5w=="
+          },
+          {
+            "Guid": "13494d8a-8e0d-e04c-bbf5-0e55f51d9412",
+            "Hash": "Ms656ChhEZ9Rfwn7eyctJQ=="
+          },
+          {
+            "Guid": "33b416b4-d6af-eaa8-eb74-f5b2dbff75ca",
+            "Hash": "ibW9IcOtCFt8jPBO2WEp+Q=="
+          },
+          {
+            "Guid": "a6f67d61-3e7d-f455-452c-b1e9745de0c3",
+            "Hash": "7A5IBCl6V0RooOOhFINc2A=="
+          },
+          {
+            "Guid": "b13087db-7418-4602-7877-e67d2da0192a",
+            "Hash": "gZh694tSnJ2jH+Q1M6ZTow=="
+          },
+          {
+            "Guid": "ccbdc463-e943-87a0-92cd-b96492ad1ea8",
+            "Hash": "qudfq5qfP2i/eWknH4uikg=="
+          }
+        ],
+        "AssetHash": "AQgpVt7fspSa3nEp7uF5OA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

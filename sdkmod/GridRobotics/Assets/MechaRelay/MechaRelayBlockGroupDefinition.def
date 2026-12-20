@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "0949af72-07fd-f5b6-955c-e89a677e0500",
+    "Name": "Mecha Relay",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "013aeb7a-b0fc-daf8-5263-e93c401a09db",
+        "Value": "6dd7b526-60e4-49e3-199c-865c908aa162"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

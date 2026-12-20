@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "aafd6b9a-92af-77a8-6037-e994abcaab0c",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "MHDSdCLYEGcRBffT6eADYA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "coE1l62s9YdvX7T0s9yZlw==",
+            "FileName": "Elbow50_HingeHead_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "47c400d1-e4fa-57ff-a74b-c85cc1e7729e",
+            "Hash": "bNdND2dcFWBNkBAoBqm4UQ=="
+          },
+          {
+            "Guid": "570bdb3f-631e-9549-d94a-fe63f9f63242",
+            "Hash": "YpxzLgXVUxnWN3U+3SGhWw=="
+          },
+          {
+            "Guid": "7845a9f8-425d-bf4c-b233-dfc9fd6b84af",
+            "Hash": "a3FE0PtmRJULHrf7aJwG6Q=="
+          },
+          {
+            "Guid": "f4bcf8a4-0648-a2f8-89dd-3f6ab9df29fe",
+            "Hash": "YN+wDgmd22X7f2U9RQ4yOQ=="
+          }
+        ],
+        "AssetHash": "MHDSdCLYEGcRBffT6eADYA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

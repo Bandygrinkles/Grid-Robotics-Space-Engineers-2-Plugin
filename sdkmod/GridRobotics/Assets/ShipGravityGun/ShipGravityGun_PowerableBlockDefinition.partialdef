@@ -1,0 +1,28 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2321",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2321"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "05bda5aa-740a-47d0-ae20-65c1b1e3cf27",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "5e04ac65-0021-7c85-4a81-87330d7da8dc",
+      "UIData": {
+        "Name": "Ship Gravity Wave Gun",
+        "Icon": "{G}690d036e-42f4-e7ea-f335-3d2eaea73c6a"
+      },
+      "Fragility": "bddfcba6-9f25-4b6f-8cd8-d5329d13a3c0",
+      "Recipe": "31364dc0-076a-86ca-75fa-459e6f9eff8a",
+      "Density": "213cf602-2edd-5889-8cda-2cf3c4805d24",
+      "BlockKind": "80578b29-562a-9bfd-9183-155da1b5c8a8",
+      "ConsumedResource": {
+        "Amount": 50
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

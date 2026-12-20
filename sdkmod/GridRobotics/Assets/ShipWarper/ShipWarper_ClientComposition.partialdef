@@ -1,0 +1,86 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c2398408-128c-4ec3-a41c-c2c027365848",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "111e554d-0e5d-6433-b4d1-05cc0f8f638b",
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "569ce990-cb2b-47a0-abdd-19c462773bae",
+          "a2aac52e-4be7-4158-80ae-6a36c3ad546e",
+          "9b2f977d-d874-4c52-82d1-7eb4c67d4a75",
+          "72e2ef60-d699-48a2-9959-4e246eecdacc",
+          "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+          "1bb0bc9a-352f-434f-85bb-8f141bb14bf0"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "4ffdac5c-e6f3-515f-6f74-cc88e0a939b9"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "d4f5eb34-0d72-1dd9-db76-73bcd28a8c58"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "f2911cc5-c659-2917-76da-0d2ad6351868"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 6,
+            "Value": {
+              "Definition": "b7474391-80a8-8562-cae7-bd66b51ab4ba"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 7,
+            "Value": {
+              "Definition": "1f978773-a0ba-4b31-8e1b-ed059eefaae5"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 9,
+            "Value": {
+              "Definition": "b28975c7-0e1e-49c1-8a6c-1c838bde6441"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 11,
+            "Value": {
+              "Definition": "326e3cc4-b864-2949-e9d5-f2895cfa744c"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.19",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.19"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "78ff7a73-585f-499e-a025-366b52ea7af7",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "ae3513d9-f69e-c8bf-dfa3-85abc945744a",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "ThrowableToolControllableComponent",
+            "$Value": "14c32561-011a-4ec5-85ee-df6545ae3c79"
+          },
+          {
+            "$Key": "ThrowableToolArcComponent",
+            "$Value": "bfd51594-d9eb-4a1a-ab7b-86c45605e196"
+          },
+          {
+            "$Key": "ThrowableToolAudioComponent",
+            "$Value": "d083db5e-fa05-4247-809b-9d6b071d5b6f"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "be2b328c-0a5a-4484-bf0d-49412e9bd6f7",
+          "5151e5fe-b622-40c5-b803-a4da31dea311",
+          "94c96e33-a11e-47ac-8ef0-37bd6e086983",
+          "27680c0e-4e33-4aab-8f2d-d24829e20b32",
+          "bd976f34-697f-41b6-9f6f-19e4bf42b65b",
+          "1693e3c3-32f0-4720-89db-b71b0a989a89",
+          "85191662-140a-42e5-9730-897bc808b284",
+          "81b27ff9-97c2-4b66-be51-6970992ac056",
+          "8a9f4258-6012-4fab-9c25-f7c0adfbaa0b",
+          "8d8e6b69-205c-4612-a0c6-1b0a38d74fca",
+          "87746556-e2ce-4a42-aa5a-137ebef7e36a",
+          "14c32561-011a-4ec5-85ee-df6545ae3c79",
+          "bfd51594-d9eb-4a1a-ab7b-86c45605e196",
+          "d083db5e-fa05-4247-809b-9d6b071d5b6f"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "b38ee39e-7e0f-6b9d-40ca-dc51f341951b"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "f38f31a5-9d2c-e075-07f0-6c31a6bec969"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "0534f745-887c-4850-8aea-a908d9d80347"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 6,
+            "Value": {
+              "Definition": "417e1f18-f4b6-474e-975c-6b8da431c938"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 8,
+            "Value": {
+              "Definition": "0797df32-7407-4ba1-9146-79e0e1c8ce18"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 13,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Tools.ThrowableToolControllableComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": {
+              "Definition": "6061ee06-d40f-4da3-b3e4-9f53e8e5d0bf",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Tools.ThrowableToolArcComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": {
+              "Definition": "ec190498-7ea6-4241-a6a5-cc16ed67822a",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Tools.ThrowableToolAudioComponent"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

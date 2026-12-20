@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.39",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.39"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "95464956-9296-ee3c-954c-4f38047d0bf5",
+    "DisplayName": "Salvo Beacon 1",
+    "Description": "Throw it: 5 s later the Salvo 1 arrives where it lies. Needs an Orbital Relay in range.",
+    "Icon": "{G}3619bb4c-1915-d0f2-117f-0a0179222085",
+    "MassPerUnit": 1,
+    "Flags": "Stackable",
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ShouldAutoEquip": true,
+    "ShowDiscoveryFanfare": false,
+    "ExplosiveRisk": 0
+  }
+}

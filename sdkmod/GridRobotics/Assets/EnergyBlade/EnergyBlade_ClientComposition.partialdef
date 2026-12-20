@@ -1,0 +1,96 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.5622",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.5622"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c5ec5d83-5b2d-423e-8870-30cce0737511",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "d31017fe-0b81-350b-fda0-32349bd33c95",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "TOGGLE_LIGHTS",
+            "$Value": "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "9b2f977d-d874-4c52-82d1-7eb4c67d4a75",
+          "7e93fd0c-ea15-4810-97a7-49f4304a1c9f",
+          "51753f0e-5acb-49d4-b771-cb5144efa7a4",
+          "72e2ef60-d699-48a2-9959-4e246eecdacc",
+          "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+          "84aef8f3-448d-41c3-92ce-5bba613e3c89"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "7f51bc06-7fe9-070b-0bbd-9ee1b75239ad"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "ffeb45c9-29e7-7728-89f6-c9600878529d"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "79ff452e-223b-3d7b-e8a8-e91794209e25"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 7,
+            "Value": {
+              "Definition": "ac0a8af5-4590-2b33-26f7-cafe2b14ffb1"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 8,
+            "Value": {
+              "Definition": "c3e00494-5c74-8f9b-d7b6-450b7f7a3915"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 9,
+            "Value": {
+              "Definition": "31f1056d-8471-9714-8a37-343aa2ed3ff9"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 11,
+            "Value": {
+              "Definition": "76d4f487-0dc8-36d9-9493-bbdbde731d00"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.45",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.45"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.ToolTileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "69a1fac9-46eb-3f13-88de-8d74af243044",
+    "Name": "Teleport Beacon",
+    "Order": 16,
+    "Subcategories": [
+      {
+        "Key": "e343698e-54db-49ab-3c2b-d861ac721840",
+        "Value": "2728efb4-4fc8-47f3-bf90-d371184c6d02"
+      }
+    ],
+    "Icon": "{G}534efef1-24de-1fcb-50e6-2e7b6250dbc9",
+    "Description": "Throw it: 5 s later the Teleport Call arrives where it lies. Needs an Orbital Relay in range.",
+    "ToolPrefab": "301e8c54-f6cb-14d8-d27f-a1689231a53a"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2722",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2722"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c088f185-00f6-4a75-a6d4-1b5a887c6d04",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "8dd8c565-0c03-90c3-ed09-b748046ebd5f",
+      "UIData": {
+        "Name": "Signal Jammer",
+        "Icon": "{G}9a859617-6318-4985-9574-b6fcff2ce864"
+      },
+      "PlacerDefinition": "0e919202-3ba8-45dd-be87-76dcc3b08434",
+      "ConsumedResource": {
+        "Amount": 15
+      },
+      "BlockKind": "e1fa0c50-6e99-93bf-3917-d985600e06c7"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

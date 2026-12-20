@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "2a19fb0f-ddc5-ecc7-35e1-aad0a5b508b2",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "Gl+WOqBxtlY86N8/X45LgQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "dQnVAz3v/YD8JeCU0g3vwQ==",
+            "FileName": "MechaBrain.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "379fdc22-f6f8-7ba0-7027-2b13738be651",
+            "Hash": "U0uyS7LIBHf01j2t9G85gQ=="
+          },
+          {
+            "Guid": "7707541f-a54b-ad28-cc67-b745ba5ec445",
+            "Hash": "Vi0uU4lkei0oZjJSeY8fTQ=="
+          },
+          {
+            "Guid": "d8ce049d-fcbc-5d21-43ef-3dd475a52f2f",
+            "Hash": "W4WZ+V5hxmntcFvHWmc+Lw=="
+          },
+          {
+            "Guid": "e41527e7-a098-4e60-9a18-eb466451bf3b",
+            "Hash": "nuDbFrmwCTAsxZCEWpWvcw=="
+          },
+          {
+            "Guid": "ff815ff0-3144-589e-126d-5494b10c40c0",
+            "Hash": "yfxNas2qQ9gIf2YJbgf+pg=="
+          }
+        ],
+        "AssetHash": "Gl+WOqBxtlY86N8/X45LgQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

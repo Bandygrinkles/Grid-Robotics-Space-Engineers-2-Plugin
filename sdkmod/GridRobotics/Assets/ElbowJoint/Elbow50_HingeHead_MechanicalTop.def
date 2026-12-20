@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.473",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.473"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.MechanicalBlocks.MechanicalTopDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7cd5123f-b596-911e-572f-8eb72312e886",
+    "ConnectionGroups": [
+      {
+        "Key": "a558bc45-f986-412a-94fd-1c2c2209b268",
+        "Value": "262d50d2-7b5b-4939-a81b-70f731d0e252"
+      },
+      {
+        "Key": "6af14aac-4de0-4a96-9016-34088ff65d1d",
+        "Value": "2ed2d414-fedb-42a2-bc75-2b26417e1346"
+      },
+      {
+        "Key": "4b653e8b-0289-4dbd-a9dd-44ecaffe6812",
+        "Value": "a5bd777b-b184-41c9-af22-284d7178c267"
+      }
+    ],
+    "Type": "335b8327-e32a-db6a-00f8-2c5d9914d9f7"
+  }
+}

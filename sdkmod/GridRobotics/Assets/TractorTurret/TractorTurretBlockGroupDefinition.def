@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "e18cda2d-ffe3-aefe-e965-434a232c6b84",
+    "Name": "Tractor Beam Turret",
+    "Order": 3,
+    "Subcategories": [
+      {
+        "Key": "852321df-08ed-c5df-8591-bc11170860dc",
+        "Value": "9b709de8-b870-4dce-bf42-a360b125453d"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

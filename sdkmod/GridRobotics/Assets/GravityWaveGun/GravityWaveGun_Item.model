@@ -1,0 +1,123 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2610"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "AtlasDecal_Parts01",
+        "MaterialReference": "0d1f9867-1aee-4388-b5bb-4a7ce0cdc5e2"
+      },
+      {
+        "MaterialName": "Chrome",
+        "MaterialReference": "3312f76c-b118-4616-bd95-adfb9b59a996"
+      },
+      {
+        "MaterialName": "GravityGlow",
+        "MaterialReference": "daf87dec-8af0-b6f7-09eb-38fe109401cf"
+      },
+      {
+        "MaterialName": "GravityGlowLine",
+        "MaterialReference": "daf87dec-8af0-b6f7-09eb-38fe109401cf"
+      },
+      {
+        "MaterialName": "PaintedMetalGrey",
+        "MaterialReference": "9db1117a-b2a1-4fa1-a536-19a35139c3fc"
+      },
+      {
+        "MaterialName": "Rifle",
+        "MaterialReference": "ecd874a1-3ee7-482d-9e4a-6dfd96d3629d"
+      },
+      {
+        "MaterialName": "RifleIronSight_LOD1",
+        "MaterialReference": "a578e8ca-77e7-425c-a25b-91152cf24dcc"
+      },
+      {
+        "MaterialName": "RifleIronSight_LastLOD",
+        "MaterialReference": "1ce05f71-3a24-4843-8e9c-c247bec7e51c"
+      },
+      {
+        "MaterialName": "WindowGlass",
+        "MaterialReference": "30072ea8-c740-4a4c-8c5c-1276d102d939"
+      }
+    ],
+    "MaterialStateOverrides": [],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}312115bd-e16e-ca17-6914-f2f93dabfd37",
+        "UsedMaterials": [
+          "AtlasDecal_Parts01",
+          "Chrome",
+          "GravityGlow",
+          "GravityGlowLine",
+          "PaintedMetalGrey",
+          "Rifle",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}68da5bc9-ca19-9fc7-aa05-b2f062fe1246",
+        "UsedMaterials": [
+          "GravityGlow",
+          "PaintedMetalGrey",
+          "Rifle",
+          "RifleIronSight_LOD1"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}a72747fe-cf54-0776-452f-67772a45edd9",
+        "UsedMaterials": [
+          "RifleIronSight_LastLOD"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}a4f3938c-d170-d5f8-88c6-02146363c227",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.953",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.953"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "f9073191-a4f7-8199-63b0-dfb67d5b3cda",
+    "DisplayName": "Command Pad Cell",
+    "Description": "The Mech Command Pad's own (made with it)",
+    "Icon": "{G}09f17cfa-122c-49bb-99ab-510cb41a14cd",
+    "MassPerUnit": 1,
+    "Flags": "Stackable",
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ExplosiveRisk": 0
+  }
+}

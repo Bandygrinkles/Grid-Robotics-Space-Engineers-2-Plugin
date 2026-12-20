@@ -1,0 +1,70 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c8431d3b-9c29-b6c5-504f-c5ee972aa067",
+    "TagSlots": [
+      {
+        "$Key": "HierarchyComponent",
+        "$Value": "5a10ae0b-b131-4abc-96d4-4f0550c1b3bc"
+      },
+      {
+        "$Key": "ChildTransformComponent",
+        "$Value": "0b3da867-7954-4045-b046-e912c3df56f5"
+      },
+      {
+        "$Key": "IRenderParent",
+        "$Value": "32fb9a9e-2c71-496b-a8e6-44041c2a927a"
+      },
+      {
+        "$Key": "ModelComponent",
+        "$Value": "b2d9a45e-1ede-41c1-9ae1-3c3fc6b7b190"
+      },
+      {
+        "$Key": "ModelRenderBaseComponent",
+        "$Value": "ae7add4e-14a6-4988-8619-37d2418ce5d5"
+      }
+    ],
+    "Components": [
+      {
+        "Key": "5a10ae0b-b131-4abc-96d4-4f0550c1b3bc",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponent"
+        }
+      },
+      {
+        "Key": "0b3da867-7954-4045-b046-e912c3df56f5",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponent"
+        }
+      },
+      {
+        "Key": "32fb9a9e-2c71-496b-a8e6-44041c2a927a",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ParentRenderAdapterComponent"
+        }
+      },
+      {
+        "Key": "b2d9a45e-1ede-41c1-9ae1-3c3fc6b7b190",
+        "Value": {
+          "Definition": "2fb1c23c-0016-4445-3a87-019ad57bd4aa",
+          "Type": "VRage:Keen.VRage.Game.Components.Models.ModelComponent"
+        }
+      },
+      {
+        "Key": "ae7add4e-14a6-4988-8619-37d2418ce5d5",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ModelRenderComponent"
+        }
+      }
+    ]
+  }
+}

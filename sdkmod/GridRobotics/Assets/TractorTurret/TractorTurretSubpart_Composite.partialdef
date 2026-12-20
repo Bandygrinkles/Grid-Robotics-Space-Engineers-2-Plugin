@@ -1,0 +1,59 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2606",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2606"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "1297bc6b-92aa-430a-b702-195393d7f84e",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "544f8682-a9b0-8a0d-3712-82e7cfb93ccc",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [
+          "ModelRenderBaseComponent"
+        ],
+        "ModifiedKeys": [
+          {
+            "$Key": "AzimuthElevationRotationComponent",
+            "$Value": "71d9f928-2444-4209-9da9-8ad492e4629f"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "27f10314-65ac-44ab-89ca-e8f300bf1130",
+          "abdad87f-d02b-4a66-9c71-7fa16e764efb",
+          "970c6c3c-a8e1-4e0a-be76-5acc73782323",
+          "5f721af6-ecb8-4aaf-a1fc-6b89e2a99bb1",
+          "71d9f928-2444-4209-9da9-8ad492e4629f"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "db91a3fb-55a3-d002-1624-cd441e0e0f44"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 4,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Weapons.AzimuthElevationRotationComponent"
+            }
+          }
+        ],
+        "Removed": [
+          "270d533d-96ee-476e-af5e-510ecf1568c9"
+        ]
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

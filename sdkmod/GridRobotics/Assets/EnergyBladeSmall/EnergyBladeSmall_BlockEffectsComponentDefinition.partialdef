@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.252",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.252"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b28975c7-0e1e-49c1-8a6c-1c838bde6441",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "50f81a6f-9b32-a056-9235-e20781afcfcd",
+      "OnUseAudio": "event:/SFX/Block/LightSpotSmall"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.BlockEffectsComponentDefinition",
+    "PriorityOverride": false
+  }
+}

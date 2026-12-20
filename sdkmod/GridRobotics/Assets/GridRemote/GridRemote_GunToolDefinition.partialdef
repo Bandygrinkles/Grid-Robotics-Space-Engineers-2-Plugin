@@ -1,0 +1,41 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.1215",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.1215"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d5ce8108-aa97-4661-8855-0540a6d47e73",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "40baca43-ca90-5572-4920-d0ef1bacc162",
+      "RoundsPerMinute": 120,
+      "MaxAngleDeviation": 0.01547,
+      "MaxAngleDeviationTime": 6666667,
+      "DeviationResetTime": 666667,
+      "ReloadTime": 15000000,
+      "AmmoTypes": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "14c9e615-359a-4d11-815f-b17249e0806a"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": "7f65c95e-5d4c-95c6-ab0f-6e0e41158d50"
+          }
+        ],
+        "Removed": []
+      },
+      "Projectile": "72fc7cfc-49e3-8a1a-892b-c621a4065ffd",
+      "MaxADSAngleDeviation": 0.0232,
+      "MinAngleDeviation": 0.01547,
+      "MovementAngleDeviationMultiplier": 1.8,
+      "CrouchAngleDeviationMultiplier": 1
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.GunToolDefinition",
+    "PriorityOverride": false
+  }
+}

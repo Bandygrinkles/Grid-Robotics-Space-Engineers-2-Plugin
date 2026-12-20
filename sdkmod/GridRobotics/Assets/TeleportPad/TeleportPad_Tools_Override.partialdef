@@ -1,0 +1,36 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.931",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.931"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e4de8d3f-b37e-4427-8fff-0e13a28ff3b7",
+    "PartialDefinitionKind": "Override",
+    "Manipulator": {
+      "ItemPrefabs": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "f09732cc-1e6a-9054-509f-54d1f2041c57",
+            "$Value": "c8854593-85ed-36bf-1e68-001802a72f89"
+          }
+        ]
+      },
+      "GunItems": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "ce1b8c9a-64a2-f55c-abb3-93621c7cf804",
+            "$Value": "c8854593-85ed-36bf-1e68-001802a72f89"
+          }
+        ]
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Characters.ToolsConfiguration",
+    "PriorityOverride": false
+  }
+}

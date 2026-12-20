@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.19",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.19"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "fb42cb9d-ffb9-49d8-ad28-079f05707828",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "5a7da3be-5545-c364-cd7f-3c3e207e9c0e",
+      "DisplayName": "Teleport Beacon"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.ToolComponentDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "acdf60bc-d339-4e0a-bc59-17de2dea0db1",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c7c2bea4-ae6a-d719-766a-15fd1c5fdf6c",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "TOGGLE_LIGHTS",
+            "$Value": "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727"
+          },
+          {
+            "$Key": "GridBlockComponent",
+            "$Value": "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "7e93fd0c-ea15-4810-97a7-49f4304a1c9f"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "7f51bc06-7fe9-070b-0bbd-9ee1b75239ad"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "ffeb45c9-29e7-7728-89f6-c9600878529d"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "79ff452e-223b-3d7b-e8a8-e91794209e25"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "ac0a8af5-4590-2b33-26f7-cafe2b14ffb1"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

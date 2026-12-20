@@ -1,0 +1,68 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2528",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2528"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "8032652f-b782-47ee-bc3d-d119c16233e2",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "2e841d8a-1877-7dc0-67ed-d6c73692df06",
+      "OnDamagedBlockParticleEffect": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "3ce2745e-0989-4256-86e6-76d5fa6100b7",
+          "234ddb8d-20ae-49ff-8b8d-7bb39430ba58"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 0,
+            "Value": {
+              "HealthIntegrityUpperThreshold": 0.9,
+              "ParticleEffects": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "34f51798-45e7-45fd-b686-2193aa107733"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 0,
+                    "Value": {
+                      "ParticleEffect": "153c14c0-07c3-4bc2-b73e-0d848202dde7"
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": {
+              "HealthIntegrityLowerThreshold": 0,
+              "HealthIntegrityUpperThreshold": 0.95,
+              "ParticleEffects": [
+                {
+                  "Key": "5da935ac-fdf7-470e-8403-450b621375b1",
+                  "Value": {
+                    "ParticleEffect": "2113ece5-6d63-4753-b12a-83664c3b22e9",
+                    "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+                    "Scale": 1
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.BlockEffectsComponentDefinition",
+    "PriorityOverride": false
+  }
+}

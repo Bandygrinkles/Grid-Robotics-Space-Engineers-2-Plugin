@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.19",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.19"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "fb42cb9d-ffb9-49d8-ad28-079f05707828",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "1cf719a6-3892-60f4-7f10-c23f3208c766",
+      "DisplayName": "Planet Buster Beacon"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.ToolComponentDefinition",
+    "PriorityOverride": false
+  }
+}

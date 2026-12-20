@@ -1,0 +1,90 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.19",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.19"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "1b4cb690-af05-4ab5-a4c6-f92cfd80d5a4",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "26faf3d0-2c57-1ec7-ad13-4ed12c155d76",
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "7faa09a6-04a8-42ab-85f1-372e57f1bac8",
+          "91d8d732-7656-4862-9fdc-2a8f7988e922",
+          "7e73fdd1-65b4-49d1-960e-36b0b8b38045",
+          "dd541262-be73-4114-a0ee-a7bc2ec92a45",
+          "d6e8eaa7-e500-495d-b507-9707dec46989",
+          "8f75f9c3-b08e-40a8-8dc4-03c3d198f0dc",
+          "13a963de-1f0f-4461-9c22-eeca79bbfcc0",
+          "c7fef049-9925-4d87-aa1c-83d4ac575b35",
+          "d0fc2861-f816-4804-9f9a-106865613bca"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 0,
+            "Value": {
+              "Definition": "dee10048-c80a-1e41-1ecb-9f45fc81957e"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "72374e9d-fa09-4c1c-ae6d-31b6928822ff"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 6,
+            "Value": {
+              "Definition": "53c50064-4455-4f7d-874d-a6cb328cffc5",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Throwables.ThrowableFlightEffectsComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 7,
+            "Value": {
+              "Definition": null,
+              "Type": "VRage:Keen.VRage.Audio.Components.SpatialAudioComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 8,
+            "Value": {
+              "Definition": null,
+              "Type": "VRage:Keen.VRage.Game.Client.Effects.Components.CollisionEffectsComponent"
+            }
+          }
+        ],
+        "Removed": []
+      },
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "ThrowableFlightEffectsComponent",
+            "$Value": "13a963de-1f0f-4461-9c22-eeca79bbfcc0"
+          },
+          {
+            "$Key": "SpatialAudioComponent",
+            "$Value": "c7fef049-9925-4d87-aa1c-83d4ac575b35"
+          },
+          {
+            "$Key": "CollisionEffectsComponent",
+            "$Value": "d0fc2861-f816-4804-9f9a-106865613bca"
+          }
+        ]
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

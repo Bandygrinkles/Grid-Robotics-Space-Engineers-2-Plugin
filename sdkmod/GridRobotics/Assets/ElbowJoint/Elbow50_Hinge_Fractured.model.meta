@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "48e31191-c705-714c-3859-e40c6b882054",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "+ev2MzcQBs39NI9Tkel1MA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "QELaZBE6MVaTgb2UUqF3+g==",
+            "FileName": "Elbow50_Hinge_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "3d966be4-4bf0-2b5f-fea8-5533a177d331",
+            "Hash": "1+w/GvVkdCCduKP1ljRJ8Q=="
+          },
+          {
+            "Guid": "5c99a2fa-fa19-ac13-8fb0-2d612002c9ac",
+            "Hash": "4UW25B9XePQ9KlvAFdU5sQ=="
+          },
+          {
+            "Guid": "7a23a1ec-8e55-89ba-cbc9-071edc4b7e60",
+            "Hash": "+caJAlvKA0oiceHH8x1mvQ=="
+          },
+          {
+            "Guid": "f2caf798-524c-fc9b-b508-c762ce5f5959",
+            "Hash": "++yCW/Jfx3ZE080/uNS8jQ=="
+          }
+        ],
+        "AssetHash": "+ev2MzcQBs39NI9Tkel1MA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

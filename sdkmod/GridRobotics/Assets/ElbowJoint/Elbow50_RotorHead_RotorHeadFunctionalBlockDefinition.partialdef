@@ -1,0 +1,25 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.305",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.305"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b736a811-fd14-42d9-9500-149e2f0cdda3",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "f640f75d-a0ae-87f7-a8fc-dc7ab4f97047",
+      "UIData": {
+        "Name": "Elbow Rotor Head",
+        "Icon": "{G}8320affc-500f-6b55-4785-dd9005b3c7da"
+      },
+      "BlockKind": "d18aee41-3608-7992-2d50-4c65b7d75e43",
+      "MountPointGeneratorSettings": {
+        "Directions": "Up"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.FunctionalBlockDefinition",
+    "PriorityOverride": false
+  }
+}

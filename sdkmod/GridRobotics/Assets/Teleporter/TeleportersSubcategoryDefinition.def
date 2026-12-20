@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.SubcategoryDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "9bead472-d520-7384-0f4c-88ca5a6bdc09",
+    "Name": "Teleporters",
+    "Tooltip": "Teleporter blocks",
+    "Order": 0,
+    "Categories": [
+      {
+        "Key": "44613788-883f-47d9-3f38-f8e2e032d223",
+        "Value": "b544c2c1-2a3b-41fb-85eb-ac95b38df8a2"
+      }
+    ]
+  }
+}

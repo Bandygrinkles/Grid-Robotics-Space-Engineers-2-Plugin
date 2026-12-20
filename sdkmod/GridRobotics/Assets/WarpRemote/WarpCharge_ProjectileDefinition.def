@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3110",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3110"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.GameSystems.ProjectileSystems.HitscanProjectileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7c1e3a91-74de-0af3-156b-68d5e98a6e98",
+    "AmmoIcon": "{G}41bd3d9e-f614-4bc5-9a42-f239c45032a3",
+    "AmmoHighlightIcon": "{G}2ae6b95c-8ddc-4738-a4dd-2921d3ce3daa",
+    "Range": 0.05,
+    "DamageTypeToDamage": {},
+    "MaximumVoxelHardnessAffected": 0,
+    "Integrity": 0,
+    "DefaultDecal": null,
+    "DeformationCoefficient": 0,
+    "AreaEffectsRadius": 0,
+    "Visuals": null,
+    "GunshotStimulusIntensityMultiplier": 0,
+    "GunshotStimulusRadiusMultiplier": 0,
+    "ImpactStimulusIntensityMultiplier": 0,
+    "ImpactStimulusRadiusMultiplier": 0,
+    "Impulse": 0
+  }
+}

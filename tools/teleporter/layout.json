@@ -1,0 +1,260 @@
+{
+ "half": 1.25,
+ "window": 0.8,
+ "floor": -0.35,
+ "glass": 1.193,
+ "light": [
+  0,
+  0,
+  0.275
+ ],
+ "flare": [
+  0,
+  0,
+  0.275
+ ],
+ "intact_group": "Fracture_07",
+ "pieces": [
+  "Fracture_01",
+  "Fracture_02",
+  "Fracture_03",
+  "Fracture_04",
+  "Fracture_05",
+  "Fracture_06"
+ ],
+ "critical": [
+  "Fracture_01",
+  "Fracture_06"
+ ],
+ "parts": {
+  "base": [
+   "Fracture_07-BraidedSteel",
+   "Fracture_07-Chrome",
+   "Fracture_07-Copper",
+   "Fracture_07-EmissiveColorable",
+   "Fracture_07-LightArmor",
+   "Fracture_07-PaintedMetalColorable",
+   "Fracture_07-PaintedMetalDarker",
+   "Fracture_07-Rubber",
+   "Fracture_07-WindowGlass"
+  ],
+  "fractured": [
+   "Fracture_01-FracturedMaterial01",
+   "Fracture_01-LightArmor",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_02-FracturedMaterial01",
+   "Fracture_02-LightArmor",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_03-FracturedMaterial01",
+   "Fracture_03-LightArmor",
+   "Fracture_03-PaintedMetalDarker",
+   "Fracture_04-FracturedMaterial01",
+   "Fracture_04-LightArmor",
+   "Fracture_04-PaintedMetalDarker",
+   "Fracture_05-FracturedMaterial01",
+   "Fracture_05-LightArmor",
+   "Fracture_05-PaintedMetalDarker",
+   "Fracture_06-BraidedSteel",
+   "Fracture_06-Chrome",
+   "Fracture_06-Copper",
+   "Fracture_06-EmissiveColorable",
+   "Fracture_06-PaintedMetalColorable",
+   "Fracture_06-PaintedMetalDarker",
+   "Fracture_06-Rubber",
+   "Fracture_06-WindowGlass"
+  ],
+  "deformed": [
+   "Fracture_01-FracturedMaterial01",
+   "Fracture_01-LightArmor",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_02-FracturedMaterial01",
+   "Fracture_02-LightArmor",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_03-FracturedMaterial01",
+   "Fracture_03-LightArmor",
+   "Fracture_03-PaintedMetalDarker",
+   "Fracture_04-FracturedMaterial01",
+   "Fracture_04-LightArmor",
+   "Fracture_04-PaintedMetalDarker",
+   "Fracture_05-FracturedMaterial01",
+   "Fracture_05-LightArmor",
+   "Fracture_05-PaintedMetalDarker",
+   "Fracture_06-BraidedSteel",
+   "Fracture_06-Chrome",
+   "Fracture_06-Copper",
+   "Fracture_06-EmissiveColorable",
+   "Fracture_06-PaintedMetalColorable",
+   "Fracture_06-PaintedMetalDarker",
+   "Fracture_06-Rubber",
+   "Fracture_06-WindowGlass"
+  ]
+ },
+ "materials": {
+  "base": {
+   "0": [
+    "BraidedSteel",
+    "Chrome",
+    "Copper",
+    "EmissiveColorable",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Rubber",
+    "WindowGlass"
+   ],
+   "1": [
+    "BraidedSteel",
+    "Chrome",
+    "Copper",
+    "EmissiveColorable",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Rubber",
+    "WindowGlass"
+   ],
+   "2": [
+    "BraidedSteel",
+    "Chrome",
+    "EmissiveColorable",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Rubber",
+    "WindowGlass"
+   ],
+   "3": [
+    "Chrome",
+    "EmissiveColorable",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "WindowGlass"
+   ],
+   "4": [
+    "LightArmor"
+   ]
+  },
+  "fractured": {
+   "0": [
+    "BraidedSteel",
+    "Chrome",
+    "Copper",
+    "EmissiveColorable",
+    "FracturedMaterial01",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Rubber",
+    "WindowGlass"
+   ],
+   "1": [
+    "BraidedSteel",
+    "Chrome",
+    "Copper",
+    "EmissiveColorable",
+    "FracturedMaterial01",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Rubber",
+    "WindowGlass"
+   ],
+   "2": [
+    "BraidedSteel",
+    "Chrome",
+    "EmissiveColorable",
+    "FracturedMaterial01",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Rubber",
+    "WindowGlass"
+   ],
+   "3": [
+    "Chrome",
+    "EmissiveColorable",
+    "FracturedMaterial01",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "WindowGlass"
+   ],
+   "4": [
+    "LightArmor"
+   ]
+  },
+  "deformed": {
+   "0": [
+    "BraidedSteel",
+    "Chrome",
+    "Copper",
+    "EmissiveColorable",
+    "FracturedMaterial01",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Rubber",
+    "WindowGlass"
+   ],
+   "1": [
+    "BraidedSteel",
+    "Chrome",
+    "Copper",
+    "EmissiveColorable",
+    "FracturedMaterial01",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Rubber",
+    "WindowGlass"
+   ],
+   "2": [
+    "BraidedSteel",
+    "Chrome",
+    "EmissiveColorable",
+    "FracturedMaterial01",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Rubber",
+    "WindowGlass"
+   ],
+   "3": [
+    "Chrome",
+    "EmissiveColorable",
+    "FracturedMaterial01",
+    "LightArmor",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "WindowGlass"
+   ],
+   "4": [
+    "LightArmor"
+   ]
+  }
+ },
+ "triangles": {
+  "base": [
+   20184,
+   6872,
+   2304,
+   216,
+   12
+  ],
+  "fractured": [
+   20304,
+   6992,
+   2424,
+   336,
+   12
+  ],
+  "deformed": [
+   20304,
+   6992,
+   2424,
+   336,
+   12
+  ]
+ }
+}

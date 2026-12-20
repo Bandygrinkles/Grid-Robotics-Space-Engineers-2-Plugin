@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "cf5c7b8a-54ee-fa26-5f58-d5cdefa70106",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "MdPI1I+17+1r9j6gnczalg=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "dqojTOyhPxVsHfolvA9DJA==",
+            "FileName": "EnergyShield_RingsOut.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "3df1cd86-84ee-c20b-aa16-347dcb21278d",
+            "Hash": "JcSyNzpLvs7jmxIn4zwCHw=="
+          },
+          {
+            "Guid": "7f7ac7f9-5e71-0c72-2c48-f62dd6c2b2c2",
+            "Hash": "WlJ8ls4Uy6lmCFbvfiYbJA=="
+          },
+          {
+            "Guid": "e67c0353-8c0e-9421-3f40-46e857f20b39",
+            "Hash": "7DZEFqND1xLx/9daOUKYog=="
+          },
+          {
+            "Guid": "e893e81b-f8f2-3c4d-d47f-57b9f6da04eb",
+            "Hash": "aOFCEE5u0N+BSfv0lF7t5w=="
+          }
+        ],
+        "AssetHash": "MdPI1I+17+1r9j6gnczalg==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

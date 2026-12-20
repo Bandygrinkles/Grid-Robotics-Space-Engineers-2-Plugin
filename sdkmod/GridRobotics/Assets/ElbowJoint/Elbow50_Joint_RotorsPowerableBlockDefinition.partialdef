@@ -1,0 +1,25 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.305",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.305"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e933f7df-6d03-4edc-b885-dde982ab80a2",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "3de57b98-65e6-db91-159e-144dac341bb3",
+      "UIData": {
+        "Name": "Elbow Joint (Spin)",
+        "Icon": "{G}cc0db819-a713-77b7-51c1-636ef3913e7b"
+      },
+      "BlockKind": "9db2df31-28df-7298-4996-de6b19d542cb",
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.39",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.39"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "f4461c8d-4615-452c-f9db-6a60cfe47ada",
+    "DisplayName": "Planet Buster Beacon",
+    "Description": "Throw it: 5 s later the Planet Buster arrives where it lies. Needs an Orbital Relay in range.",
+    "Icon": "{G}4651e735-f784-9f5f-adaf-05bcd32bee9d",
+    "MassPerUnit": 1,
+    "Flags": "Stackable",
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ShouldAutoEquip": true,
+    "ShowDiscoveryFanfare": false,
+    "ExplosiveRisk": 0
+  }
+}

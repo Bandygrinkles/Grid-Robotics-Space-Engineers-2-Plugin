@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.953",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.953"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "f3e99ef1-f2e8-a7ef-12fc-7b06a1f6b443",
+    "DisplayName": "Teleport Pad Cell",
+    "Description": "The Teleport Pad's own (made with it)",
+    "Icon": "{G}09f17cfa-122c-49bb-99ab-510cb41a14cd",
+    "MassPerUnit": 1,
+    "Flags": "Stackable",
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ExplosiveRisk": 0
+  }
+}

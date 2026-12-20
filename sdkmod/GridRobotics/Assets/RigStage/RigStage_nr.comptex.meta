@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.90",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.90"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "bee16407-8587-1b01-9f04-6a28ec88fa80",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "jvYzUAwYsIsvXPbUorFe1A=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "zBJI12okFX3y1WJqimkAYQ==",
+            "FileName": "RigStage_nr.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "430a6df3-ab3a-00e3-3511-795817f8f781",
+            "Hash": "cgH1EWRF55V6erMBaqFITA=="
+          },
+          {
+            "Guid": "91156de7-286c-4574-8b47-7ef12981f5a6",
+            "Hash": "M90rBUzk5+cF4fqX/kUqqw=="
+          },
+          {
+            "Guid": "acc28ae1-97b7-d503-d6f6-3659f0157cd2",
+            "Hash": "hAOwOOD1S24mrOzSCDBv9A=="
+          }
+        ],
+        "AssetHash": "jvYzUAwYsIsvXPbUorFe1A==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

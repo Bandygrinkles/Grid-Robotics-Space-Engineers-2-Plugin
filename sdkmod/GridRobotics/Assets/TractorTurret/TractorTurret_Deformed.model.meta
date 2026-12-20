@@ -1,0 +1,61 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "09d5e7a5-e4ca-ffad-3dc7-aeda5f38557c",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "H1wD13w/M6fpYAZkDpkwmQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "AohmOR8MSFtgX85qCbNWiQ==",
+            "FileName": "TractorTurret_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "1a7c7cb6-1dd9-4e15-a586-dd552ca60ee5",
+            "Hash": "q/7NeypxXxn06mtP/Wdn5g=="
+          },
+          {
+            "Guid": "27069809-5a88-af4b-54ca-228753ea4f65",
+            "Hash": "Y0LB93VZNxJ7B9e+/rgaPg=="
+          },
+          {
+            "Guid": "3bb5c0e5-af94-9275-34e2-0ac37f41cea3",
+            "Hash": "rxDIEPwC+FJEKsA7ZWSmkA=="
+          },
+          {
+            "Guid": "41a7ca24-1e8a-38f7-1513-3ec3e3fce5a2",
+            "Hash": "2j+rZbgdfNqIOOi/FhihNg=="
+          },
+          {
+            "Guid": "9c02e8a6-0055-5ee1-252d-acfe54dcff76",
+            "Hash": "m19EdszpWZg/npKnGqjQ+w=="
+          },
+          {
+            "Guid": "ee3b57f3-df5e-f51f-aafd-b5733c14261a",
+            "Hash": "LRNOedMrweN03YDFvA6aGw=="
+          }
+        ],
+        "AssetHash": "H1wD13w/M6fpYAZkDpkwmQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

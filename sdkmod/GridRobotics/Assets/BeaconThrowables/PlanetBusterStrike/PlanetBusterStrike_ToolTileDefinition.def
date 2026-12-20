@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.45",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.45"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.ToolTileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "1bd4ebc9-1e5f-1cc5-b99e-f27f97adde87",
+    "Name": "Planet Buster Beacon",
+    "Order": 14,
+    "Subcategories": [
+      {
+        "Key": "588791dd-9234-1b80-ceef-af1e7dba7087",
+        "Value": "2728efb4-4fc8-47f3-bf90-d371184c6d02"
+      }
+    ],
+    "Icon": "{G}4651e735-f784-9f5f-adaf-05bcd32bee9d",
+    "Description": "Throw it: 5 s later the Planet Buster arrives where it lies. Needs an Orbital Relay in range.",
+    "ToolPrefab": "0aa1bf59-5ee6-1e46-0806-755713572585"
+  }
+}

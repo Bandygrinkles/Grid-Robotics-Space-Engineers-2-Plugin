@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- A .NET startup hook for the Mod SDK's content builder (VRage.ContentPipeline.Builder.exe); see StartupHook.cs. -->
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Harmony 2.4.2 (MIT), kept in the repository (lib/) so building needs no NuGet -->
+    <Reference Include="0Harmony"><HintPath>..\..\lib\0Harmony.dll</HintPath></Reference>
+  </ItemGroup>
+
+</Project>

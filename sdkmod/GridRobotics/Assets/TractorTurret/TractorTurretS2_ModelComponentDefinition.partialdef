@@ -1,0 +1,62 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2224",
+    "Game2": "2.3.0.2224"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c790205a-333b-4c43-8663-e4dc94c15c78",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "49be08cf-9c11-8f58-e165-c610ef05b0b6",
+      "Model": "{G}bbea61a7-bce0-d668-c599-552f1c5f86a2",
+      "Dummies": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "53af49aa-5ef1-4074-b287-129bd03bb366"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": {
+              "Name": "Barrel",
+              "Transform": {
+                "Transform": {
+                  "Position": {
+                    "X": 0,
+                    "Y": 0.4,
+                    "Z": -0.1
+                  },
+                  "Orientation": {
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0,
+                    "W": 1
+                  }
+                },
+                "EulerHint": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                }
+              },
+              "Scale": {
+                "X": 1,
+                "Y": 1,
+                "Z": 1
+              },
+              "Type": "6fc9829d-3ee4-4735-b229-e00157f67a42",
+              "SupportingFracture": null,
+              "HighlightSection": null
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Game.Components.Models.ModelComponentDefinition",
+    "PriorityOverride": false
+  }
+}

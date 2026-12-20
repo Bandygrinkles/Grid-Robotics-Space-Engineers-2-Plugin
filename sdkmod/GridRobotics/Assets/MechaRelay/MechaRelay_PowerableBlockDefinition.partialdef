@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.473",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.473"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "66f5a113-471f-4b26-bd37-2340a4b712d8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "0f3bcde1-32fb-964a-8fcf-f27300e0247b",
+      "UIData": {
+        "Name": "Mecha Relay",
+        "Icon": "{G}b2dd8d18-75a7-4c01-bbd0-39f26cfa9292"
+      },
+      "PlacerDefinition": "7483076a-9d0b-443b-90a6-ac0ff5c9add9",
+      "MountPointGeneratorSettings": {
+        "Directions": "Backward"
+      },
+      "BlockKind": "2d4c552d-f134-4c74-448b-cb8f0c14d580"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

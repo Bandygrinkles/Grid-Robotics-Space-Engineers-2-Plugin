@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.2536",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.2536"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "cded990a-865a-e427-9b49-977c2cdf1b7f",
+    "SubParts": {
+      "0e0302d7-0e09-4f5b-aea0-7724715a9cab": "b8ac51f5-fc60-89b4-9c32-a347e0d56e0c",
+      "5b58e72c-4d4b-4ee7-96c8-566a3195d9d0": "cddaaf01-a517-a423-c77f-16a1de156984"
+    },
+    "MeshPartsToHideWhenActive": [
+      {
+        "Key": "e136a674-1dd7-5666-7440-3af30bca516e",
+        "Value": "Fracture_03-AtlasDecal_Parts01_subpart"
+      },
+      {
+        "Key": "bf6db075-0e62-2b00-eaeb-a3459cbc0bd5",
+        "Value": "Fracture_03-AtlasDecal_Stickers01_subpart"
+      },
+      {
+        "Key": "8ae30d41-c94e-c592-9d6e-1af55ef144f4",
+        "Value": "Fracture_03-AtlasDecal_Stickers02_subpart"
+      },
+      {
+        "Key": "b19e99bd-fd0e-0dde-e32c-579f05e9a01a",
+        "Value": "Fracture_03-AtlasDecal_Trims01_subpart"
+      },
+      {
+        "Key": "015a1127-f387-7f90-8d67-012daf4b4444",
+        "Value": "Fracture_03-AtlasDecal_Trims02_subpart"
+      },
+      {
+        "Key": "9f11755c-e7ae-cf95-49f7-91f3d4568766",
+        "Value": "Fracture_03-PaintedMetalColorable_subpart"
+      },
+      {
+        "Key": "0dfa54ac-436c-e2df-b69b-fdd68da775e9",
+        "Value": "Fracture_03-PaintedMetalDarker_subpart"
+      }
+    ]
+  }
+}

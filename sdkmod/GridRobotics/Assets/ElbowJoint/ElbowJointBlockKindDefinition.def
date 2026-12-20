@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "9db2df31-28df-7298-4996-de6b19d542cb",
+    "Name": "Elbow Joint",
+    "Description": " • Rotor - spins; a hinge on top bends\n • Builds its turntable, the Elbow Hinge on it and that hinge's head (Grid Robotics' plugin adds the hinge; without it, place an Elbow Hinge on the turntable)",
+    "OrderingPriority": 1,
+    "BlockGroups": [
+      {
+        "Key": "781cf925-6132-a633-170d-89637b1d38a0",
+        "Value": "ab45067d-c328-6952-08b0-160aa05b1570"
+      }
+    ]
+  }
+}

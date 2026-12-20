@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c3b63ba6-517e-fd7a-214d-9e5700994cfe",
+    "Name": "Elbow Hinge Head",
+    "Description": " • The Elbow Hinge's head: build on its top plate (the Elbow Hinge builds it; Attach Top takes one)",
+    "OrderingPriority": 4,
+    "BlockGroups": [
+      {
+        "Key": "8ca53f4e-47ab-0045-00bd-87ee8976c7d7",
+        "Value": "ab45067d-c328-6952-08b0-160aa05b1570"
+      }
+    ]
+  }
+}

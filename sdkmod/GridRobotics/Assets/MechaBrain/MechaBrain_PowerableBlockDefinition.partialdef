@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1915",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1915"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e14e3f8b-652a-4831-a811-0f23751fd30d",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "22d91fae-992d-26e5-2ecf-e83209b4306a",
+      "UIData": {
+        "Name": "Mecha Brain",
+        "Icon": "{G}7b5b3380-ca7a-dcc1-870d-06e5735d7451"
+      },
+      "BlockKind": "542e7dd1-497b-c286-5c7a-46a25e77a6fa",
+      "ConsumedResource": {
+        "Amount": 0
+      },
+      "Recipe": "ac55ecd9-139a-e230-109f-5e481e1fc1f3"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

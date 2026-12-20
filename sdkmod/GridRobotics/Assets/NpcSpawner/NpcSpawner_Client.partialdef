@@ -1,0 +1,51 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.467",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.467"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "667eb18b-240f-4db0-a8ae-fb5809e1009c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "3c586e5a-69ea-3650-e711-aa6a7115d776",
+      "_entity": {
+        "Definition": "685ed4e6-aff2-3e23-72c4-90e00a3a45e6",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+            "72e2ef60-d699-48a2-9959-4e246eecdacc",
+            "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+            "1edd7671-a8ed-44f2-aea5-9acd05f2d0aa",
+            "f4c12576-79d5-4f98-9f19-a341598d64c8"
+          ],
+          "Changed": [
+            {
+              "Kind": "Insert",
+              "Index": 8,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Toolbar.TimerBlockObjectBuilder",
+                "Running": false,
+                "TriggerNow": false,
+                "TimeLeft": 10000000,
+                "Duration": 10000000
+              }
+            }
+          ],
+          "Removed": [
+            "e4a8653e-5c9d-4318-acd2-50feb81bbf29"
+          ]
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

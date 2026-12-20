@@ -1,0 +1,28 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2097",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2097"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "6259b0bf-4e5f-4394-834f-80f43f128fe7",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c118e006-ff50-2ed1-cfee-a654c998e779",
+      "TopPrefab": "872a661e-6eea-aeb0-fce7-5c202dddd580",
+      "Limits": {
+        "X": -90.0,
+        "Y": 90.0
+      },
+      "VelocityMin": -6.28319,
+      "VelocityMax": 6.28319,
+      "VerticalOffsetMax": 0,
+      "AllowedTopTypes": [
+        "d4be5f4f-eebb-1b38-554c-eb5566b39efe"
+      ]
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.MechanicalBlocks.HingeDefinition",
+    "PriorityOverride": false
+  }
+}

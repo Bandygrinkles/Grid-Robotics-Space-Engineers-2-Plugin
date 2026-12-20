@@ -1,0 +1,97 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.51",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.51"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "EmissiveColorable",
+        "MaterialReference": "5ca7a862-77ab-45eb-982c-16c384abe801"
+      },
+      {
+        "MaterialName": "FlashGrenade",
+        "MaterialReference": "aaa721c2-9f1c-4f18-5670-6dc722596f6a"
+      },
+      {
+        "MaterialName": "FlashGrenade_LOD1",
+        "MaterialReference": "ff26840e-8e03-3d6f-a8cf-e036de821eb8"
+      },
+      {
+        "MaterialName": "FlashGrenade_LastLOD",
+        "MaterialReference": "ce5477f3-bc06-2271-b5d9-b0d2c052e09b"
+      }
+    ],
+    "MaterialStateOverrides": [],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}1431d791-c9aa-7bd5-d49a-6a1aaa757fe9",
+        "UsedMaterials": [
+          "EmissiveColorable",
+          "FlashGrenade"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 2
+        }
+      },
+      {
+        "AssetReference": "{G}6f62911e-2993-f5cd-6f5c-e8b2d15dd9a0",
+        "UsedMaterials": [
+          "EmissiveColorable",
+          "FlashGrenade_LOD1"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}c4348185-a6ac-86e5-0042-0e2ae5de3fd5",
+        "UsedMaterials": [
+          "FlashGrenade_LastLOD"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}c8bbb148-9484-575a-6441-1031103766f8",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": true
+    }
+  }
+}

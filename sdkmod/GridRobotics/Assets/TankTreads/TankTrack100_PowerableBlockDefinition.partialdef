@@ -1,0 +1,29 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.113",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.113"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "4362c7df-30b5-45d4-9212-1fe4a5ea6940",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "15222df1-356d-6b2c-760c-9bf3b89ade43",
+      "UIData": {
+        "Name": "Tank Track",
+        "Icon": "{G}0788d5da-65a6-5395-d048-54918f4dde53"
+      },
+      "PlacerDefinition": "d4552623-8fc9-4d89-9d35-27773e28eb93",
+      "DisplaySizeOverride": 1.0,
+      "BlockKind": "3b96a429-ebe8-89c6-45d3-54758279edc9",
+      "PCU": 700,
+      "MountPointGeneratorSettings": {
+        "Directions": "Forward, Backward, Right, Up"
+      },
+      "Fragility": "d752f30c-77b5-28c9-32c3-15977dba6ccc"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1915",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1915"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e14e3f8b-652a-4831-a811-0f23751fd30d",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "1c705c30-3315-b250-88d3-7b21cbbfaffc",
+      "UIData": {
+        "Name": "Remote Control",
+        "Icon": "{G}14a8ab84-3565-0ed4-1109-bc5e2b04539b"
+      },
+      "BlockKind": "cd69be85-8c62-3186-7338-0d24e8d54237",
+      "ConsumedResource": {
+        "Amount": 0
+      },
+      "Recipe": "baa55063-52e2-c401-dfd0-9f0555f61367"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

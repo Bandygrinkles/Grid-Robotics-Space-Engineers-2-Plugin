@@ -1,0 +1,74 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.296",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.296"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "bca03b07-4a68-4e16-a1fd-1e517e4993aa",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "32b5e218-d9e8-1e00-56e4-73b0e5ad2b4d",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "NO_TERMINAL_FUNCTIONAL",
+            "$Value": "91e12dcf-837b-4bec-8269-cf48c52a1e1f"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "4c7a5e12-ff2f-4dc1-be4b-2a103a951fcd",
+          "82387aa9-8ce8-40da-a2be-2f5230bb007a",
+          "91e12dcf-837b-4bec-8269-cf48c52a1e1f",
+          "60e7c36a-2b7a-4a26-bf52-3bf6a5278d7e",
+          "6efd460b-fcaa-4b63-88ea-81c589123e29",
+          "516b2cbb-9e59-4d50-bb43-40138d01727f"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "5e08aa11-0a9a-77be-3b69-70b96e30ed61"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "f5b617af-425c-19f4-4e29-359d9e910919"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 7,
+            "Value": {
+              "Definition": "06ae8cec-cb9d-84e5-3a2f-2f43d0d4ff54"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 9,
+            "Value": {
+              "Definition": "6877f1bc-a7ce-5920-4f1d-5752d3e4f4ee"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

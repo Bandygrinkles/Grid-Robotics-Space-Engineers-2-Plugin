@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "bd2f14f4-5150-3d87-232d-fad2f81f0312",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "8MYOrnis8CUSPkN/4kyabw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "YeIIY235077/eU7jW/sTrQ==",
+            "FileName": "GravityWaveGun_Glow_PaleMagenta.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "05d73b04-ba00-4beb-d5ab-9a0eea4c065b",
+            "Hash": "vyz5ecycikWJ+kWTb2OpQA=="
+          },
+          {
+            "Guid": "72f4aa44-b55c-ed96-eba3-0d90a62fcb80",
+            "Hash": "VzNkH3yvmhIdN2NSNtvQ2g=="
+          },
+          {
+            "Guid": "9862a13e-4af2-7042-1275-ca5741f0c5e4",
+            "Hash": "+uXQeIpl6l5+CqiVsW5hBg=="
+          }
+        ],
+        "AssetHash": "8MYOrnis8CUSPkN/4kyabw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

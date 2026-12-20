@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.953",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.953"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.ToolTileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "5adfe1d3-c5cf-07f3-66e1-40f04e5882bf",
+    "Name": "Mech Command Pad",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "1b6b8524-89b5-5c4f-4054-ea9472d4175b",
+        "Value": "2728efb4-4fc8-47f3-bf90-d371184c6d02"
+      }
+    ],
+    "ToolPrefab": "d820f8c1-6f9d-780b-6904-f3224be95960",
+    "Icon": "{G}076f56be-c9ea-4b9b-3f49-fd7c67e8aedf",
+    "Description": "Hold Alt: the cursor, for its screen's menu (the orders). Left click: pick the mech you look at (or all yours within 100 m), left click again: give it the order. Right click: the next order."
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "BraidedSteel",
+        "MaterialReference": "98b87954-45fb-4e50-8073-73bb126eb159"
+      },
+      {
+        "MaterialName": "Chrome",
+        "MaterialReference": "4418666d-ba5b-481c-b9a3-e7233fc001a8"
+      },
+      {
+        "MaterialName": "Copper",
+        "MaterialReference": "87b4f3bd-8eb2-4a46-bf00-4662bed27260"
+      },
+      {
+        "MaterialName": "EmissiveColorable",
+        "MaterialReference": "bcefad69-a79d-498b-97c8-5f2c024cfc52"
+      },
+      {
+        "MaterialName": "FracturedMaterial01",
+        "MaterialReference": "0f2772fd-72d6-4ee9-9211-38d1781ba8b9"
+      },
+      {
+        "MaterialName": "LightArmor",
+        "MaterialReference": "16310c9c-ca62-4375-bc14-0c6030ded750"
+      },
+      {
+        "MaterialName": "PaintedMetalColorable",
+        "MaterialReference": "d8847d2a-cbb3-4982-9036-ee7785cce3c1"
+      },
+      {
+        "MaterialName": "PaintedMetalDarker",
+        "MaterialReference": "ea15e749-58ce-4ca8-95e2-307af0bd273d"
+      },
+      {
+        "MaterialName": "Rubber",
+        "MaterialReference": "ea603341-6e46-42f7-afae-ce60b8848ec5"
+      },
+      {
+        "MaterialName": "WindowGlass",
+        "MaterialReference": "8badb36c-3551-4f48-b1c1-b86c34bed900"
+      }
+    ],
+    "MaterialStateOverrides": [
+      {
+        "StateFrom": "28b46a4e-18ee-459f-a3b1-f268e7a20801",
+        "StateTo": "cdfbb474-8da5-479b-b3a6-4d81adf4de4f"
+      },
+      {
+        "StateFrom": "f97448f5-2971-4147-985d-2e9cfccfde98",
+        "StateTo": "be357bc7-a106-42b6-98e2-e52942c971bd"
+      },
+      {
+        "StateFrom": "7436e9f2-f45d-4dac-9360-da3a5e87698b",
+        "StateTo": "f5039572-700d-4aa4-9330-a50fe5edf1a6"
+      },
+      {
+        "StateFrom": "c5d29980-6370-47e9-ab08-e621395292b9",
+        "StateTo": "da213fdf-5073-4e15-9b0d-8ba4a2e0dc95"
+      }
+    ],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}33b416b4-d6af-eaa8-eb74-f5b2dbff75ca",
+        "UsedMaterials": [
+          "BraidedSteel",
+          "Chrome",
+          "Copper",
+          "EmissiveColorable",
+          "FracturedMaterial01",
+          "LightArmor",
+          "PaintedMetalColorable",
+          "PaintedMetalDarker",
+          "Rubber",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0.125,
+            "Y": 0.125,
+            "Z": 0.125
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}099ba9fd-48b8-67b5-d878-97e6771b1a94",
+        "UsedMaterials": [
+          "BraidedSteel",
+          "Chrome",
+          "Copper",
+          "EmissiveColorable",
+          "FracturedMaterial01",
+          "LightArmor",
+          "PaintedMetalColorable",
+          "PaintedMetalDarker",
+          "Rubber",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}a6f67d61-3e7d-f455-452c-b1e9745de0c3",
+        "UsedMaterials": [
+          "BraidedSteel",
+          "Chrome",
+          "EmissiveColorable",
+          "FracturedMaterial01",
+          "LightArmor",
+          "PaintedMetalColorable",
+          "PaintedMetalDarker",
+          "Rubber",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}13494d8a-8e0d-e04c-bbf5-0e55f51d9412",
+        "UsedMaterials": [
+          "Chrome",
+          "EmissiveColorable",
+          "FracturedMaterial01",
+          "LightArmor",
+          "PaintedMetalColorable",
+          "PaintedMetalDarker",
+          "WindowGlass"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}ccbdc463-e943-87a0-92cd-b96492ad1ea8",
+        "UsedMaterials": [
+          "LightArmor"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}b13087db-7418-4602-7877-e67d2da0192a",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": true
+    }
+  }
+}

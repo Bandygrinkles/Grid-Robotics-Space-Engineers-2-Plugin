@@ -1,0 +1,85 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1847",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1847"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "35a3049a-a1db-49ec-a252-d2f63e7d6f6b",
+    "PartialDefinitionKind": "Override",
+    "Manipulator": {
+      "MaterialEffectList": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": {
+              "MaterialA": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972",
+              "MaterialB": "a6ec4448-db7e-4446-8a28-7ace385919bd"
+            },
+            "$Value": "da183277-8026-475f-3ba1-83519c11ec69"
+          },
+          {
+            "$Key": {
+              "MaterialA": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972",
+              "MaterialB": "44ac27b1-7c39-4a2b-bc71-6a31b80db2c1"
+            },
+            "$Value": "da183277-8026-475f-3ba1-83519c11ec69"
+          },
+          {
+            "$Key": {
+              "MaterialA": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972",
+              "MaterialB": "39c1cfce-31fa-4503-b99a-50511d73ab64"
+            },
+            "$Value": "da183277-8026-475f-3ba1-83519c11ec69"
+          },
+          {
+            "$Key": {
+              "MaterialA": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972",
+              "MaterialB": "d14e99db-54fc-411a-91f9-3d3db7212c76"
+            },
+            "$Value": "da183277-8026-475f-3ba1-83519c11ec69"
+          },
+          {
+            "$Key": {
+              "MaterialA": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972",
+              "MaterialB": "2a32e418-fe92-43bd-9379-15e346f2d49d"
+            },
+            "$Value": "da183277-8026-475f-3ba1-83519c11ec69"
+          },
+          {
+            "$Key": {
+              "MaterialA": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972",
+              "MaterialB": "e2431cdd-c4d1-4455-a303-06fde11a922c"
+            },
+            "$Value": "da183277-8026-475f-3ba1-83519c11ec69"
+          },
+          {
+            "$Key": {
+              "MaterialA": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972",
+              "MaterialB": "56dd2b0b-15d2-479f-a33e-f49129afe00a"
+            },
+            "$Value": "da183277-8026-475f-3ba1-83519c11ec69"
+          },
+          {
+            "$Key": {
+              "MaterialA": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972",
+              "MaterialB": "b0daa08e-c571-4d3f-bdc6-7b25dcc5baea"
+            },
+            "$Value": "da183277-8026-475f-3ba1-83519c11ec69"
+          },
+          {
+            "$Key": {
+              "MaterialA": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972",
+              "MaterialB": "8c7d7370-42d7-0be3-aadd-cc9c9dd82972"
+            },
+            "$Value": "da183277-8026-475f-3ba1-83519c11ec69"
+          }
+        ]
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.GameSystems.Explosions.ExplosionEffectsConfiguration",
+    "PriorityOverride": false
+  }
+}

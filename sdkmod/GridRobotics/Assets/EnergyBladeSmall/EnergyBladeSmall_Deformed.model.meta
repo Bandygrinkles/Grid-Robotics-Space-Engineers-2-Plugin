@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "8748fc92-7ab9-c4fe-6bfa-f1a0c20bb64e",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "pnCic6wLfYf9Z/P+rJxPIQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "HuppMiT8GSME+8Ivt3534w==",
+            "FileName": "EnergyBladeSmall_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "00b7166a-0122-8ec5-9b83-7cafec3edfc6",
+            "Hash": "nIdfC2abwk8BSyOAsGktvA=="
+          },
+          {
+            "Guid": "4b037b56-23c9-d5dd-f98e-c77fc3de079d",
+            "Hash": "uI5kWcnLcBN7pMRBZnlLGA=="
+          },
+          {
+            "Guid": "a709fbe2-ce91-9d3b-9387-c44a3376569b",
+            "Hash": "vj9FvGH6nj+hJ19mEFfNmg=="
+          },
+          {
+            "Guid": "d4954f77-be90-746d-1b26-ae86bd67423a",
+            "Hash": "mnCnew1bxRi7oMzWBSfSzQ=="
+          },
+          {
+            "Guid": "d78fd6a6-e6be-3ca8-df4c-9959bb30f347",
+            "Hash": "M2F6OAt/KK8KxulQ3w8kWg=="
+          }
+        ],
+        "AssetHash": "pnCic6wLfYf9Z/P+rJxPIQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

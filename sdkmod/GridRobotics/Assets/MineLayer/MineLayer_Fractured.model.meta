@@ -1,0 +1,61 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "5bdb80a5-c0fd-c436-0fa5-f63d33dd556c",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "5c6l9Y8qNOmDgV19Y8ZEwQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "IaLuhz6s4zmZcfWCHT5Qgw==",
+            "FileName": "MineLayer_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "3ade117c-e941-4c04-e697-ea986943c933",
+            "Hash": "QrLVTKA2VKcS4InEvnVeiw=="
+          },
+          {
+            "Guid": "63d03ae2-06a2-1e25-da4f-73adb080c340",
+            "Hash": "49VH1FivjbVlRXbtoVPBFw=="
+          },
+          {
+            "Guid": "a9b1a74b-5b81-c75b-73d3-6dde9e98bf8a",
+            "Hash": "Zzv6q6fqk2bdy/EVDqdygA=="
+          },
+          {
+            "Guid": "ac3227fd-1025-9f04-6ddd-0b6accd22048",
+            "Hash": "rIYCUH8XfGGFonBLo8jQtg=="
+          },
+          {
+            "Guid": "d08ce27e-5171-dea1-449d-4bd195229877",
+            "Hash": "v1ygXPn5pAQdJR9Wx04pNg=="
+          },
+          {
+            "Guid": "d9be320e-e0d3-47b8-0c54-07639dda15e9",
+            "Hash": "BVxoKc06JAELgyMLQFBxQA=="
+          }
+        ],
+        "AssetHash": "5c6l9Y8qNOmDgV19Y8ZEwQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

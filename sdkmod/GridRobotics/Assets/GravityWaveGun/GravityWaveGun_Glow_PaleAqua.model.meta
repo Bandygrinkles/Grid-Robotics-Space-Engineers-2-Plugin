@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "621c3e96-e92a-3ad7-482e-afc4d4e7ba4a",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "uxA/HJwpns+g2llwup7quA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "rXDgawsl2EedllxcDjXNIw==",
+            "FileName": "GravityWaveGun_Glow_PaleAqua.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "05d73b04-ba00-4beb-d5ab-9a0eea4c065b",
+            "Hash": "vyz5ecycikWJ+kWTb2OpQA=="
+          },
+          {
+            "Guid": "72f4aa44-b55c-ed96-eba3-0d90a62fcb80",
+            "Hash": "VzNkH3yvmhIdN2NSNtvQ2g=="
+          },
+          {
+            "Guid": "9862a13e-4af2-7042-1275-ca5741f0c5e4",
+            "Hash": "+uXQeIpl6l5+CqiVsW5hBg=="
+          }
+        ],
+        "AssetHash": "uxA/HJwpns+g2llwup7quA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

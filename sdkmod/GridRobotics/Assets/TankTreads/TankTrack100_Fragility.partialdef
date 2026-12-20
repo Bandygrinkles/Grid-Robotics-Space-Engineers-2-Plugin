@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2324",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2324"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "ad32019f-0f1e-4b1c-828d-279243fe3b57",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "d752f30c-77b5-28c9-32c3-15977dba6ccc",
+      "MaxHPMassMultiplier": 16
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.CubeBlockFragilityDefinition",
+    "PriorityOverride": false
+  }
+}

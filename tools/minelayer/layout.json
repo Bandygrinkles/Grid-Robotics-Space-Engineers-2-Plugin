@@ -1,0 +1,249 @@
+{
+ "half": 1.25,
+ "intact_group": "Fracture_16",
+ "pieces": [
+  "Fracture_01",
+  "Fracture_02",
+  "Fracture_03"
+ ],
+ "critical": [
+  "Fracture_01",
+  "Fracture_02",
+  "Fracture_03"
+ ],
+ "parts": {
+  "base": [
+   "Fracture_01-ConveyorsAtlas",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_16-AtlasDecal_Parts02",
+   "Fracture_16-AtlasDecal_Stickers02",
+   "Fracture_16-AtlasDecal_Trims03",
+   "Fracture_16-CameraLens",
+   "Fracture_16-Chrome",
+   "Fracture_16-PaintedMetalColorable",
+   "Fracture_16-PaintedMetalDarker"
+  ],
+  "fractured": [
+   "Fracture_01-ConveyorsAtlas",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_02-Chrome",
+   "Fracture_02-PaintedMetalColorable",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_03-AtlasDecal_Parts02",
+   "Fracture_03-AtlasDecal_Stickers02",
+   "Fracture_03-AtlasDecal_Trims03",
+   "Fracture_03-CameraLens",
+   "Fracture_03-Chrome",
+   "Fracture_03-PaintedMetalColorable",
+   "Fracture_03-PaintedMetalDarker"
+  ],
+  "deformed": [
+   "Fracture_01-ConveyorsAtlas",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_02-Chrome",
+   "Fracture_02-PaintedMetalColorable",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_03-AtlasDecal_Parts02",
+   "Fracture_03-AtlasDecal_Stickers02",
+   "Fracture_03-AtlasDecal_Trims03",
+   "Fracture_03-CameraLens",
+   "Fracture_03-Chrome",
+   "Fracture_03-PaintedMetalColorable",
+   "Fracture_03-PaintedMetalDarker"
+  ]
+ },
+ "materials": {
+  "base": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims03",
+    "CameraLens",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims03",
+    "CameraLens",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Trims03",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "3": [
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "RocketTurret250_LastLOD"
+   ],
+   "4": [
+    "RocketTurret250_LastLOD"
+   ]
+  },
+  "fractured": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims03",
+    "CameraLens",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims03",
+    "CameraLens",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Trims03",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "3": [
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "RocketTurret250_LastLOD"
+   ],
+   "4": [
+    "RocketTurret250_LastLOD"
+   ]
+  },
+  "deformed": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims03",
+    "CameraLens",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims03",
+    "CameraLens",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Trims03",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "3": [
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "RocketTurret250_LastLOD"
+   ],
+   "4": [
+    "RocketTurret250_LastLOD"
+   ]
+  }
+ },
+ "triangles": {
+  "base": [
+   11467,
+   3098,
+   990,
+   204,
+   24
+  ],
+  "fractured": [
+   11467,
+   3098,
+   990,
+   204,
+   24
+  ],
+  "deformed": [
+   11467,
+   3098,
+   990,
+   204,
+   24
+  ]
+ },
+ "sizes": {
+  "base": [
+   2.5,
+   2.5,
+   2.4907
+  ],
+  "fractured": [
+   2.5,
+   2.5,
+   2.4907
+  ],
+  "deformed": [
+   2.5,
+   2.5,
+   2.4907
+  ]
+ },
+ "muzzles": [
+  [
+   -0.5694,
+   1.2405,
+   0.7365
+  ],
+  [
+   0.5774,
+   1.2405,
+   0.7365
+  ]
+ ],
+ "port": [
+  0,
+  0,
+  -1.2273
+ ],
+ "hatch": [
+  0,
+  -1.225,
+  -1.0699999999999998
+ ],
+ "hatch_size": [
+  1.2,
+  0.21999999999999997
+ ],
+ "head_scale": 1.9,
+ "head_at": [
+  0.0,
+  -0.23199999332427979,
+  0.7365000247955322
+ ],
+ "pods_back": -1.2048
+}

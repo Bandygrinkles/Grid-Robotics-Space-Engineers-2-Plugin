@@ -1,0 +1,45 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "955ab9ec-4ab7-7ef8-e288-bda8f988f3c7",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "6mU3455Go7l857qScxfglA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "qZmQdJIZwps2t6zjQSDEgg==",
+            "FileName": "WarpFxPlasmaFlow.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "e1091808-aaf3-4133-b506-320650a8f1cf",
+            "Hash": "HeLhmuqPzzLJvEnAkj29uw=="
+          },
+          {
+            "Guid": "f265555c-4e3a-8bc0-ee53-af7e684cbc48",
+            "Hash": "2PszcndVFES8GCtk5Opjmw=="
+          }
+        ],
+        "AssetHash": "6mU3455Go7l857qScxfglA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "sheet": "sounds",
+  "about": "Sounds the mod plays. Each row is one of Space Engineers 2's own audio events (its FMOD banks, GameData/Vanilla/Content/Audio), played through the game's audio engine, so the in-game volume options apply. The mod ships no sound files.",
+  "columns": {
+    "id": "unique id",
+    "event": "the game's audio event path (event:/...), as the game's .def files name them",
+    "volume": "0..1, on top of the game's own volume options",
+    "positional": "true: plays at a point in the world (3D); false: a UI sound"
+  },
+  "rows": [
+    { "id": "snd_orbital_ready", "event": "event:/UI/Warhead50Arm", "volume": 1.0, "positional": false },
+    { "id": "snd_strike_precision", "event": "event:/SFX/Explosions/ExplosionWarhead250", "volume": 1.0, "positional": true },
+    { "id": "snd_strike_barrage", "event": "event:/SFX/Explosions/ExplosionWarhead50", "volume": 1.0, "positional": true },
+    { "id": "snd_assembly_weld", "event": "event:/SFX/Tool/WelderTool", "volume": 1.0, "positional": true },
+    { "id": "snd_teleport_hum", "event": "event:/SFX/Ship/ShipMain", "volume": 1.0, "positional": true }
+  ]
+}

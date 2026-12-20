@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "e330e5a5-c4d9-c2da-c95e-9809678d6463",
+    "Name": "Teleporter",
+    "Description": "A 2.5 m light armor block with a window in its top over a light in a cabled housing. Its control panel sets the light's colour and brightness (as bright as a spotlight).",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "8548d997-7f48-09d7-ffa2-8e6b46cfedd6",
+        "Value": "15749c09-541a-0c81-aa44-e35ba2fafb0b"
+      }
+    ]
+  }
+}

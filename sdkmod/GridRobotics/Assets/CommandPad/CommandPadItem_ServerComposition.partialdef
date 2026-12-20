@@ -1,0 +1,37 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.931"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "40452abc-538b-45fd-a75b-012f564932e7",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "0989a68d-71c5-f4d6-aca6-3533a182cdb3",
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "7faa09a6-04a8-42ab-85f1-372e57f1bac8",
+          "91d8d732-7656-4862-9fdc-2a8f7988e922",
+          "d6e8eaa7-e500-495d-b507-9707dec46989",
+          "da3bc10e-f394-4cf7-b0b6-b45bb8526c61",
+          "8f75f9c3-b08e-40a8-8dc4-03c3d198f0dc",
+          "d234cd5c-8251-4465-8d8c-376657a838e2"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 0,
+            "Value": {
+              "Definition": "83af0cac-5bea-c8c7-af84-383606b73c9d"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

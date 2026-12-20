@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "e04e12d0-330e-a16f-1417-95cc09bc40b2",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "dmhDtUoBD9mFsIC0+vIIdQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "3V0Hl5QSS7ahAgDcdY3tcQ==",
+            "FileName": "Elbow250_RotorHead.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "379435f1-b7ef-282c-3b86-9fa95ad9d37f",
+            "Hash": "lxl9MyfuvuRRVQcDwKQabA=="
+          },
+          {
+            "Guid": "7b3115d6-6de9-2e4b-dca5-0d3e6b48f2ae",
+            "Hash": "nY1W3LhLYrj6EkbG4T42rQ=="
+          },
+          {
+            "Guid": "b98e8d51-789e-381a-fec9-a6b68bc3938e",
+            "Hash": "sUFCNfQbIVMPz/oNCbYTeQ=="
+          },
+          {
+            "Guid": "db1a3b55-1f1f-2717-d44d-99c89069f9b8",
+            "Hash": "d89P4clH36v842iz7ZiBVA=="
+          }
+        ],
+        "AssetHash": "dmhDtUoBD9mFsIC0+vIIdQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

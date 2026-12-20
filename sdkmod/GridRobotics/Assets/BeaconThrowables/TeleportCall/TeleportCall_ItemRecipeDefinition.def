@@ -1,0 +1,40 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.51",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.51"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Production.ItemConverters.ItemRecipeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "2c0733a9-af18-a198-1191-1e079579b222",
+    "DisplayNameOverride": "Teleport Beacon",
+    "DescriptionOverride": "Throw it: 5 s later the Teleport Call arrives where it lies. Needs an Orbital Relay in range.",
+    "TimeToConvert": 100000000,
+    "IconOverride": "{G}ddae42fb-1b24-28f4-fe52-dc7d7f4cacee",
+    "Inputs": [
+      {
+        "Key": "bf63e0c0-77b8-d3e4-c125-fa852b9126cc",
+        "Value": {
+          "Item": "1441250f-0df3-43ff-9224-dd3a935866a0",
+          "Amount": 1
+        }
+      },
+      {
+        "Key": "055c862c-7e23-2e3e-6c65-a3e2fc31ed04",
+        "Value": {
+          "Item": "824e331b-a798-479e-9276-5d35dc02df35",
+          "Amount": 1
+        }
+      }
+    ],
+    "Outputs": [
+      {
+        "Key": "f6879296-255e-caec-ed19-97bc573146d5",
+        "Value": {
+          "Item": "d3d56d28-99a5-93f6-fbb5-cfdbcc15df39",
+          "Amount": 1
+        }
+      }
+    ]
+  }
+}

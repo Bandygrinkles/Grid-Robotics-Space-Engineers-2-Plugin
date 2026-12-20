@@ -1,0 +1,21 @@
+{
+  "sheet": "projectiles",
+  "about": "The Gravity Waves mod's beam numbers, read by its make scripts (gwtools.projectile): tools/tractor/make_tractor_turret.py writes the Tractor Beam Turret's (tractor_beam) into its script's ids (Scripts/Simulation/TractorIds.g.cs) and its description, tools/shipgun/make_ship_gravity_gun.py the Ship Gravity Wave Gun's (ship_tractor_beam: the turret's columns) into ShipGunIds.g.cs, tools/gravity/make_gravity_gun.py the gun's fire rate (gravity_wave_gun) into its weapon. The gun's reach (40 m), pull speed and response are its script's own (Scripts/Simulation/GravityGun.cs: Range, PullSpeed, PullResponse), as is its lifting limit (Scripts/Simulation/GravityGrids.cs: 70 t in 1 g, less in more gravity, up to 2,200 t in zero g).",
+  "columns": {
+    "id": "unique id (the make scripts find a row by it)",
+    "name": "what it is",
+    "firedBy": "what fires it",
+    "roundsPerMinute": "the gun: how often it fires (each click to take hold or let go is a shot)",
+    "rangeM": "the turret: how far it reaches to take hold of a grid, m",
+    "maxMassKg": "the turret: the heaviest grid it takes, kg",
+    "pullSpeedMps": "the turret: the fastest it moves a held grid, m/s (faster than its own grid)",
+    "pullResponse": "the turret: how quickly a held grid follows its aim (per second: higher is snappier, lower is more floaty)",
+    "beamWidth": "the turret: its beam's thickness, times the gun's",
+    "verified": "how it was checked"
+  },
+  "rows": [
+    {"id": "gravity_wave_gun", "name": "Gravity Wave (the gun's)", "firedBy": "Gravity Wave Gun (Gravity Wave Ammo)", "roundsPerMinute": 120, "verified": "fired in game: each click takes hold or lets go"},
+    {"id": "tractor_beam", "name": "Gravity Wave (the Tractor Beam Turret's)", "firedBy": "Tractor Beam Turret", "rangeM": 150, "maxMassKg": 25000000.0, "pullSpeedMps": 60, "pullResponse": 2.5, "beamWidth": 1.4, "verified": "holds, tows and lets go seen in game"},
+    {"id": "ship_tractor_beam", "name": "Gravity Wave (the Ship Gravity Wave Gun's)", "firedBy": "Ship Gravity Wave Gun", "rangeM": 100, "maxMassKg": 2500000.0, "pullSpeedMps": 60, "pullResponse": 2.5, "beamWidth": 1.1, "verified": "not yet tried in game"}
+  ]
+}

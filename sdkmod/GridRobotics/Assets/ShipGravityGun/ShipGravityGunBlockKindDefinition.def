@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "80578b29-562a-9bfd-9183-155da1b5c8a8",
+    "Name": "Ship Gravity Wave Gun",
+    "Description": "Lifts up to 2,500 t within 100 m. Fire to grab the loose grid ahead, fire again to let go; the ship tows what it holds. Not stations, piloted grids or grids another beam holds.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "f5c49735-a8f7-bbb4-8ad4-0757c8233583",
+        "Value": "aea523f7-4e46-5b86-b030-0c8fc7123a93"
+      }
+    ]
+  }
+}

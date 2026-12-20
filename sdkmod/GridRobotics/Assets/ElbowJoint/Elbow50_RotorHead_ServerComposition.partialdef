@@ -1,0 +1,83 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.305",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.305"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "11ca3fd3-dd98-4a80-8fe8-8a9f0d6ebacd",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "33925d68-caa3-5e6b-9478-f577c8a21d8c",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [
+          "IBlockPhysicsColliderProvider",
+          "PhysicsColliderProvider",
+          "IMountPointModifier",
+          "IIntegrityModifier",
+          "BreakableBlockComponent"
+        ],
+        "ModifiedKeys": [
+          {
+            "$Key": "GridBlockComponent",
+            "$Value": "91e12dcf-837b-4bec-8269-cf48c52a1e1f"
+          },
+          {
+            "$Key": "MaxHealthComponent",
+            "$Value": "91e12dcf-837b-4bec-8269-cf48c52a1e1f"
+          },
+          {
+            "$Key": "IBoundsProvider",
+            "$Value": "91e12dcf-837b-4bec-8269-cf48c52a1e1f"
+          },
+          {
+            "$Key": "NO_TERMINAL_FUNCTIONAL",
+            "$Value": "91e12dcf-837b-4bec-8269-cf48c52a1e1f"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "91e12dcf-837b-4bec-8269-cf48c52a1e1f",
+          "60e7c36a-2b7a-4a26-bf52-3bf6a5278d7e",
+          "6efd460b-fcaa-4b63-88ea-81c589123e29",
+          "516b2cbb-9e59-4d50-bb43-40138d01727f"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "fd7aedb5-f61d-0d10-f83d-c1d2fa49f607"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "f640f75d-a0ae-87f7-a8fc-dc7ab4f97047"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "ead5b18a-d28b-5e07-a24c-ea62ce449403"
+            }
+          }
+        ],
+        "Removed": [
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc"
+        ]
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

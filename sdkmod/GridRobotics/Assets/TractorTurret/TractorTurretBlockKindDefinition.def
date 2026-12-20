@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "359f46c9-fbd8-8968-f1fa-9ebe4f5003ad",
+    "Name": "Tractor Beam Turret",
+    "Description": "Lifts up to 25,000 t within 150 m. Grabs loose grids only: not stations or grids joined to one, not piloted grids, not grids another beam holds.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "f6af7993-ec3f-7590-1a93-40428b97592b",
+        "Value": "e18cda2d-ffe3-aefe-e965-434a232c6b84"
+      }
+    ]
+  }
+}

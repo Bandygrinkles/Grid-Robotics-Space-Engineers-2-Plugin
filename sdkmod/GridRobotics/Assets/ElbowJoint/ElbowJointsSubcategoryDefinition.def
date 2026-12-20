@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.SubcategoryDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "d6e11993-cccb-a155-046e-7f812e36cafa",
+    "Name": "Elbow Joints",
+    "Tooltip": "Elbow Joints: a rotor and a hinge in one",
+    "Order": 0,
+    "Categories": [
+      {
+        "Key": "17d31d45-66d1-b8b1-8366-375c0fc6f324",
+        "Value": "aaae53c0-fd61-4c1b-bc68-b50b37df36f7"
+      }
+    ]
+  }
+}

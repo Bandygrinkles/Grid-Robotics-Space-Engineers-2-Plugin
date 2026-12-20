@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.772",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.772"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "fa401743-2a29-48ee-9ddc-62578ab10c66",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "4a75e50f-436b-5b78-aeb1-4852d6ac50cc",
+      "BarrelDummyType": "6fc9829d-3ee4-4735-b229-e00157f67a42"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.Tools.GunToolControllableDefinition",
+    "PriorityOverride": false
+  }
+}

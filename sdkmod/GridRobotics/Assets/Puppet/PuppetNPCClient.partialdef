@@ -1,0 +1,204 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2037",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2037"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e59aa9bd-6744-4746-bf71-7e4cdca9d1e1",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "b5a1fd74-b271-d53c-116a-fc464f13a91b",
+      "_entity": {
+        "Definition": "2d99f17a-310b-3d09-b574-a48e5ed9c541",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "2505791f-0436-51e7-5613-c8f12b639f3b",
+            "c1ec43f8-a19b-42db-d7bc-dd059e4bc83e",
+            "1f3ed746-155d-ad49-6f1e-16ae939c7836",
+            "53c38a4b-e9da-2ebc-412b-9860cdb7b6df",
+            "4b6c5eee-207b-f8c9-920a-17bb7c889947",
+            "0bb08f43-6318-3200-b973-6c6f2c2fa068",
+            "01d8c789-7a33-afa4-97a1-66489de5b0e6",
+            "c78a6e0c-6774-2b90-c0cb-c0d0d100b2b8",
+            "94be8906-54cd-1689-b694-24ceb2aada1e",
+            "036bd171-6deb-1b1d-fd56-762fc3b27dcb",
+            "4a99faed-1892-ef77-0699-55833f317f0f",
+            "0daf3159-d1fd-21d2-36ac-4068bad3dd96",
+            "06d65092-b5df-73ac-babd-b3d9b9815bad",
+            "4cb5adef-aa0e-5607-c117-0db7b3b7713f",
+            "b688d72e-ca7f-c002-293b-d3238bf7cd7f",
+            "0be91de0-0ecb-af9e-2959-4ce6c41b6e7f",
+            "9d89cd77-d844-d4b1-8e98-3196c54df31f",
+            "8b126bf8-6ddd-4933-9d33-bd2e4d9d202f",
+            "215f15e0-eae0-4948-bf4a-a267c3ae2513",
+            "187acdab-87a8-48c7-9bf1-209e224bf2b7",
+            "5a47ad72-26e4-4ee0-bbcd-8418745c15af",
+            "58e2b369-6906-4de6-8a1a-9bd2539c293b",
+            "f67a88be-0872-43bd-965d-b87948cf0529",
+            "6ad8937e-7ba1-49af-b384-08443197ee31",
+            "cd03426b-06b1-4b1d-9339-2abaeb13af76",
+            "a686475b-aeca-4e09-9730-6d9117f487f0",
+            "ff73cdaf-5f0b-4d6e-9c33-eb2f476c7286",
+            "241961b8-29df-4116-ab70-3d39ad0b2e62",
+            "fb5dc8e0-9c3e-46ec-bb51-085ec34f0199",
+            "5f685844-9721-420f-a2b4-1a9513bbc89d",
+            "cf270f5f-cd00-4c8f-9259-d377575265fc",
+            "8faeb351-f667-4e0a-8828-127db2ecb14a",
+            "0a78049d-e6b3-4842-b746-9208f56856a4",
+            "bede9564-e922-4ab9-a0ca-03c337cd14a7",
+            "7fcaa838-be6c-43c2-99d1-84b00be0a6b7",
+            "497f5fed-5b19-47d1-a649-77311cfe649f",
+            "a5dac97b-4363-45e3-9203-82828dd94bbf",
+            "cb745505-619d-4fdf-b471-d0817a2dc7a6",
+            "2a3dacb4-965f-4b30-b844-533c6c877ac4",
+            "69c3cea6-902e-4489-951b-7ba927dc028c",
+            "d1b89854-8da0-4ca9-8ebc-7bbfa0873045",
+            "af16bee2-b262-4c44-bed5-66d5e681a2e7",
+            "4ff27685-6467-4884-8441-3073c25e4f25",
+            "4cff0d66-0fc7-43fa-bb23-0d31f4ffcfc0",
+            "e47e1bd7-daa8-4ecd-881f-070ece839603",
+            "b96b0669-99c5-4e2c-b528-7ef2d9780a2d",
+            "fe61cf0c-8015-46f0-b300-40c95bd2f9a2",
+            "02297d0e-1d30-409b-9a8e-13b5fa56bcb9",
+            "8f837888-4136-467f-a3c9-2d4a27e5ceca",
+            "a51d4968-fc23-4700-8396-e017b700e3a7",
+            "9bbb09fe-a4ad-41ff-a7c7-f5afc390fc27",
+            "9f75f265-b2a6-42bb-b833-8ad2d20d2dc3",
+            "b95270e3-476c-4d59-a8cb-231825f2acaf",
+            "c4090949-a00f-4f58-8109-c5d3109ec7e1",
+            "5a0d5df6-3cba-41b5-90b9-ff79a2021d5e",
+            "c01ab5bc-3f9f-491a-9c3e-e475773732bd",
+            "02439736-a96f-4883-b144-b10aa7b93625",
+            "2dc1a65d-c2b8-4585-832c-b181d634f1fc",
+            "58922975-e744-4218-9e7c-ca8a5953fd7f",
+            "792013c0-9323-45df-811d-56810fcc7d7f",
+            "11219ca6-abf2-46bb-a68d-f3ea608f0e3d",
+            "99b36d15-8d5f-4ad6-94b3-406e148412cc",
+            "f07f2fcc-4641-4019-a218-d75397198946",
+            "1c220029-a613-4c3c-8444-5b5b814cf29b",
+            "8dafd1be-0b4c-4110-9360-8e16bb2faea0"
+          ],
+          "Changed": [
+            {
+              "Kind": "Update",
+              "Index": 3,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Characters.SkinComponentObjectBuilder",
+                "SuitColor": {
+                  "PackedValue": 4282399804
+                },
+                "SuitSecondaryColor": {
+                  "PackedValue": 4279242768
+                },
+                "SuitSkin": "a4409016-ae3c-4eed-d997-ac7b0218c833"
+              }
+            },
+            {
+              "Kind": "Update",
+              "Index": 4,
+              "Value": {
+                "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+                "Children": {
+                  "$DeltaEncoded": true,
+                  "Keys": [
+                    "ea7b834c-6d2c-46f5-94d6-c75126465470",
+                    "00ee07c9-60e9-492a-b413-731c6c38c262"
+                  ],
+                  "Changed": [
+                    {
+                      "Kind": "Update",
+                      "Index": 0,
+                      "Value": {
+                        "$ObjectId": 0,
+                        "Definition": "c020cc4c-2a82-e455-eb8d-fcc86b6762b8",
+                        "ObjectBuilders": {
+                          "$DeltaEncoded": true,
+                          "Keys": [
+                            "9ea4cc40-cc37-fae3-a091-12439b572c9e",
+                            "58166b07-9c8a-ddaf-193e-fc49f0bf67b3"
+                          ],
+                          "Changed": [
+                            {
+                              "Kind": "Update",
+                              "Index": 0,
+                              "Value": {
+                                "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+                                "Children": {
+                                  "$DeltaEncoded": true,
+                                  "Keys": [
+                                    "eca34ca6-85ea-4ca1-9029-e710d34df75b"
+                                  ],
+                                  "Changed": [
+                                    {
+                                      "Kind": "Update",
+                                      "Index": 0,
+                                      "Value": {
+                                        "$ObjectId": 1,
+                                        "Definition": "f107e8c5-1f92-4d36-b07f-3bd3508d76f4",
+                                        "ObjectBuilders": {
+                                          "$DeltaEncoded": true,
+                                          "Keys": [
+                                            "3d9e1281-8936-4379-94d7-ae2476d4807a",
+                                            "90cf659d-4939-43dc-b54f-5ef2cd4ab6dc",
+                                            "df6941d0-dcf5-4e23-b5ca-bf041a3f9151",
+                                            "3943f2c2-3185-4298-b10a-48d0a11420b3",
+                                            "85d6636c-7cde-4f09-b07e-30724fd2b1d2",
+                                            "a5e272ba-e120-40dc-9b9d-66143cc52860",
+                                            "b1f30d0c-ebe9-4c34-a844-5618cbf08219",
+                                            "cc7672e3-461c-4dcb-b7f9-ac0a3f4fb6e2"
+                                          ],
+                                          "Changed": [
+                                            {
+                                              "Kind": "Update",
+                                              "Index": 1,
+                                              "Value": {
+                                                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.LightObjectBuilder",
+                                                "LightBrightness": 0,
+                                                "LightColor": {
+                                                  "X": 0.95,
+                                                  "Y": 0.06,
+                                                  "Z": 0.04,
+                                                  "W": 1
+                                                }
+                                              }
+                                            }
+                                          ],
+                                          "Removed": []
+                                        }
+                                      }
+                                    }
+                                  ],
+                                  "Removed": []
+                                }
+                              }
+                            }
+                          ],
+                          "Removed": []
+                        }
+                      }
+                    },
+                    {
+                      "Kind": "Update",
+                      "Index": 1,
+                      "Value": {
+                        "$ObjectId": 2,
+                        "Definition": "4d64d6d4-0efb-4e78-9066-e6315deba3e6"
+                      }
+                    }
+                  ],
+                  "Removed": []
+                }
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

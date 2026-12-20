@@ -1,0 +1,467 @@
+{
+ "asset": {
+  "generator": "Grid Robotics forge_teleporter.py",
+  "version": "2.0"
+ },
+ "extensionsUsed": [
+  "MSFT_collision_primitives",
+  "MSFT_rigid_bodies"
+ ],
+ "extensions": {
+  "MSFT_collision_primitives": {
+   "colliders": [
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 0
+     }
+    },
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 1
+     }
+    },
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 2
+     }
+    },
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 3
+     }
+    },
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 4
+     }
+    },
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 5
+     }
+    }
+   ]
+  },
+  "MSFT_rigid_bodies": {
+   "physicsMaterials": [
+    {
+     "staticFriction": 0.5,
+     "dynamicFriction": 0.5,
+     "restitution": 0
+    }
+   ]
+  }
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 0,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 0,
+   "name": "Fracture_01"
+  },
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 1,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 1,
+   "name": "Fracture_02"
+  },
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 2,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 2,
+   "name": "Fracture_03"
+  },
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 3,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 3,
+   "name": "Fracture_04"
+  },
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 4,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 4,
+   "name": "Fracture_05"
+  },
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 5,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 5,
+   "name": "Fracture_06"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Fracture_01",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0
+     },
+     "indices": 1
+    }
+   ]
+  },
+  {
+   "name": "Fracture_02",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 2
+     },
+     "indices": 3
+    }
+   ]
+  },
+  {
+   "name": "Fracture_03",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4
+     },
+     "indices": 5
+    }
+   ]
+  },
+  {
+   "name": "Fracture_04",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 6
+     },
+     "indices": 7
+    }
+   ]
+  },
+  {
+   "name": "Fracture_05",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 8
+     },
+     "indices": 9
+    }
+   ]
+  },
+  {
+   "name": "Fracture_06",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 10
+     },
+     "indices": 11
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 8,
+   "type": "VEC3",
+   "min": [
+    -1.25,
+    -1.25,
+    -1.25
+   ],
+   "max": [
+    1.25,
+    -0.35,
+    1.25
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5123,
+   "count": 36,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 8,
+   "type": "VEC3",
+   "min": [
+    0.8,
+    -0.35,
+    -1.25
+   ],
+   "max": [
+    1.25,
+    1.25,
+    0.8
+   ]
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 36,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 8,
+   "type": "VEC3",
+   "min": [
+    -1.25,
+    -0.35,
+    -1.25
+   ],
+   "max": [
+    0.8,
+    1.25,
+    -0.8
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5123,
+   "count": 36,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 8,
+   "type": "VEC3",
+   "min": [
+    -1.25,
+    -0.35,
+    -0.8
+   ],
+   "max": [
+    -0.8,
+    1.25,
+    1.25
+   ]
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 36,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 8,
+   "type": "VEC3",
+   "min": [
+    -0.8,
+    -0.35,
+    0.8
+   ],
+   "max": [
+    1.25,
+    1.25,
+    1.25
+   ]
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5123,
+   "count": 36,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 8,
+   "type": "VEC3",
+   "min": [
+    -0.8,
+    -0.35,
+    -0.8
+   ],
+   "max": [
+    0.8,
+    1.25,
+    0.8
+   ]
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 36,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 96,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 72,
+   "byteOffset": 96,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 96,
+   "byteOffset": 168,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 72,
+   "byteOffset": 264,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 96,
+   "byteOffset": 336,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 72,
+   "byteOffset": 432,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 96,
+   "byteOffset": 504,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 72,
+   "byteOffset": 600,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 96,
+   "byteOffset": 672,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 72,
+   "byteOffset": 768,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 96,
+   "byteOffset": 840,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 72,
+   "byteOffset": 936,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 1008,
+   "uri": "data:application/octet-stream;base64,AACgvwAAoL8AAKA/AACgvzMzs74AAKA/AACgvwAAoL8AAKC/AACgvzMzs74AAKC/AACgPwAAoL8AAKA/AACgPzMzs74AAKA/AACgPwAAoL8AAKC/AACgPzMzs74AAKC/AAABAAIAAQADAAIABAAGAAUABQAGAAcAAAAEAAEAAQAEAAUAAgADAAYAAwAHAAYAAAACAAQAAgAGAAQAAQAFAAMAAwAFAAcAzcxMPzMzs77NzEw/zcxMPwAAoD/NzEw/zcxMPzMzs74AAKC/zcxMPwAAoD8AAKC/AACgPzMzs77NzEw/AACgPwAAoD/NzEw/AACgPzMzs74AAKC/AACgPwAAoD8AAKC/AAABAAIAAQADAAIABAAGAAUABQAGAAcAAAAEAAEAAQAEAAUAAgADAAYAAwAHAAYAAAACAAQAAgAGAAQAAQAFAAMAAwAFAAcAAACgvzMzs77NzEy/AACgvwAAoD/NzEy/AACgvzMzs74AAKC/AACgvwAAoD8AAKC/zcxMPzMzs77NzEy/zcxMPwAAoD/NzEy/zcxMPzMzs74AAKC/zcxMPwAAoD8AAKC/AAABAAIAAQADAAIABAAGAAUABQAGAAcAAAAEAAEAAQAEAAUAAgADAAYAAwAHAAYAAAACAAQAAgAGAAQAAQAFAAMAAwAFAAcAAACgvzMzs74AAKA/AACgvwAAoD8AAKA/AACgvzMzs77NzEy/AACgvwAAoD/NzEy/zcxMvzMzs74AAKA/zcxMvwAAoD8AAKA/zcxMvzMzs77NzEy/zcxMvwAAoD/NzEy/AAABAAIAAQADAAIABAAGAAUABQAGAAcAAAAEAAEAAQAEAAUAAgADAAYAAwAHAAYAAAACAAQAAgAGAAQAAQAFAAMAAwAFAAcAzcxMvzMzs74AAKA/zcxMvwAAoD8AAKA/zcxMvzMzs77NzEw/zcxMvwAAoD/NzEw/AACgPzMzs74AAKA/AACgPwAAoD8AAKA/AACgPzMzs77NzEw/AACgPwAAoD/NzEw/AAABAAIAAQADAAIABAAGAAUABQAGAAcAAAAEAAEAAQAEAAUAAgADAAYAAwAHAAYAAAACAAQAAgAGAAQAAQAFAAMAAwAFAAcAzcxMvzMzs77NzEw/zcxMvwAAoD/NzEw/zcxMvzMzs77NzEy/zcxMvwAAoD/NzEy/zcxMPzMzs77NzEw/zcxMPwAAoD/NzEw/zcxMPzMzs77NzEy/zcxMPwAAoD/NzEy/AAABAAIAAQADAAIABAAGAAUABQAGAAcAAAAEAAEAAQAEAAUAAgADAAYAAwAHAAYAAAACAAQAAgAGAAQAAQAFAAMAAwAFAAcA"
+  }
+ ]
+}

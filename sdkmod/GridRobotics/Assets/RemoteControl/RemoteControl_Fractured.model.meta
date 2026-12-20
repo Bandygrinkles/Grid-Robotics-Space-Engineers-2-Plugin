@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "6e99b310-d115-d091-369d-7f3ab84bdbe7",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "XS47jbbERTJAI/Say/VDUQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "6L1g2inBYHhEvaoXYqelnw==",
+            "FileName": "RemoteControl_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "1ce3201c-cd51-856d-5233-08281f3fab5e",
+            "Hash": "+Y93V75yrTeko6rql6FE9A=="
+          },
+          {
+            "Guid": "52e56138-9b7c-de80-a425-057f11732334",
+            "Hash": "7k6Fvs3JubnOIoIKmXCktw=="
+          },
+          {
+            "Guid": "833f4189-423c-4ff0-4693-fcbbb9223c5e",
+            "Hash": "yci0DYzd7R1BSR+vAKbATw=="
+          },
+          {
+            "Guid": "8a0394f7-ab1e-2aae-2bc5-3c0bbd9ae006",
+            "Hash": "cjAcOhuPfAYJ8dmwOQSMbQ=="
+          },
+          {
+            "Guid": "c3d7d8b4-b2f7-7875-b45d-327f92143659",
+            "Hash": "i+nYWJBvahWOqV4gd05kmw=="
+          }
+        ],
+        "AssetHash": "XS47jbbERTJAI/Say/VDUQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

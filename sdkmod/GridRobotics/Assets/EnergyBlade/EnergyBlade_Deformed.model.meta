@@ -1,0 +1,77 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "2d7bdcf2-6ff1-1c6a-dab0-15f544482095",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "3M7Oz2B9YPurPoipxnyg9A=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "KMu+Z/njuQFQyIDeVnSHoA==",
+            "FileName": "EnergyBlade_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "5d791a90-35e0-8118-383d-2b88fd33ea23",
+            "Hash": "F7C2oFRpq64yRPRfgDSrSA=="
+          },
+          {
+            "Guid": "6348eb66-ccde-e703-b52e-0d7cdb8a0405",
+            "Hash": "8SqzxS5T1u2MtTBSR949Dg=="
+          },
+          {
+            "Guid": "7cec1fb3-40fa-5f58-9ba7-620d72bba420",
+            "Hash": "kfc2f3ZtniZ4lhboiCuaYg=="
+          },
+          {
+            "Guid": "c4bbe907-e0be-b69f-bbf6-92705bc86c1e",
+            "Hash": "AXgduUHqrs1T+fV6T8oJ+w=="
+          },
+          {
+            "Guid": "dac21ce6-21df-fe40-dd76-c70a6a65001c",
+            "Hash": "UgngT2VTetMu/oH02rbAVA=="
+          },
+          {
+            "Guid": "fe3a37d7-bc26-1bfc-6888-2d7dc27123e2",
+            "Hash": "07ws8rPOMaK9lsV4yIJMWQ=="
+          }
+        ],
+        "AssetHash": "3M7Oz2B9YPurPoipxnyg9A==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

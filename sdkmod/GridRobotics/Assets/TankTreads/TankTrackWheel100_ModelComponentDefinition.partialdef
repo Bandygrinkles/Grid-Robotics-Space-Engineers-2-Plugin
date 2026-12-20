@@ -1,0 +1,82 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.112"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "9e4f17db-eea0-4d42-8b53-fc10549544db",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c452c149-10a8-cd46-9ca6-834481b9f806",
+      "Model": "{G}84759c8e-c542-1387-79e7-becdf1eca3d6",
+      "Dummies": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "851464db-4855-4cc2-8779-dc4c9e3d271c",
+          "d7a95522-d8b6-466f-937c-ab59443dd0b6"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 0,
+            "Value": {
+              "Transform": {
+                "Transform": {
+                  "Position": {
+                    "X": 0.125,
+                    "Y": 0.125,
+                    "Z": 0.125
+                  }
+                }
+              },
+              "Scale": {
+                "X": 0.125,
+                "Y": 0.125,
+                "Z": 0.125
+              }
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": {
+              "Name": "Wheel Footprint",
+              "Transform": {
+                "Transform": {
+                  "Position": {
+                    "X": 0.125,
+                    "Y": 0.125,
+                    "Z": 0.125
+                  },
+                  "Orientation": {
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0,
+                    "W": 1
+                  }
+                },
+                "EulerHint": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                }
+              },
+              "Scale": {
+                "X": 1.1,
+                "Y": 1.25,
+                "Z": 0.9
+              },
+              "Type": "6eb13cdf-a649-4720-947a-1578165a7cb3",
+              "SupportingFracture": null,
+              "HighlightSection": null
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Game.Components.Models.ModelComponentDefinition",
+    "PriorityOverride": false
+  }
+}

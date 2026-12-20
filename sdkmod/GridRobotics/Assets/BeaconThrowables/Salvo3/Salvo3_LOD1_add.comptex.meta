@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.90",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.90"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "8ad29467-00b0-27f3-8ab0-5edde4629293",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "eBHXlxisQC7+jPo3QGYjAQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "AJ6WnYaPuw9GbDLNVfh5OA==",
+            "FileName": "Salvo3_LOD1_add.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "8c61fe90-710a-499a-9b61-f275bc212f78",
+            "Hash": "m9LPdX8htcW07IMXvCHfUA=="
+          },
+          {
+            "Guid": "92de035f-1424-028f-c811-114fb31ade71",
+            "Hash": "kQA3Dlzw7s0NxwneNqR0Ww=="
+          },
+          {
+            "Guid": "aa524acf-9017-43ff-a5d8-48fcbc48cade",
+            "Hash": "E2F4WNDjGuFUSsMF7Y6tEQ=="
+          }
+        ],
+        "AssetHash": "eBHXlxisQC7+jPo3QGYjAQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

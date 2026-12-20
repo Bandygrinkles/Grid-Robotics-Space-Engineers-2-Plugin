@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "c9c18e4c-fb00-15ae-9250-ea3ff84a8f98",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "WFRyQ7wxgAKCfM/sEUmiUg=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "4LZ2afXU90GgnBxQ2Eu96A==",
+            "FileName": "Elbow50_RotorHead_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "524dded3-f67a-d6c6-25cc-e350b0b7aec0",
+            "Hash": "NP9hxxkZZHkfRvKBgnJs0Q=="
+          },
+          {
+            "Guid": "6b97ddc7-3729-eb94-53ba-36c3aab228e2",
+            "Hash": "kG9aGHLZzQSHP/fp5d2G0Q=="
+          },
+          {
+            "Guid": "a43113cd-3ccf-073b-6a36-cffe61df9106",
+            "Hash": "f/2h80wJ6u7H37HDf58dMQ=="
+          },
+          {
+            "Guid": "f95daf09-3bd7-aea1-40fb-114cf6079697",
+            "Hash": "3TLa+W/f2mqfh2sf04rnDw=="
+          }
+        ],
+        "AssetHash": "WFRyQ7wxgAKCfM/sEUmiUg==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

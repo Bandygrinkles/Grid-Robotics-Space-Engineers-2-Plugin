@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "2512c6b8-7077-fcaf-91d5-2d60bad0de0e",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "mgeceD6YEd4ISJkvyaaypQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "o4w21BIyvlFTC+UbxvE30A==",
+            "FileName": "CommandPad.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "010378ce-d59a-0cca-edb5-3b927d742f01",
+            "Hash": "YhzllbrMMisshupbAz6tnQ=="
+          },
+          {
+            "Guid": "72d3df4f-ca4a-e219-9464-889875172c17",
+            "Hash": "dx+AZSLc07gpDa7I3ktwfA=="
+          },
+          {
+            "Guid": "994fc035-938b-0c15-747c-9f63db2fcc39",
+            "Hash": "T3I1d4wlcPu3F6bNUro4gw=="
+          },
+          {
+            "Guid": "ca88913f-6aac-3bfe-f15c-5d12616c9fe3",
+            "Hash": "IeGrsUukfJMwkJQPZ/4ggw=="
+          }
+        ],
+        "AssetHash": "mgeceD6YEd4ISJkvyaaypQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

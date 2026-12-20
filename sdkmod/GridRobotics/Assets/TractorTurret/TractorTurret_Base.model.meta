@@ -1,0 +1,92 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "d501718e-95e2-353d-fd95-d17686d6bce2",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": false,
+            "UnlockAllLODTriangleLimits": false,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "s4d8v1fs9XI6rHZ4SYflfA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "Zl5N0TI9eVq8puxuOmPkVw==",
+            "FileName": "TractorTurret_Base.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model exceeded material limit(10>=8).",
+            "Description": "Model of size 1.5300002m has too many materials, lod 0 has 10 materials, but should not exceed 8.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(10>=8).",
+            "Description": "Model of size 1.5300002m has too many mesh parts, lod 0 has 10 mesh parts, but should not exceed 8. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "043b55c5-9dcf-34c8-e1bc-492f5c36bc41",
+            "Hash": "UexHH6sZYfmR5RNe0qYOOQ=="
+          },
+          {
+            "Guid": "224e3cf8-243e-8125-3e1a-b2b4ac74960d",
+            "Hash": "xapuDEXDIgTAC5Oz/M+mgQ=="
+          },
+          {
+            "Guid": "7152fd7e-75c1-ee6a-f224-ec3f5c115e37",
+            "Hash": "uocEKcovX5ovG5rKabgOzw=="
+          },
+          {
+            "Guid": "720f0158-9285-8f68-0d29-cd6dfc092647",
+            "Hash": "SSK7z6GN0rloB2MXDAoGXA=="
+          },
+          {
+            "Guid": "72cde22a-bad2-8533-c9bc-43b856e98fd2",
+            "Hash": "zCLZFr++QwZe131I4uVsmw=="
+          },
+          {
+            "Guid": "9f6461f3-290f-f1aa-1c22-acaceefccc38",
+            "Hash": "jJNFTMu6I2tvt6VgjIzcYw=="
+          }
+        ],
+        "AssetHash": "s4d8v1fs9XI6rHZ4SYflfA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

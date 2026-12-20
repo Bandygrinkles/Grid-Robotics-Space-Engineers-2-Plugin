@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.45",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.45"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.ToolTileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "3fe447af-c747-b03a-4f7c-1a3db96c0ea9",
+    "Name": "Salvo Beacon 1",
+    "Order": 11,
+    "Subcategories": [
+      {
+        "Key": "97ee83c7-b281-7674-77de-a3b9362816ff",
+        "Value": "2728efb4-4fc8-47f3-bf90-d371184c6d02"
+      }
+    ],
+    "Icon": "{G}3619bb4c-1915-d0f2-117f-0a0179222085",
+    "Description": "Throw it: 5 s later the Salvo 1 arrives where it lies. Needs an Orbital Relay in range.",
+    "ToolPrefab": "ccd17fcd-df4f-eabf-ab61-bed1f19614d2"
+  }
+}

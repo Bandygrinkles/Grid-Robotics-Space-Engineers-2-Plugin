@@ -1,0 +1,12 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.19",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.19"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Throwables.ThrowableFuseDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "50c147f0-2587-27e0-a782-8a64ce411751",
+    "Fuse": 50000000
+  }
+}

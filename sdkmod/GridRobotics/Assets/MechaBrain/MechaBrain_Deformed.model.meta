@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "bc2ab6e2-034f-e0d1-278d-3a6d3693b1cd",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "lhj/wfgaPz9Jc/ZOEWKlVw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "6mGmXdK6KI+0PSIu+cdJrQ==",
+            "FileName": "MechaBrain_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "25ea506a-b127-a914-b1fe-853473bd7509",
+            "Hash": "FUCY2OaSFA4LJ725LmV7yQ=="
+          },
+          {
+            "Guid": "68a2411a-006f-e82e-4289-3abc0f074f23",
+            "Hash": "sZe66/aR6Cm0s0iObGonuA=="
+          },
+          {
+            "Guid": "9a71a7d1-7ddc-add5-b8fa-07c9cec01812",
+            "Hash": "l8itxXXkeLX72iAAGYTPRA=="
+          },
+          {
+            "Guid": "cd711661-7d65-f5bc-4116-dac975e716be",
+            "Hash": "izRKLYr22C+i4OoKnPEhtg=="
+          },
+          {
+            "Guid": "f7486ba8-8dcd-0311-79f3-28d49200b5c8",
+            "Hash": "WCXrMoDxqPyFyxICeIAicg=="
+          }
+        ],
+        "AssetHash": "lhj/wfgaPz9Jc/ZOEWKlVw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

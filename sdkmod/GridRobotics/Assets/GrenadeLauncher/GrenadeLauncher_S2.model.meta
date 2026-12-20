@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "9ca44853-fc54-3ffe-dc0b-4b5158fef78b",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "YonCKvDgQ0k1he5UEvtwCA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "WONCQPu/t4YRl1823aO7EA==",
+            "FileName": "GrenadeLauncher_S2.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "73679a31-ea68-f1a7-5894-98e5dc8919ed",
+            "Hash": "h+Bc74V7Ul85zpXxLOm5Hw=="
+          },
+          {
+            "Guid": "f789d250-9fcb-1b75-891b-47e013e80353",
+            "Hash": "kcV7dVqj6pdx4AwwIRdJ7Q=="
+          },
+          {
+            "Guid": "fb3f9b9a-2656-6115-99c9-3076a6e45140",
+            "Hash": "UVw+YmGGbli5858jdCyN5g=="
+          },
+          {
+            "Guid": "fe028b83-7c13-0184-84f6-da6e5e5b9645",
+            "Hash": "45BLwP1S4RIph6Z0nokcmw=="
+          }
+        ],
+        "AssetHash": "YonCKvDgQ0k1he5UEvtwCA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

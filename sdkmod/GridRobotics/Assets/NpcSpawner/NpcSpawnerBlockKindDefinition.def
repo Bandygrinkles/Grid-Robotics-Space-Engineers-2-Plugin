@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.253",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.253"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "574a3f4d-eef0-7126-c0a3-23c4727ebdc9",
+    "Name": "NPC Spawner",
+    "Description": "A timer block that spawns NPCs standing on top of it each time it fires. Name it to choose them: NPC Spawner: 2x Rifleman, Sentry Bot (or Rifleman | Sentry Bot for one of them at random; a grid NPC by its design name; add ally for allies; add weapon: <name> to arm them, names in GridRobotics/npc weapons.txt).",
+    "OrderingPriority": 1,
+    "BlockGroups": [
+      {
+        "Key": "d35ff392-0996-88b0-3896-ecdace42ee6c",
+        "Value": "afe584d6-c210-4c0c-b13d-2045f857bdbb"
+      }
+    ]
+  }
+}

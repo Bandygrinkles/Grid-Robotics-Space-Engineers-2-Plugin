@@ -1,0 +1,58 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.363",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.363"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "5a345206-fe0f-4305-af94-d7ae6fa17344",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "4f041ab8-18c3-caa8-5383-96c83c29e9d8",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [
+          "IBoundsProvider",
+          "IBlockPhysicsColliderProvider",
+          "PhysicsColliderProvider",
+          "IMountPointModifier",
+          "IIntegrityModifier",
+          "BreakableBlockComponent"
+        ],
+        "ModifiedKeys": []
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "632413f9-f45e-48dd-b861-bb6fdb40be29"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "96e8af67-7286-7d31-5f84-dcd2e687ad51"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "0f3bcde1-32fb-964a-8fcf-f27300e0247b"
+            }
+          }
+        ],
+        "Removed": [
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc"
+        ]
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

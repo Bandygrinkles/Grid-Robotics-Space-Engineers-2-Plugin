@@ -1,0 +1,84 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "3fa53350-317a-de16-dd54-3611f5f1e5ec",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": false,
+            "UnlockAllLODTriangleLimits": false,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "ft6Jt0C6WmGWWEKdkIeNcw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "fedjw12xXTQm+AqzEFhttQ==",
+            "FileName": "Elbow50_RotorHead.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model exceeded material limit(7>=4).",
+            "Description": "Model of size 0.46640003m has too many materials, lod 0 has 7 materials, but should not exceed 4.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(7>=4).",
+            "Description": "Model of size 0.46640003m has too many mesh parts, lod 0 has 7 mesh parts, but should not exceed 4. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "02a25167-44e5-4f79-e2bb-301a8618d995",
+            "Hash": "Kzaog3SjM/SmDSPxbiXe7w=="
+          },
+          {
+            "Guid": "89f6ad54-5d14-a602-037d-f500b28d8387",
+            "Hash": "uKqjclZIYiE0GeM1GuFM4Q=="
+          },
+          {
+            "Guid": "a92d0ff4-8272-fbb4-5e38-e32120063b2a",
+            "Hash": "RrEH4m+AoNp7bV/Wmasw6A=="
+          },
+          {
+            "Guid": "e71dddd4-f832-76c0-6eea-6de50cb98fc5",
+            "Hash": "IUMdXCuLvA8LLJOpvebsDg=="
+          }
+        ],
+        "AssetHash": "ft6Jt0C6WmGWWEKdkIeNcw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

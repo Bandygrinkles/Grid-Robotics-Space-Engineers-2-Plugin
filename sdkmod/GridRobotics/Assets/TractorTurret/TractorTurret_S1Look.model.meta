@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "7398bbbe-0d3a-2402-6a00-47d92fb4b1d4",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "seGn0IKUGz6hubLexF1QHQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "WfNSApcnxTZvXAuxA0sj5A==",
+            "FileName": "TractorTurret_S1Look.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "5aa4f04e-562c-ed47-220d-962b933948fd",
+            "Hash": "b/QYs/B+7/UUaEUTNBgQEg=="
+          },
+          {
+            "Guid": "77da9bd3-ee4f-a2b9-92f3-80ed74b06601",
+            "Hash": "Ga5gAu7Md6fmXwJSoGlZ6A=="
+          },
+          {
+            "Guid": "be46ee87-1fbb-c2fc-a430-ba4c30ba1051",
+            "Hash": "lR/sdcKPfNB1t90Gt2yqhw=="
+          },
+          {
+            "Guid": "d355a40c-d6e0-7e0a-e743-d346db169d89",
+            "Hash": "Y8msUdGLEq6nFwMKqlnqeg=="
+          },
+          {
+            "Guid": "e240d555-3238-cf13-a236-58ff46e6e0e1",
+            "Hash": "EIyj/3z1rST1w0amfY3lmQ=="
+          }
+        ],
+        "AssetHash": "seGn0IKUGz6hubLexF1QHQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

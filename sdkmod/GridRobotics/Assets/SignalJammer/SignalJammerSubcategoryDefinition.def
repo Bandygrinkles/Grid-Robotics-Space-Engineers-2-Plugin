@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.SubcategoryDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "f85f4450-616c-e454-242e-0d60f7d19515",
+    "Name": "Signal Jammer",
+    "Tooltip": "Signal Jammer",
+    "Order": 2,
+    "Categories": [
+      {
+        "Key": "f0995435-3690-c58d-20d0-b02aa0499fec",
+        "Value": "300a06f0-7d80-469c-bd3e-b19152cb6b7b"
+      }
+    ]
+  }
+}

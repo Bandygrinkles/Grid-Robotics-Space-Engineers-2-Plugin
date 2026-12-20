@@ -1,0 +1,446 @@
+{
+ "scale": 0.5,
+ "half": 0.625,
+ "top": 1.25,
+ "pieces": [
+  "Fracture_01",
+  "Fracture_02",
+  "Fracture_03"
+ ],
+ "critical": [
+  "Fracture_01",
+  "Fracture_03"
+ ],
+ "parts": {
+  "base": [
+   "AtlasDecal_Parts01",
+   "AtlasDecal_Stickers01",
+   "AtlasDecal_Stickers02",
+   "AtlasDecal_Trims01",
+   "AtlasDecal_Trims02",
+   "CustomDisplay01",
+   "CustomDisplay02",
+   "Display01",
+   "EmissiveOff",
+   "PaintedMetalColorable",
+   "PaintedMetalDarker",
+   "Plastic",
+   "WindowGlass"
+  ],
+  "fractured": [
+   "Fracture_01-AtlasDecal_Parts01",
+   "Fracture_01-AtlasDecal_Stickers01",
+   "Fracture_01-AtlasDecal_Stickers02",
+   "Fracture_01-AtlasDecal_Trims01",
+   "Fracture_01-AtlasDecal_Trims02",
+   "Fracture_01-CustomDisplay01",
+   "Fracture_01-CustomDisplay02",
+   "Fracture_01-Display01",
+   "Fracture_01-EmissiveOff",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_01-Plastic",
+   "Fracture_02-AtlasDecal_Parts01",
+   "Fracture_02-AtlasDecal_Stickers02",
+   "Fracture_02-AtlasDecal_Trims01",
+   "Fracture_02-AtlasDecal_Trims02",
+   "Fracture_02-PaintedMetalColorable",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_02-WindowGlass",
+   "Fracture_03-AtlasDecal_Parts01",
+   "Fracture_03-AtlasDecal_Parts01_subpart",
+   "Fracture_03-AtlasDecal_Stickers01",
+   "Fracture_03-AtlasDecal_Stickers01_subpart",
+   "Fracture_03-AtlasDecal_Stickers02",
+   "Fracture_03-AtlasDecal_Stickers02_subpart",
+   "Fracture_03-AtlasDecal_Trims01",
+   "Fracture_03-AtlasDecal_Trims01_subpart",
+   "Fracture_03-AtlasDecal_Trims02",
+   "Fracture_03-AtlasDecal_Trims02_subpart",
+   "Fracture_03-EmissiveOff",
+   "Fracture_03-PaintedMetalColorable",
+   "Fracture_03-PaintedMetalColorable_subpart",
+   "Fracture_03-PaintedMetalDarker",
+   "Fracture_03-PaintedMetalDarker_subpart"
+  ],
+  "deformed": [
+   "Fracture_01-AtlasDecal_Parts01",
+   "Fracture_01-AtlasDecal_Stickers01",
+   "Fracture_01-AtlasDecal_Stickers02",
+   "Fracture_01-AtlasDecal_Trims01",
+   "Fracture_01-AtlasDecal_Trims02",
+   "Fracture_01-CustomDisplay01",
+   "Fracture_01-CustomDisplay02",
+   "Fracture_01-Display01",
+   "Fracture_01-EmissiveOff",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_01-Plastic",
+   "Fracture_02-AtlasDecal_Parts01",
+   "Fracture_02-AtlasDecal_Stickers02",
+   "Fracture_02-AtlasDecal_Trims01",
+   "Fracture_02-AtlasDecal_Trims02",
+   "Fracture_02-PaintedMetalColorable",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_02-WindowGlass",
+   "Fracture_03-AtlasDecal_Parts01",
+   "Fracture_03-AtlasDecal_Parts01_subpart",
+   "Fracture_03-AtlasDecal_Stickers01",
+   "Fracture_03-AtlasDecal_Stickers01_subpart",
+   "Fracture_03-AtlasDecal_Stickers02",
+   "Fracture_03-AtlasDecal_Stickers02_subpart",
+   "Fracture_03-AtlasDecal_Trims01",
+   "Fracture_03-AtlasDecal_Trims01_subpart",
+   "Fracture_03-AtlasDecal_Trims02",
+   "Fracture_03-AtlasDecal_Trims02_subpart",
+   "Fracture_03-EmissiveOff",
+   "Fracture_03-PaintedMetalColorable",
+   "Fracture_03-PaintedMetalColorable_subpart",
+   "Fracture_03-PaintedMetalDarker",
+   "Fracture_03-PaintedMetalDarker_subpart"
+  ]
+ },
+ "materials": {
+  "base": {
+   "0": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims02",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Plastic",
+    "WindowGlass"
+   ],
+   "1": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims02",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Plastic",
+    "WindowGlass"
+   ],
+   "2": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims02",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Plastic",
+    "WindowGlass"
+   ],
+   "3": [
+    "AtlasDecal_Stickers02",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "WindowGlass"
+   ],
+   "4": [
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "LargeGravityGenerator_LastLOD"
+   ]
+  },
+  "fractured": {
+   "0": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Parts01_subpart",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers01_subpart",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Stickers02_subpart",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims01_subpart",
+    "AtlasDecal_Trims02",
+    "AtlasDecal_Trims02_subpart",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalColorable_subpart",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_subpart",
+    "Plastic",
+    "WindowGlass"
+   ],
+   "1": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Parts01_subpart",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers01_subpart",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Stickers02_subpart",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims01_subpart",
+    "AtlasDecal_Trims02",
+    "AtlasDecal_Trims02_subpart",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalColorable_subpart",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_subpart",
+    "Plastic",
+    "WindowGlass"
+   ],
+   "2": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers01_subpart",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Stickers02_subpart",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims02",
+    "AtlasDecal_Trims02_subpart",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalColorable_subpart",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_subpart",
+    "Plastic",
+    "WindowGlass"
+   ],
+   "3": [
+    "AtlasDecal_Stickers02",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalColorable_subpart",
+    "PaintedMetalDarker",
+    "WindowGlass"
+   ],
+   "4": [
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "LargeGravityGenerator_LastLOD",
+    "PaintedMetalColorable_subpart"
+   ]
+  },
+  "deformed": {
+   "0": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Parts01_subpart",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers01_subpart",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Stickers02_subpart",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims01_subpart",
+    "AtlasDecal_Trims02",
+    "AtlasDecal_Trims02_subpart",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalColorable_subpart",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_subpart",
+    "Plastic",
+    "WindowGlass"
+   ],
+   "1": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Parts01_subpart",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers01_subpart",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Stickers02_subpart",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims01_subpart",
+    "AtlasDecal_Trims02",
+    "AtlasDecal_Trims02_subpart",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalColorable_subpart",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_subpart",
+    "Plastic",
+    "WindowGlass"
+   ],
+   "2": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers01_subpart",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Stickers02_subpart",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims02",
+    "AtlasDecal_Trims02_subpart",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalColorable_subpart",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_subpart",
+    "Plastic",
+    "WindowGlass"
+   ],
+   "3": [
+    "AtlasDecal_Stickers02",
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "Display01",
+    "EmissiveOff",
+    "PaintedMetalColorable",
+    "PaintedMetalColorable_subpart",
+    "PaintedMetalDarker",
+    "WindowGlass"
+   ],
+   "4": [
+    "CustomDisplay01",
+    "CustomDisplay02",
+    "LargeGravityGenerator_LastLOD",
+    "PaintedMetalColorable_subpart"
+   ]
+  }
+ },
+ "triangles": {
+  "base": [
+   22622,
+   7194,
+   2603,
+   393,
+   16
+  ],
+  "fractured": [
+   27802,
+   8564,
+   3043,
+   395,
+   18
+  ],
+  "deformed": [
+   27802,
+   8564,
+   3043,
+   395,
+   18
+  ]
+ },
+ "rings": {
+  "materials": {
+   "RingsOut": {
+    "0": [
+     "AtlasDecal_Parts01",
+     "AtlasDecal_Stickers01",
+     "AtlasDecal_Stickers02",
+     "AtlasDecal_Trims01",
+     "AtlasDecal_Trims02",
+     "PaintedMetalColorable",
+     "PaintedMetalDarker"
+    ],
+    "1": [
+     "AtlasDecal_Parts01",
+     "AtlasDecal_Stickers01",
+     "AtlasDecal_Stickers02",
+     "AtlasDecal_Trims01",
+     "AtlasDecal_Trims02",
+     "PaintedMetalColorable",
+     "PaintedMetalDarker"
+    ],
+    "2": [
+     "AtlasDecal_Stickers01",
+     "AtlasDecal_Stickers02",
+     "AtlasDecal_Trims02",
+     "PaintedMetalColorable",
+     "PaintedMetalDarker"
+    ],
+    "3": [
+     "PaintedMetalColorable"
+    ]
+   },
+   "RingsIn": {
+    "0": [
+     "AtlasDecal_Parts01",
+     "AtlasDecal_Stickers01",
+     "AtlasDecal_Stickers02",
+     "AtlasDecal_Trims01",
+     "AtlasDecal_Trims02",
+     "PaintedMetalColorable",
+     "PaintedMetalDarker"
+    ],
+    "1": [
+     "AtlasDecal_Parts01",
+     "AtlasDecal_Stickers01",
+     "AtlasDecal_Stickers02",
+     "AtlasDecal_Trims01",
+     "AtlasDecal_Trims02",
+     "PaintedMetalColorable",
+     "PaintedMetalDarker"
+    ],
+    "2": [
+     "AtlasDecal_Stickers01",
+     "AtlasDecal_Stickers02",
+     "AtlasDecal_Trims02",
+     "PaintedMetalColorable",
+     "PaintedMetalDarker"
+    ],
+    "3": [
+     "PaintedMetalColorable"
+    ]
+   }
+  },
+  "triangles": {
+   "RingsOut": [
+    2590,
+    684,
+    220,
+    1
+   ],
+   "RingsIn": [
+    2590,
+    686,
+    220,
+    1
+   ]
+  }
+ },
+ "middle": [
+  0.125,
+  0.125,
+  0.625
+ ],
+ "offset": [
+  0.125,
+  0.125,
+  0.0
+ ],
+ "subpart": "_subpart",
+ "rings_centred": true
+}

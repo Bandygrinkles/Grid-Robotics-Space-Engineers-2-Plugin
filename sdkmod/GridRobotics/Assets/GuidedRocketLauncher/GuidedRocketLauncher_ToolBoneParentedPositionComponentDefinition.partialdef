@@ -1,0 +1,17 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.290",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.290"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "0534f745-887c-4850-8aea-a908d9d80347",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "b8a84df5-e0ee-377e-a289-531644ce2877"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.Tools.BoneParentedPositionComponentDefinition",
+    "PriorityOverride": false
+  }
+}

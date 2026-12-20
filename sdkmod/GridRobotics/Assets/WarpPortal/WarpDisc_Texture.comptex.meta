@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "0e9062c9-6b26-732d-7cf1-8eab19ac869f",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "IQw0/JKCNGgwyZvEh3cOiw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 5,
+          "Identifier": "P_TEXTURE"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "H/69fT3GwfHHt/J3jCQfFA==",
+            "FileName": "WarpDisc_Texture.dds"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "5b44cecc-9e8d-4b5d-ac00-b93df79bcc80",
+            "Hash": "WpUInIWDSsIGAk5N/9UhYA=="
+          },
+          {
+            "Guid": "79bc98d2-e740-ed66-2961-127efa89a61d",
+            "Hash": "3sIHE60CJ0o+1TKiAcCoyQ=="
+          },
+          {
+            "Guid": "fd62ddb7-590e-1231-2c49-783a98c1aa0a",
+            "Hash": "eIKizrlSWfKeYFPMs/stLg=="
+          }
+        ],
+        "AssetHash": "IQw0/JKCNGgwyZvEh3cOiw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

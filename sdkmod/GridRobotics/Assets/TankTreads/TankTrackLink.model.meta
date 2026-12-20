@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "45eb847d-88c0-b6d5-0577-c5f38bc0d3fe",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "9dpvWfX1RfklxhSoxzDK9w=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "rQyjDJI+FPK2c10hBamPXw==",
+            "FileName": "TankTrackLink.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "0ca9db23-2e20-ab63-5fdf-c11d05949db6",
+            "Hash": "kcmqJuRU5M4A/4jqchyThw=="
+          },
+          {
+            "Guid": "8dbb19fd-9ee3-fbfc-fc02-343ecc980c4d",
+            "Hash": "gvh2yR10OG6KJxN6iIapnQ=="
+          },
+          {
+            "Guid": "c958d63f-1f98-3b13-cf35-c605dcf55741",
+            "Hash": "9MQt+akO6csSstPsRX/N0A=="
+          }
+        ],
+        "AssetHash": "9dpvWfX1RfklxhSoxzDK9w==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

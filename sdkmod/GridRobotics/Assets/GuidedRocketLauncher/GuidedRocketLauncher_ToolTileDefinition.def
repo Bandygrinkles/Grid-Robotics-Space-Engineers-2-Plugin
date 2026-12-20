@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.305",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.305"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.ToolTileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "0ed72354-38d6-e475-3336-371f2f172e36",
+    "Name": "Guided Rocket Launcher",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "7d7219dd-0db3-e949-7a49-34dcd8cc7b7a",
+        "Value": "2728efb4-4fc8-47f3-bf90-d371184c6d02"
+      }
+    ],
+    "ToolPrefab": "2522a7ab-99d2-4082-60b0-15fffcc779de",
+    "Icon": "{G}f39fd393-059f-90e8-1e0e-0fc0faada8fd",
+    "Description": "Fires the game's rockets. Fire with Ctrl held and keep holding it to steer the rocket to where you aim, until it reaches its range; fired without Ctrl, it flies straight. Needs Grid Robotics to steer."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "5dfb9d41-16ee-6707-3a46-3a2d43e6cfab",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "U/ZxaFPSBHa0vb0XbcUzsg=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "Jsa4I6Yy0kUyXxziN245zQ==",
+            "FileName": "Elbow250_Hinge.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "339b5bad-67e0-5520-d678-0ba5d0009e96",
+            "Hash": "616x3+mYE9DQlaZT7bYv1A=="
+          },
+          {
+            "Guid": "5123d42e-90f9-5b3a-0746-e30809ef348d",
+            "Hash": "bwsJnxz51HvBG9xxtHG6jw=="
+          },
+          {
+            "Guid": "72d7867d-8de4-ea19-fae4-cda85bf7fcc4",
+            "Hash": "mTV1dnhd2c9NFI4oTNRNjg=="
+          },
+          {
+            "Guid": "b9bfd06a-a29a-5db8-fe70-38f6d65ccd50",
+            "Hash": "FAIS1IsMxZTFWs7cpRrEAQ=="
+          },
+          {
+            "Guid": "d9f1f8d5-6938-0c8e-249d-72ce69758142",
+            "Hash": "+/w50/Fj7j08GmdkooEi+g=="
+          }
+        ],
+        "AssetHash": "U/ZxaFPSBHa0vb0XbcUzsg==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

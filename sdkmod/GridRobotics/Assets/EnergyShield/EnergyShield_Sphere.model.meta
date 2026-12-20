@@ -1,0 +1,73 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "d2345520-c58c-ddd7-1822-ead91598127d",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": true,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": true,
+            "UnlockColliderLimits": true,
+            "UnlockFracturesLimits": true,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "vgQr66LFfh3yNzHHcyXicw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "4+so6aLU/ZM+MFbsTr+QbA==",
+            "FileName": "EnergyShield_Sphere.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "2c3659e5-f7b5-e559-b304-c751342c1948",
+            "Hash": "hQkkxzlfmBKrFDKaV06E+Q=="
+          },
+          {
+            "Guid": "9070276f-ef79-61f1-48ec-ce64036879b1",
+            "Hash": "L0vajfH3H2xPiPtSYTBd2A=="
+          },
+          {
+            "Guid": "a1c0ead2-8597-a3ab-c358-7916a680fea8",
+            "Hash": "nLPXfPIdzdL+glBMBlcODg=="
+          },
+          {
+            "Guid": "c27592f5-4373-f9a0-e035-e1f471dcbe86",
+            "Hash": "qIlwDJ4b9N6QCtO6Bbw52A=="
+          },
+          {
+            "Guid": "ef69f874-94a2-f490-0084-3264ab52a3a8",
+            "Hash": "nfyAZ2Dx9HFoolbYSbKnjw=="
+          }
+        ],
+        "AssetHash": "vgQr66LFfh3yNzHHcyXicw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

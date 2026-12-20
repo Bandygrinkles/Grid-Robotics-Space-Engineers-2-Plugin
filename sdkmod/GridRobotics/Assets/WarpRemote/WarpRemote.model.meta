@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "0f8ff939-700b-28a0-726c-a7016d51e7d4",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "NDh72o+sLQhPZRKlZBbkzA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "cx6YxdP8qO9jl+pQ138TEw==",
+            "FileName": "WarpRemote.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "6283e6b1-7a7b-0ee0-7e2c-1addb75cea37",
+            "Hash": "Dl75DZA++YGa2ZgSxd/KIA=="
+          },
+          {
+            "Guid": "a1009b57-8865-552f-0cb0-ec0aae47354b",
+            "Hash": "MiCI2QBbX/SPR9+g2mthaw=="
+          },
+          {
+            "Guid": "e46cb368-5b7d-7eb7-5d5d-fb3cd812fe4e",
+            "Hash": "T3I1d4wlcPu3F6bNUro4gw=="
+          },
+          {
+            "Guid": "e9bed14e-636c-0c6b-2d9d-7b71172c220b",
+            "Hash": "+v6VFRif2HdXiyylZ5xLfg=="
+          }
+        ],
+        "AssetHash": "NDh72o+sLQhPZRKlZBbkzA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

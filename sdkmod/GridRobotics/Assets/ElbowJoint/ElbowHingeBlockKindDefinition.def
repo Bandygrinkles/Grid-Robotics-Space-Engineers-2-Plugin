@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "83da2685-94be-34f8-c44e-9c76094dfebc",
+    "Name": "Elbow Hinge",
+    "Description": " • Hinge - bends -90 to 90 degrees\n • Sits on an Elbow Joint's turntable (the Elbow Joint builds it there); builds its head",
+    "OrderingPriority": 2,
+    "BlockGroups": [
+      {
+        "Key": "1c0c208b-85f2-00b7-cfba-3548f9497be2",
+        "Value": "ab45067d-c328-6952-08b0-160aa05b1570"
+      }
+    ]
+  }
+}

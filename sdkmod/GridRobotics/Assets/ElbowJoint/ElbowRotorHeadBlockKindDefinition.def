@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "d18aee41-3608-7992-2d50-4c65b7d75e43",
+    "Name": "Elbow Rotor Head",
+    "Description": " • The Elbow Joint's turntable (the Elbow Joint builds it; Attach Top takes one)",
+    "OrderingPriority": 3,
+    "BlockGroups": [
+      {
+        "Key": "334c2429-9b37-8e07-05c6-2ba68e729da2",
+        "Value": "ab45067d-c328-6952-08b0-160aa05b1570"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "37817775-7071-6a3f-57e2-a09f712fd231",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "UIN5cTMYNy6amqvhxsvr8g=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "KjSQGgOJuqLC9SvAIWAyeg==",
+            "FileName": "ShipWarper_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "2479d29d-0d5e-b4e2-4e3e-91331e168d89",
+            "Hash": "+Y93V75yrTeko6rql6FE9A=="
+          },
+          {
+            "Guid": "34f9c81e-4451-4aa9-de23-0b42f9bf76f2",
+            "Hash": "7k6Fvs3JubnOIoIKmXCktw=="
+          },
+          {
+            "Guid": "4e13db19-7452-a5ad-7e0e-c1cdb491b952",
+            "Hash": "yci0DYzd7R1BSR+vAKbATw=="
+          },
+          {
+            "Guid": "e3ff6bfb-0643-61eb-0910-cae6e2a34bee",
+            "Hash": "i+nYWJBvahWOqV4gd05kmw=="
+          },
+          {
+            "Guid": "ea36cf2c-7595-76d7-aa0a-6159bf234677",
+            "Hash": "cjAcOhuPfAYJ8dmwOQSMbQ=="
+          }
+        ],
+        "AssetHash": "UIN5cTMYNy6amqvhxsvr8g==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

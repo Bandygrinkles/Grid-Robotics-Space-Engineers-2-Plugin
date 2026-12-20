@@ -1,0 +1,29 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c4fcd35c-b409-dd0b-a4d8-38f16a2ac5d3",
+      "UIData": {
+        "Name": "Tractor Beam Turret",
+        "Icon": "{G}c10eaa9b-756b-5d05-ef4f-b59eefbde000"
+      },
+      "Fragility": "bddfcba6-9f25-4b6f-8cd8-d5329d13a3c0",
+      "ConsumedResource": {
+        "Amount": 50
+      },
+      "Recipe": "105046bb-9c69-9b3e-4dcf-8eed21bb5792",
+      "Density": "5a13bd07-fc09-e839-6330-e235087ab352",
+      "BlockKind": "359f46c9-fbd8-8968-f1fa-9ebe4f5003ad",
+      "DisplaySizeOverride": 2.5
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

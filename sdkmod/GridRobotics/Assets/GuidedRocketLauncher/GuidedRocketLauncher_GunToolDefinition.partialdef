@@ -1,0 +1,50 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.32",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.32"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "0e7cc3f8-30fb-4574-b75d-d42db322b113",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "279bfc16-8bb1-e70e-800b-7373745fdd7d",
+      "RoundsPerMinute": 800,
+      "MaxAngleDeviation": 0.2618,
+      "ReloadTime": 30000000,
+      "AmmoTypes": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b02c759a-c1c7-4cdb-a2e3-305d89554614"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": "248b2687-a9c6-4806-8c55-d0fe4ba65784"
+          }
+        ],
+        "Removed": [
+          "14c9e615-359a-4d11-815f-b17249e0806a"
+        ]
+      },
+      "AmmoProjectileOverrides": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "158ea0f6-0466-4570-8e4a-8bc1f4e7f6be",
+            "$Value": "5e630b5a-8c49-dba1-0a49-ecdedf10f4a0"
+          }
+        ]
+      },
+      "MaxCapacity": 1,
+      "Projectile": "5e630b5a-8c49-dba1-0a49-ecdedf10f4a0",
+      "MaxADSAngleDeviation": 0,
+      "MinAngleDeviation": 0
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.GunToolDefinition",
+    "PriorityOverride": false
+  }
+}

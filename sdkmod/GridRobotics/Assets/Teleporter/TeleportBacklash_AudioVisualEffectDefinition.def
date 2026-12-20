@@ -1,0 +1,13 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1453"
+  },
+  "$Type": "VRage:Keen.VRage.Game.Client.Effects.Definitions.AudioVisualEffectDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "da183277-8026-475f-3ba1-83519c11ec69",
+    "AudioEffect": "event:/SFX/Explosions/MeteorExplosion",
+    "ParticleEffectDefinition": "59fa5d2e-b891-8e60-60c6-673736bb6133",
+    "ProjectileHitOrientation": "HitNormal"
+  }
+}

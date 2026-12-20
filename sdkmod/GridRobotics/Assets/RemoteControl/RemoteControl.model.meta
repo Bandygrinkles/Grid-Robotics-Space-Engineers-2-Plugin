@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.97",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "779c9604-05fd-ca0a-7637-b5de8ec797fd",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "L+rr51OVWjzv6mmX2p3+ww=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "aK+DkTcAXzG5GzGXPkyFkw==",
+            "FileName": "RemoteControl.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "1f56bb0f-83ba-ea85-5d19-3bf204134655",
+            "Hash": "n2iYvlQ5V+z/CLK3f/06Eg=="
+          },
+          {
+            "Guid": "4aa43ab3-87a4-d18d-3eac-bf8f5628b489",
+            "Hash": "BZqX6VcuZlRRFi1usDstcQ=="
+          },
+          {
+            "Guid": "65ae1260-9bda-0766-f390-21dbb89332ff",
+            "Hash": "os1MOOihaknwbpFBHG3woA=="
+          },
+          {
+            "Guid": "a348c775-cda9-f2ab-5224-c9d6869d0682",
+            "Hash": "sFPCPBqI58Wax4wRS+qzkQ=="
+          },
+          {
+            "Guid": "dd8dc7f5-78f4-a77f-8110-1716974c1e51",
+            "Hash": "60P+40MLdxrX6+CakXRIiQ=="
+          }
+        ],
+        "AssetHash": "L+rr51OVWjzv6mmX2p3+ww==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

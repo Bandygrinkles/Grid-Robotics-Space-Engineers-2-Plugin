@@ -1,0 +1,33 @@
+{
+  "sheet": "humanoids",
+  "about": "NPC types an NPC Spawner block can bring. Each is a Space Engineers 2 NPC character, spawned through the game's NPC framework (its navigation, perception, cover and shooting AI). Every type carries its own weapon, so different types can be given different guns. Prefab ids are game definitions: the game's own (GameData/Vanilla) or the mod's Mod SDK content (sdkmod/, e.g. the grid NPCs' puppet).",
+  "columns": {
+    "id": "unique id (an NPC Spawner can name a type by its id or its name)",
+    "name": "name shown in game",
+    "prefab": "the NPC character's PrefabDefinition id (several separated by | are picked at random; renegade colour variants: c24f9953, 95d882e9, 10c4cabe, 83ccd8b8, 96998f08; the puppet a player-built grid is drawn on: 76c593be, from sdkmod/GridRobotics)",
+    "behaviorTree": "the BehaviorTreeDefinition id that drives it (PatrolandRest eed52698 = guard AI that spots, approaches, takes cover and shoots; StandardFight a5a6036a = shoots only)",
+    "weapon": "the weapon (tool PrefabDefinition id) it carries; empty = unarmed",
+    "weaponName": "what the weapon is, for people reading the sheet",
+    "faction": "who it fights: types of different factions fight each other, and every faction fights the player"
+  },
+  "rows": [
+    {
+      "id": "rifleman",
+      "name": "Rifleman",
+      "prefab": "c24f9953-be9b-4eeb-816a-2cb0e1dddbbb|95d882e9-d956-446d-ba8d-b2b3a1007527|10c4cabe-30d0-4fd2-9769-e9d39d95a7d4|83ccd8b8-15db-4ac9-8c80-c951f25b78f4|96998f08-1a70-4802-be9a-d21d1d3d0b70",
+      "behaviorTree": "eed52698-0074-4aaa-85b9-399b84a44921",
+      "weapon": "eb2e3c27-2542-4274-adfc-a1c82dab9b47",
+      "weaponName": "Assault rifle (iron sights), the game's own",
+      "faction": "renegades"
+    },
+    {
+      "id": "gridbot",
+      "name": "Grid NPC",
+      "prefab": "76c593be-b6d1-0fd0-48dd-3a85670abe75",
+      "behaviorTree": "eed52698-0074-4aaa-85b9-399b84a44921",
+      "weapon": "eb2e3c27-2542-4274-adfc-a1c82dab9b47",
+      "weaponName": "Assault rifle (iron sights), the game's own; its body is a grid the player built (name it NPC: <name>), drawn on the invisible puppet NPC (sdkmod/GridRobotics/Assets/Puppet). None spawn until a grid has been turned into an NPC",
+      "faction": "machines"
+    }
+  ]
+}

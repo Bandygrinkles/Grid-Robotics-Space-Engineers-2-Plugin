@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "e1fa0c50-6e99-93bf-3917-d985600e06c7",
+    "Name": "Signal Jammer",
+    "Description": "A small antenna that jams. Name the hostile grids to jam on it (\"Signal Jammer: Pirate Frigate, Raider 2\"): while it is within an antenna's range on one of those grids, that antenna is switched off. Nothing else on them is touched. Needs Grid Robotics.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "64fba513-d2eb-202c-3d44-6dd8d8212b1d",
+        "Value": "c3049f25-0c36-d08a-b4b6-54ddbc96dd4f"
+      }
+    ]
+  }
+}

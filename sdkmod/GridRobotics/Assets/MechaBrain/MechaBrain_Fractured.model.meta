@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.1.1.84",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.84"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "3e76cf8f-16af-4f53-ce7f-b1f492c238ea",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "lGEMTiXy8Hry00NEV5AJkg=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "DvA2MxvHKIwG/SubUjdoVg==",
+            "FileName": "MechaBrain_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "140060fc-57c8-0609-711b-bea781335835",
+            "Hash": "NII/TfZupOEocfWq4PTxCg=="
+          },
+          {
+            "Guid": "458efcae-6140-64c3-8019-8cb69eb3363b",
+            "Hash": "m+s6ZXGANjs3s7AN/07fSA=="
+          },
+          {
+            "Guid": "c5cf7dbb-7a33-7948-eee1-a44e148308d3",
+            "Hash": "rQw+1JhO8J3N+yrct/vXcA=="
+          },
+          {
+            "Guid": "d155ec56-95cc-b950-aea7-6501b608e951",
+            "Hash": "FUCY2OaSFA4LJ725LmV7yQ=="
+          },
+          {
+            "Guid": "d577c5a0-2b9b-f218-9fa5-4b3e5af3111f",
+            "Hash": "iV5L8QSShae5JjU8HanzkQ=="
+          }
+        ],
+        "AssetHash": "lGEMTiXy8Hry00NEV5AJkg==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

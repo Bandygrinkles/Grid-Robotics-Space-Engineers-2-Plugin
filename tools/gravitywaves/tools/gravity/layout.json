@@ -1,0 +1,166 @@
+{
+ "orb": [
+  0.0,
+  0.01,
+  -0.35
+ ],
+ "barrel": [
+  0.0,
+  0.01,
+  -0.40474
+ ],
+ "orb_scale": 0.34,
+ "orb_axis": [
+  0,
+  0,
+  1
+ ],
+ "materials": {
+  "gun": {
+   "0": [
+    "Chrome",
+    "PaintedMetalGrey",
+    "Rifle",
+    "WindowGlass"
+   ],
+   "1": [
+    "Chrome",
+    "PaintedMetalGrey",
+    "Rifle",
+    "RifleIronSight_LOD1"
+   ],
+   "2": [
+    "RifleIronSight_LastLOD"
+   ]
+  },
+  "glow": {
+   "0": [
+    "GravityGlow",
+    "GravityGlowLine"
+   ],
+   "1": [
+    "GravityGlow"
+   ],
+   "2": [
+    "GravityGlow"
+   ]
+  },
+  "orb": {
+   "0": [
+    "AtlasDecal_Parts01",
+    "Chrome",
+    "GravityGlow",
+    "PaintedMetalGrey"
+   ],
+   "1": [
+    "AtlasDecal_Parts01",
+    "Chrome",
+    "PaintedMetalGrey"
+   ],
+   "2": [
+    "PaintedMetalGrey"
+   ]
+  },
+  "item": {
+   "0": [
+    "AtlasDecal_Parts01",
+    "Chrome",
+    "GravityGlow",
+    "GravityGlowLine",
+    "PaintedMetalGrey",
+    "Rifle",
+    "WindowGlass"
+   ],
+   "1": [
+    "GravityGlow",
+    "PaintedMetalGrey",
+    "Rifle",
+    "RifleIronSight_LOD1"
+   ],
+   "2": [
+    "RifleIronSight_LastLOD"
+   ]
+  }
+ },
+ "triangles": {
+  "gun": [
+   24396,
+   1009,
+   32
+  ],
+  "glow": [
+   876,
+   204,
+   24
+  ],
+  "orb": [
+   2308,
+   236,
+   20
+  ],
+  "item": [
+   27580,
+   1049,
+   32
+  ]
+ },
+ "plans": {
+  "gun": {
+   "count": 3,
+   "limits": [
+    5905,
+    1009,
+    32
+   ],
+   "surface": 0.6429,
+   "size": [
+    0.12,
+    0.8333,
+    0.2323
+   ]
+  },
+  "glow": {
+   "count": 3,
+   "limits": [
+    4000,
+    700,
+    32
+   ],
+   "surface": 0.243,
+   "size": [
+    0.101,
+    0.5509,
+    0.101
+   ]
+  },
+  "orb": {
+   "count": 3,
+   "limits": [
+    4000,
+    700,
+    32
+   ],
+   "surface": 0.0574,
+   "size": [
+    0.0924,
+    0.1095,
+    0.092
+   ]
+  },
+  "item": {
+   "count": 3,
+   "limits": [
+    6149,
+    1049,
+    32
+   ],
+   "surface": 0.6773,
+   "size": [
+    0.12,
+    0.882,
+    0.2323
+   ]
+  }
+ },
+ "collider_points": 18
+}

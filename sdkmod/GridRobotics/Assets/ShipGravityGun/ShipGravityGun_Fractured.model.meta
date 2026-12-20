@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "3264d77b-392b-94ef-c3f3-be39771b2620",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "ixYP30QavizbavgouC/EaQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "nrpT9IXClrY9jtx7NPoztg==",
+            "FileName": "ShipGravityGun_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "0f26d9c1-7a8f-2489-1664-ec4da4a30d70",
+            "Hash": "GPly4T47RfQUIyHkGNIC/Q=="
+          },
+          {
+            "Guid": "9333fb82-bb4c-acbb-c8fe-5005c09d8895",
+            "Hash": "QEyp1SDtDCRtIR6cC397SQ=="
+          },
+          {
+            "Guid": "9f9b4114-8755-cc90-f141-ea36e1938b0d",
+            "Hash": "LrlmrBqtErcKCfFRaV7wsQ=="
+          },
+          {
+            "Guid": "b32c1a09-c87d-2a8b-ed74-d6791f7e7b82",
+            "Hash": "JT8N9NfKjwN/G8TPjg+Slg=="
+          },
+          {
+            "Guid": "d15cb827-5ea7-3b27-dd94-a913333265d2",
+            "Hash": "GFhF9+DmTnNccgnHydtuBw=="
+          }
+        ],
+        "AssetHash": "ixYP30QavizbavgouC/EaQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

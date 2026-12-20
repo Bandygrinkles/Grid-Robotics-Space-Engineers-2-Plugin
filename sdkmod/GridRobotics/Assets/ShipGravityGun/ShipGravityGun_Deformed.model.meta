@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "0dffeb28-c967-d4a5-e44d-b93f732b63a7",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "Kvyy3z3ZK/QyuKePyxQO0w=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "bPnyT4PxmBbvHNE9CPk8Lg==",
+            "FileName": "ShipGravityGun_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "22c86c59-0981-8d15-7336-efe856fcc7c7",
+            "Hash": "QEyp1SDtDCRtIR6cC397SQ=="
+          },
+          {
+            "Guid": "271328ea-49b2-8ba5-cc27-3559233d0ec6",
+            "Hash": "VTI+TgYEYudBNUpSmm3fMQ=="
+          },
+          {
+            "Guid": "81373c44-d4a8-3832-0eed-1045c507a843",
+            "Hash": "vk46ONLrQRodg6z3Z0cEeQ=="
+          },
+          {
+            "Guid": "cdd46547-673f-f9ee-e059-6f6b807474b7",
+            "Hash": "kCTYKzztaTqYADfOoHLzSw=="
+          },
+          {
+            "Guid": "dd12e4b5-b944-ad1d-ba17-7c81ea0a171f",
+            "Hash": "J/HK0UDjkKovEr7dvrpZbA=="
+          }
+        ],
+        "AssetHash": "Kvyy3z3ZK/QyuKePyxQO0w==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

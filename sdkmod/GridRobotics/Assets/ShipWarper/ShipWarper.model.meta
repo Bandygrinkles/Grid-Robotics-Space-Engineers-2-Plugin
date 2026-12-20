@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "d1cf5dab-40ec-b009-613d-0b8aeae25d91",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "TQeQ7YGwYxpW2NU0hcsK4w=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "6INLiWoqyv5VFQkiOgAP7w==",
+            "FileName": "ShipWarper.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "100394ed-f766-7cfc-8c5e-d39391dd0c6e",
+            "Hash": "BZqX6VcuZlRRFi1usDstcQ=="
+          },
+          {
+            "Guid": "7dbf93cc-be2a-32fb-7764-b102f246386a",
+            "Hash": "os1MOOihaknwbpFBHG3woA=="
+          },
+          {
+            "Guid": "a038bb91-b7de-166b-c31f-67ed6718d64e",
+            "Hash": "n2iYvlQ5V+z/CLK3f/06Eg=="
+          },
+          {
+            "Guid": "b2513393-d28d-5f3c-a277-71a35d5410a5",
+            "Hash": "sFPCPBqI58Wax4wRS+qzkQ=="
+          },
+          {
+            "Guid": "ddd20569-adb5-0323-52fb-38fc2cbcf854",
+            "Hash": "60P+40MLdxrX6+CakXRIiQ=="
+          }
+        ],
+        "AssetHash": "TQeQ7YGwYxpW2NU0hcsK4w==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

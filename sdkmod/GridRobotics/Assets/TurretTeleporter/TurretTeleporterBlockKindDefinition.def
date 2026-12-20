@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "b370514c-540a-add9-558a-096c279666e3",
+    "Name": "Turret Teleporter",
+    "Description": "A Teleporter for turrets: build a turret on it, over its window. On the Orbital Relay's ship, the Turret Warp call warps that turret to its beacon to fight there, then warps it back. Its control panel sets its light's colour and brightness.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "8548d997-7f48-09d7-ffa2-8e6b46cfedd6",
+        "Value": "96d9ac23-9073-8387-a72b-ed1a5f23f167"
+      }
+    ]
+  }
+}

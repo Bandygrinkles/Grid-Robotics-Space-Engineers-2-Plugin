@@ -1,0 +1,15 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2201",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2201"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.MechanicalBlocks.MechanicalBlockAudioDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "dfcf5200-ba65-2abb-7f98-432d989ee2ad",
+    "PositiveMoveAudio": "event:/SFX/Block/Hinge/Hinge50Move",
+    "NegativeMoveAudio": "event:/SFX/Block/Hinge/Hinge50Move",
+    "MaxDistanceAudio": "event:/SFX/Block/Hinge/Hinge50MaxDistance",
+    "EndAudio": "event:/SFX/Block/Hinge/Hinge50MoveEnd"
+  }
+}

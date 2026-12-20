@@ -1,0 +1,70 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "ba8f589d-9fc6-aae0-2e02-1c388090049d",
+    "TagSlots": [
+      {
+        "$Key": "HierarchyComponent",
+        "$Value": "4b5097cb-2f88-5803-d51d-e47e56a17488"
+      },
+      {
+        "$Key": "ChildTransformComponent",
+        "$Value": "39d41483-a98a-2d77-e672-7d0b526e82eb"
+      },
+      {
+        "$Key": "IRenderParent",
+        "$Value": "1ef921f1-d0e5-84f7-ca31-3f876af62e1c"
+      },
+      {
+        "$Key": "BlockSubpartRenderComponent",
+        "$Value": "14f722a2-3b7f-bc13-404c-0e6b67d29acf"
+      },
+      {
+        "$Key": "ModelComponent",
+        "$Value": "1fa1659a-088e-6ab5-028a-87928af53193"
+      }
+    ],
+    "Components": [
+      {
+        "Key": "4b5097cb-2f88-5803-d51d-e47e56a17488",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponent"
+        }
+      },
+      {
+        "Key": "39d41483-a98a-2d77-e672-7d0b526e82eb",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponent"
+        }
+      },
+      {
+        "Key": "1ef921f1-d0e5-84f7-ca31-3f876af62e1c",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ParentRenderAdapterComponent"
+        }
+      },
+      {
+        "Key": "14f722a2-3b7f-bc13-404c-0e6b67d29acf",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Render.BlockSubpartRenderComponent"
+        }
+      },
+      {
+        "Key": "1fa1659a-088e-6ab5-028a-87928af53193",
+        "Value": {
+          "Definition": "c512a606-e775-c57d-68f7-b389de1fb2c0",
+          "Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Models.BlockModelComponent"
+        }
+      }
+    ]
+  }
+}

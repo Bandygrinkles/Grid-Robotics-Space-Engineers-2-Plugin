@@ -1,0 +1,83 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2606",
+    "Game2": "2.3.0.2606"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "55137c3f-526c-4e4a-a3e9-8e81a1a36322",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "b55be8fd-ea97-c522-5c5e-3c579a923a32",
+      "_entity": {
+        "Definition": "64a9a03d-05cf-0f68-99db-0fbf25573395",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+            "d2c707a1-c39a-4b60-b234-f441324a39d5",
+            "c15b3a94-e279-4398-9490-47671522aed5",
+            "9b634a7c-aa2b-47b8-bdc6-daa1ef437f72",
+            "5d8e9fc2-4e0c-4d56-8202-864a56a6c8f7",
+            "2b7076ee-2a7c-4019-85ec-0fff5053eb61",
+            "b774c010-ea97-4adf-b6ef-9d8a9e902c28",
+            "569ce990-cb2b-47a0-abdd-19c462773bae",
+            "00daada0-495a-46d5-8e4a-8156e4d63db6",
+            "bac92e12-5b47-43d9-9280-ee26b3e40bbc"
+          ],
+          "Changed": [
+            {
+              "Kind": "Insert",
+              "Index": 11,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.LightObjectBuilder",
+                "LightBrightness": 20,
+                "LightColor": {
+                  "X": 0.156,
+                  "Y": 0.352,
+                  "Z": 1.0,
+                  "W": 1
+                }
+              }
+            },
+            {
+              "Kind": "Insert",
+              "Index": 12,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Lights.ToggleWithLightsServerComponentObjectBuilder",
+                "CockpitControl": false
+              }
+            },
+            {
+              "Kind": "Insert",
+              "Index": 13,
+              "Value": null
+            },
+            {
+              "Kind": "Update",
+              "Index": 9,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Weapons.ProjectileWeaponObjectBuilder",
+                "Ammo": 0,
+                "Projectile": "acbb8ddb-57b9-1b8a-648e-3f6a9bb5f3d0",
+                "LoadedAmmoType": null,
+                "LoadedAmmoItem": null,
+                "ReloadTime": 0,
+                "CooldownTime": 0,
+                "ConstantShooting": false
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

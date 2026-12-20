@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "96d9ac23-9073-8387-a72b-ed1a5f23f167",
+    "Name": "Turret Teleporter",
+    "Order": 1,
+    "Subcategories": [
+      {
+        "Key": "fbdfda28-f25e-e853-c736-d8faaa4cb0aa",
+        "Value": "9bead472-d520-7384-0f4c-88ca5a6bdc09"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

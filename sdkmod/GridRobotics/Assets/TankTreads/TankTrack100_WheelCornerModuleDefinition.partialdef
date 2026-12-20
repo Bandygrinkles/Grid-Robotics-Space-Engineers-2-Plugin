@@ -1,0 +1,25 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2532",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2532"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "68685707-cb7e-447a-923b-faf2d659fc84",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "e2dc9931-007f-a939-d887-7992ed324fec",
+      "WheelPrefab": "47dd96cf-2243-fa28-541e-f6d527d69037",
+      "AxleFriction": 1013,
+      "MaxTorque": 675000,
+      "BrakeDecelerationMultiplier": 6,
+      "BrakeGroundSpeedThreshold": 1.2,
+      "PropulsionController": "ee387090-cc63-b63e-128b-3be1d9789c11",
+      "PropulsionResourceConsumption": 20,
+      "MaxSteeringAngle": 0.12
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.MechanicalBlocks.Wheels.WheelCornerModuleDefinition",
+    "PriorityOverride": false
+  }
+}

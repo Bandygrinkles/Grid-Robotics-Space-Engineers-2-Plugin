@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.953",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.953"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.ToolTileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "38f8bbaf-6788-72cf-0db8-13f7017d6522",
+    "Name": "Grid Warp Remote",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "41005199-d595-7ae4-7a89-eb4018a2f3fd",
+        "Value": "2728efb4-4fc8-47f3-bf90-d371184c6d02"
+      }
+    ],
+    "ToolPrefab": "723b6b88-bcc4-51a1-53d0-b1125e78d357",
+    "Icon": "{G}0f8a1537-23f4-9d13-fae8-49c6107d9925",
+    "Description": "Hold Alt: the cursor, for its screen's menu (your grids with a Grid Warper). Left click: mark where it comes, left click again: warp it there (one Grid Warp Charge: two shots). Right click: the next grid. R: list them."
+  }
+}

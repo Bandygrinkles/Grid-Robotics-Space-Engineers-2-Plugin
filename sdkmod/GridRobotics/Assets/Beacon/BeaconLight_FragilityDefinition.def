@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2324",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2324"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.CubeBlockFragilityDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "53d8c664-d9be-4041-b125-cbd01a3672c5",
+    "MaxHPMassMultiplier": 2.4,
+    "ProjectileDamage": {
+      "FlatDamageReduction": 2.4,
+      "DamageMultiplier": 0.5
+    },
+    "ExplosionDamage": {
+      "FlatDamageReduction": 0,
+      "DamageMultiplier": 1
+    }
+  }
+}

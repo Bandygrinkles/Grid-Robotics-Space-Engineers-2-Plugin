@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1466",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1466"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "45f6c108-03aa-f9fc-ef32-41c891627e22",
+    "DisplayName": "Tractor Beam Ammo",
+    "Description": "One grab a shot, for the Tractor Beam Turret",
+    "Icon": "{G}f8697526-b6b5-4224-a259-a16f181acda0",
+    "MassPerUnit": 1,
+    "Flags": "Stackable",
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ExplosiveRisk": 0
+  }
+}

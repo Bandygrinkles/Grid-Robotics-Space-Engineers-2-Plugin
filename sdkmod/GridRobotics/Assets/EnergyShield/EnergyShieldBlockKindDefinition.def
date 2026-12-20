@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "82adcc83-2bfd-c45a-051d-4e85606e6327",
+    "Name": "Energy Shield",
+    "Description": "A bubble round its ship while it is switched on: rounds, other grids, loose objects and NPCs coming in are stopped at it, and it meets the ground. Players pass. Its Distance Reach slider sets the bubble's radius (up to 150 m). Shield Strength (1 to 10) gives it more hit points, at a steeply higher power draw and a longer recharge (up to 15 minutes from empty). What it stops costs hit points; at none it is down until it recharges. It starts empty whenever it is switched on or powered again. Needs Grid Robotics.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "97ee9be8-969a-1a18-6aa8-9fdd348b5312",
+        "Value": "c55a13c4-4a1e-9c9e-2761-e2483da05ea0"
+      }
+    ]
+  }
+}

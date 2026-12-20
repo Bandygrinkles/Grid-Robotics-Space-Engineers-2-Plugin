@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "ab45067d-c328-6952-08b0-160aa05b1570",
+    "Name": "Elbow Joint",
+    "Order": 0,
+    "Subcategories": [
+      {
+        "Key": "f7c0346e-99e4-93d4-da22-fc9a8bf51ed7",
+        "Value": "d6e11993-cccb-a155-046e-7f812e36cafa"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

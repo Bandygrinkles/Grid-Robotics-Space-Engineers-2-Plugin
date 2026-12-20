@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "542e7dd1-497b-c286-5c7a-46a25e77a6fa",
+    "Name": "Mecha Brain",
+    "Description": "A grid mech's own mind. With a working one (built, switched on, powered) a mech walks, follows you, fights and takes the Mech Command Pad's orders by itself. Without one a mech only moves with a pilot: it stands by where it is. Its glow takes the colour set on its control panel.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "18bc25a5-005f-a4a1-324a-56c3acbb200f",
+        "Value": "fac8735d-3384-05d5-fb6a-756feac91405"
+      }
+    ]
+  }
+}

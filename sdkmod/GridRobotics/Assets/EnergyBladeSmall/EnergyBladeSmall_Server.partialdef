@@ -1,0 +1,59 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.252",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.252"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "62c02dcb-a41b-40c7-8ab0-d40e89e6b54c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "7ba571a4-6a3c-f457-671f-d621c8ec6eda",
+      "_entity": {
+        "Definition": "da905164-36e6-f871-f8ff-86a9d6f28032",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+            "7e93fd0c-ea15-4810-97a7-49f4304a1c9f"
+          ],
+          "Changed": [
+            {
+              "Kind": "Update",
+              "Index": 4,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockObjectBuilder",
+                "BuildProgress": 1,
+                "HealthIntegrity": 1,
+                "Enabled": true,
+                "WasSupplied": false
+              }
+            },
+            {
+              "Kind": "Update",
+              "Index": 5,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.LightObjectBuilder",
+                "LightBrightness": 0,
+                "LightColor": {
+                  "X": 0.12,
+                  "Y": 0.42,
+                  "Z": 1.0,
+                  "W": 1
+                }
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

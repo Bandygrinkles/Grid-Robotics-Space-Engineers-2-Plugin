@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.SubcategoryDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "6dd7b526-60e4-49e3-199c-865c908aa162",
+    "Name": "Mecha Relay",
+    "Tooltip": "Mecha Relay",
+    "Order": 1,
+    "Categories": [
+      {
+        "Key": "3d7670b5-f236-cf08-6f00-594e545de726",
+        "Value": "300a06f0-7d80-469c-bd3e-b19152cb6b7b"
+      }
+    ]
+  }
+}

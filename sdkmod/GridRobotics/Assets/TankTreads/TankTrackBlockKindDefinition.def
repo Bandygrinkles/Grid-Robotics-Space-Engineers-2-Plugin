@@ -1,0 +1,24 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "3b96a429-ebe8-89c6-45d3-54758279edc9",
+    "Name": "Tank Track",
+    "Description": "A piece of tank track, 1.25 m wide: a road wheel under a frame, its share of the track's links and its armoured skirt. Set pieces in a row (mounted by their frame side or their top): they share one track, which hangs below them and turns round the wheels at the row's ends; raised pieces angle it. A/D turns the tank on the spot. The links and skirt move with the mod's script (launch option -loadScripts).",
+    "OrderingPriority": 2200,
+    "BlockGroups": [
+      {
+        "Key": "c10c1f36-c027-55f1-5205-160252ae19f5",
+        "Value": "ae62706e-e6e9-446b-b0a1-ab97601f7b48"
+      },
+      {
+        "Key": "ef7334fd-d47a-ae0d-16d6-49fdbf97a3de",
+        "Value": "42657673-61ae-4d48-985b-6a7460ef1383"
+      }
+    ]
+  }
+}

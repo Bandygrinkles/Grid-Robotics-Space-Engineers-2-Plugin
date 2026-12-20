@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "545836c3-b5fe-489f-baf1-fc14d8b26a77",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "76d4f487-0dc8-36d9-9493-bbdbde731d00",
+      "WorkingReplacementModels": {
+        "$DeltaEncoded": true,
+        "Removed": [],
+        "Added": [
+          "{G}b8841abe-102e-b76b-0dc4-a638eb24a053",
+          "{G}56eee8d5-479f-2884-db25-2751035f9b3e",
+          "{G}2d7bdcf2-6ff1-1c6a-dab0-15f544482095"
+        ]
+      },
+      "WorkingReplacementsMeshParts": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "Fracture_01-EmissiveWhite",
+            "$Value": "f83342c2-f76c-418a-9fe9-97e2119fb004"
+          },
+          {
+            "$Key": "Fracture_02-EmissiveWhite",
+            "$Value": "f83342c2-f76c-418a-9fe9-97e2119fb004"
+          },
+          {
+            "$Key": "Fracture_03-EmissiveWhite",
+            "$Value": "f83342c2-f76c-418a-9fe9-97e2119fb004"
+          },
+          {
+            "$Key": "Fracture_04-EmissiveWhite",
+            "$Value": "f83342c2-f76c-418a-9fe9-97e2119fb004"
+          }
+        ]
+      },
+      "BrightnessMultiplier": 0.15
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Render.ColoringMaterialSwapperDefinition",
+    "PriorityOverride": false
+  }
+}

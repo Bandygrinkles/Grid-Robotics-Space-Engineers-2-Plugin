@@ -1,0 +1,175 @@
+{
+ "half": 0.25,
+ "light": [
+  0,
+  0,
+  0.072
+ ],
+ "flare": [
+  0,
+  0,
+  0.072
+ ],
+ "intact_group": "Fracture_03",
+ "pieces": [
+  "Fracture_01",
+  "Fracture_02"
+ ],
+ "critical": [
+  "Fracture_01",
+  "Fracture_02"
+ ],
+ "parts": {
+  "base": [
+   "Fracture_03-AtlasDecal_Parts02",
+   "Fracture_03-AtlasDecal_Trims03",
+   "Fracture_03-BrushedMetal",
+   "Fracture_03-EmissiveColorable",
+   "Fracture_03-PaintedMetalColorable",
+   "Fracture_03-PaintedMetalDarker",
+   "Fracture_03-Terminal",
+   "Fracture_03-WindowGlass"
+  ],
+  "fractured": [
+   "Fracture_01-AtlasDecal_Parts02",
+   "Fracture_01-AtlasDecal_Trims03",
+   "Fracture_01-BrushedMetal",
+   "Fracture_01-EmissiveColorable",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_01-Terminal",
+   "Fracture_02-BrushedMetal",
+   "Fracture_02-EmissiveColorable",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_02-WindowGlass"
+  ],
+  "deformed": [
+   "Fracture_01-AtlasDecal_Parts02",
+   "Fracture_01-AtlasDecal_Trims03",
+   "Fracture_01-BrushedMetal",
+   "Fracture_01-EmissiveColorable",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_01-Terminal",
+   "Fracture_02-BrushedMetal",
+   "Fracture_02-EmissiveColorable",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_02-WindowGlass"
+  ]
+ },
+ "materials": {
+  "base": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Trims03",
+    "BrushedMetal",
+    "EmissiveColorable",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Terminal",
+    "WindowGlass"
+   ],
+   "1": [
+    "AtlasDecal_Parts02",
+    "BrushedMetal",
+    "EmissiveColorable",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Terminal",
+    "WindowGlass"
+   ],
+   "2": [
+    "EmissiveColorable",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Terminal",
+    "WindowGlass"
+   ],
+   "3": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "fractured": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Trims03",
+    "BrushedMetal",
+    "EmissiveColorable",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Terminal",
+    "WindowGlass"
+   ],
+   "1": [
+    "AtlasDecal_Parts02",
+    "BrushedMetal",
+    "EmissiveColorable",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Terminal",
+    "WindowGlass"
+   ],
+   "2": [
+    "EmissiveColorable",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Terminal",
+    "WindowGlass"
+   ],
+   "3": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "deformed": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Trims03",
+    "BrushedMetal",
+    "EmissiveColorable",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Terminal",
+    "WindowGlass"
+   ],
+   "1": [
+    "AtlasDecal_Parts02",
+    "BrushedMetal",
+    "EmissiveColorable",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Terminal",
+    "WindowGlass"
+   ],
+   "2": [
+    "EmissiveColorable",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "Terminal",
+    "WindowGlass"
+   ],
+   "3": [
+    "PaintedMetalColorable"
+   ]
+  }
+ },
+ "triangles": {
+  "base": [
+   8086,
+   1856,
+   254,
+   12
+  ],
+  "fractured": [
+   8086,
+   1856,
+   254,
+   12
+  ],
+  "deformed": [
+   8086,
+   1856,
+   254,
+   12
+  ]
+ }
+}

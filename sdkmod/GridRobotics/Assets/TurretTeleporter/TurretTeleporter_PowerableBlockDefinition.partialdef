@@ -1,0 +1,28 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1915",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1915"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e14e3f8b-652a-4831-a811-0f23751fd30d",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "2ed17920-2995-eb37-33ce-0d2f286e85c7",
+      "UIData": {
+        "Name": "Turret Teleporter",
+        "Icon": "{G}4bea83d4-ea89-cc3c-f7e6-988e88e26c46"
+      },
+      "BlockKind": "b370514c-540a-add9-558a-096c279666e3",
+      "ConsumedResource": {
+        "Amount": 0
+      },
+      "Recipe": "13a93760-ccb5-b06a-b8f8-fcc8de31e79f",
+      "Density": "f8169be0-bd35-7efe-b4e7-72ad770e79ec",
+      "DisplaySizeOverride": 2.5
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

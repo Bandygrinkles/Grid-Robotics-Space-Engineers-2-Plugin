@@ -1,0 +1,36 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.241"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "67ef6c7a-2185-7b63-b52a-1ddebb3d79b2",
+    "TagSlots": [
+      {
+        "$Key": "HierarchyComponent",
+        "$Value": "747fb5d1-3cdb-4d68-a973-f1376bbf597b"
+      },
+      {
+        "$Key": "ChildTransformComponent",
+        "$Value": "67342177-03e8-4e04-9f17-44db2916ccd4"
+      }
+    ],
+    "Components": [
+      {
+        "Key": "747fb5d1-3cdb-4d68-a973-f1376bbf597b",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponent"
+        }
+      },
+      {
+        "Key": "67342177-03e8-4e04-9f17-44db2916ccd4",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponent"
+        }
+      }
+    ]
+  }
+}

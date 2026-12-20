@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1466",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1466"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "efa68232-51c6-3aa5-6ad5-096b804aa862",
+    "DisplayName": "Gravity Wave Ammo",
+    "Description": "One grab a shot, for the Gravity Wave Gun",
+    "Icon": "{G}254ab225-38ae-0296-7fe7-78dae7d4952d",
+    "MassPerUnit": 1,
+    "Flags": "Stackable",
+    "Type": "Item",
+    "DefaultMetaData": null,
+    "IsRareLoot": false,
+    "ExplosiveRisk": 0
+  }
+}
