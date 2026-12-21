@@ -1,0 +1,52 @@
+<Project>
+  <!--
+    The plugin's copies of scripted Workshop mods (src/GravityWaves, src/HostileShips, src/TankTreads) as ordinary
+    projects, so `dotnet build src/GridRobotics/GridRobotics.csproj` builds them too (GridRobotics.csproj references them).
+    build.py doesn't use these: it compiles the same sources with the game's own script compiler (tools/script_build.py).
+    Each project compiles one folder of scripts with the game's source generators, as the game compiles a mod's scripts.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>embedded</DebugType>
+    <NoWarn>CS0618;CS8632;CS0649;CS0169;CS1591</NoWarn>
+    <!-- the bundle the game's generators name its jobs after: as tools/ScriptsCompile gives it (the assemblies' prefix) -->
+    <VRageBundleName>$(RootNamespace)</VRageBundleName>
+    <VRageBundleVersion>0.0.0.0</VRageBundleVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <CompilerVisibleProperty Include="VRageBundleName" />
+    <CompilerVisibleProperty Include="VRageBundleVersion" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="$(ScriptSources)\**\*.cs" Exclude="$(ScriptSources)\bin\**;$(ScriptSources)\obj\**" />
+    <Analyzer Include="$(Game2)\VRage.DCS.Generator.dll" />
+    <Analyzer Include="$(Game2)\VRage.Library.Generator.dll" />
+    <Analyzer Include="$(Game2)\VRage.CodeAnalysis.dll" />
+    <Reference Include="Game2.Client"><HintPath>$(Game2)\Game2.Client.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Game2.Game"><HintPath>$(Game2)\Game2.Game.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Game2.Simulation"><HintPath>$(Game2)\Game2.Simulation.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Core"><HintPath>$(Game2)\VRage.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Core.Game"><HintPath>$(Game2)\VRage.Core.Game.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Game"><HintPath>$(Game2)\VRage.Game.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Game.Client"><HintPath>$(Game2)\VRage.Game.Client.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.DCS"><HintPath>$(Game2)\VRage.DCS.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Library"><HintPath>$(Game2)\VRage.Library.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Multiplayer"><HintPath>$(Game2)\VRage.Multiplayer.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Audio"><HintPath>$(Game2)\VRage.Audio.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Input"><HintPath>$(Game2)\VRage.Input.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Physics"><HintPath>$(Game2)\VRage.Physics.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Voxels"><HintPath>$(Game2)\VRage.Voxels.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Render"><HintPath>$(Game2)\VRage.Render.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.UI"><HintPath>$(Game2)\VRage.UI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.UI.Shared"><HintPath>$(Game2)\VRage.UI.Shared.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.AI"><HintPath>$(Game2)\VRage.AI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="VRage.Animation.Client"><HintPath>$(Game2)\VRage.Animation.Client.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

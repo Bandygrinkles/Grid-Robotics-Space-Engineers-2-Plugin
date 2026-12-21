@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>GridRobotics.Gravity.Client</AssemblyName>
+    <RootNamespace>GridRobotics.Gravity</RootNamespace>
+    <ScriptSources>$(MSBuildThisFileDirectory)..\..\GravityWaves\Client</ScriptSources>
+  </PropertyGroup>
+  <Import Project="..\ScriptAssembly.props" />
+  <ItemGroup>
+    <ProjectReference Include="..\GridRobotics.Gravity.Simulation\GridRobotics.Gravity.Simulation.csproj" />
+  </ItemGroup>
+</Project>

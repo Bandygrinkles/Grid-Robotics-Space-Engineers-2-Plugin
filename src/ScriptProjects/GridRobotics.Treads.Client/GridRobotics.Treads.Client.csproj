@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>GridRobotics.Treads.Client</AssemblyName>
+    <RootNamespace>GridRobotics.Treads</RootNamespace>
+    <ScriptSources>$(MSBuildThisFileDirectory)..\..\TankTreads\Client</ScriptSources>
+  </PropertyGroup>
+  <Import Project="..\ScriptAssembly.props" />
+  <ItemGroup>
+    <ProjectReference Include="..\GridRobotics.Treads.Simulation\GridRobotics.Treads.Simulation.csproj" />
+  </ItemGroup>
+</Project>

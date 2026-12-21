@@ -197,6 +197,10 @@ python install.py    # installs your build (or Install.bat in dist/SE2GridRoboti
 The plugin compiles against the game's own DLLs with the game's own C# compiler (`tools/Compiler`), so no .NET SDK
 is needed. Pass `--game2 "<...>/SpaceEngineers2/Game2"` or set `SE2_GAME2` (and `SE2_MODSDK`) if they aren't found.
 
+With the .NET SDK, `dotnet build src/GridRobotics/GridRobotics.csproj -c Release` builds the plugin DLLs alone (no game
+content): `src/ScriptProjects` builds the bundled script assemblies with the game's source generators, and the design
+sheets' data (`src/GridRobotics/Generated/Sheets.g.cs`) is in the repository, written again by `build.py`.
+
 | Path | What |
 |---|---|
 | `design/sheets` | Orbitals, beacons, NPC types and sounds as data. `tools/sheets.py` checks them and generates `Sheets.g.cs`. |

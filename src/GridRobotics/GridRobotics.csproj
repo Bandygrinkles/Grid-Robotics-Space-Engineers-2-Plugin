@@ -47,4 +47,14 @@
     <Reference Include="SixLabors.ImageSharp"><HintPath>$(Game2)\SixLabors.ImageSharp.dll</HintPath><Private>false</Private></Reference>
   </ItemGroup>
 
+  <!-- The scripted mods' copies (src/ScriptProjects): built first by `dotnet build`, their DLLs beside the plugin's.
+       build.py compiles the same sources with the game's script compiler instead. -->
+  <ItemGroup>
+    <ProjectReference Include="..\ScriptProjects\GridRobotics.Gravity.Simulation\GridRobotics.Gravity.Simulation.csproj" />
+    <ProjectReference Include="..\ScriptProjects\GridRobotics.Gravity.Client\GridRobotics.Gravity.Client.csproj" />
+    <ProjectReference Include="..\ScriptProjects\GridRobotics.Ships.Simulation\GridRobotics.Ships.Simulation.csproj" />
+    <ProjectReference Include="..\ScriptProjects\GridRobotics.Treads.Simulation\GridRobotics.Treads.Simulation.csproj" />
+    <ProjectReference Include="..\ScriptProjects\GridRobotics.Treads.Client\GridRobotics.Treads.Client.csproj" />
+  </ItemGroup>
+
 </Project>

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>GridRobotics.Ships.Simulation</AssemblyName>
+    <RootNamespace>GridRobotics.Ships</RootNamespace>
+    <ScriptSources>$(MSBuildThisFileDirectory)..\..\HostileShips\Simulation</ScriptSources>
+  </PropertyGroup>
+  <Import Project="..\ScriptAssembly.props" />
+</Project>

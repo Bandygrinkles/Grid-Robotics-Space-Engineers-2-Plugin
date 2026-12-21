@@ -20,9 +20,6 @@ shots/
 __pycache__/
 *.pyc
 
-# Written by build.py from design/sheets
-src/GridRobotics/Generated/
-
 # Made from the game's own assets by tools/ (README: Not in this repository): never committed
 tools/gravitywaves/sdkmod/GravityWaves/Assets/
 tools/gravitywaves/sdkmod/GravityWaves/Scripts/

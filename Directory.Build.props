@@ -11,6 +11,7 @@
     <Game2 Condition="'$(Game2)' == ''">C:\Program Files (x86)\Steam\steamapps\common\SpaceEngineers2\Game2</Game2>
     <!-- Reproducible builds that don't record the builder's folders (user names) inside the DLL. -->
     <Deterministic>true</Deterministic>
-    <PathMap>$(MSBuildThisFileDirectory)=/GridRobotics/</PathMap>
+    <!-- (a comma or = in the folder's name is doubled: the compiler's path map separates its entries with them) -->
+    <PathMap>$(MSBuildThisFileDirectory.Replace(',', ',,').Replace('=', '=='))=/GridRobotics/</PathMap>
   </PropertyGroup>
 </Project>
